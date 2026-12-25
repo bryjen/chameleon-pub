@@ -1,0 +1,150 @@
+---
+description: LangApp web conventions — Giraffe handlers, ResolvedServices wiring, views and HTMX fragments, and Fable Elmish islands.
+globs: "**/*.fs, **/*.fsx, **/*.fsi, **/*.fsproj"
+alwaysApply: false
+---
+
+# LangApp F#
+
+Project conventions for the web app. Naming, nesting, records, and `Result` follow the `fsharp-authoring` rule.
+
+The server renders HTML with Giraffe.ViewEngine. Interactive pieces are small Fable islands. The server names the island; the client mounts it.
+
+## Where code goes
+
+| Path | Holds |
+|---|---|
+| `src/LangApp.Common` | Types both sides share, the `Component` union, Thoth codecs. No ASP.NET, no Feliz. |
+| `src/LangApp.Server/Core` | Repos, bucket, HTTP extensions, SSE. |
+| `src/LangApp.Server/Ai` | Model calls. `Ai/Mod.fs` wires them into app workflows. |
+| `src/LangApp.Server/Views` | HTML. One module per area. `Layout.fs` is the page shell. |
+| `src/LangApp.Server/Handlers` | Routes. `Helpers.fs` is AutoOpen (auth, errors, invoke). `Mod.fs` is home plus the process exception handler. |
+| `src/LangApp.Server/Program.fs` | Host, framework services, `ResolvedServices`, endpoint concat. |
+| `src/LangApp.Client` | One Elmish module per file. `Main.fs` mounts them. Output is `/js/app.js`. |
+
+Compile order in each `.fsproj` is the dependency order.
+
+## Wiring
+
+App services are not in `IServiceCollection`. That collection is for the framework: auth, CORS, Giraffe, OpenAPI.
+
+`ResolvedServices` in `Handlers/Helpers.fs` is the bag:
+
+```fsharp
+type ResolvedServices = {
+    UserRepo: UserRepo
+    MediaRefRepo: MediaRefRepo
+    ProblemRelatedRepo: ProblemRelatedRepo
+    Bucket: BucketAbstraction
+    Ai: AiAbstraction }
+```
+
+`App.get_resolved_services` builds it once (`UserRepo.InMemory`, `AiAbstraction.Canned` or `Live`, `BucketAbstraction.SupabaseProvider`). Each handler module exports `get_endpoints : ResolvedServices -> Endpoint list`. `Program.fs` concatenates those lists and maps them with `MapGiraffeEndpoints`.
+
+A handler takes the slice it uses, not the whole record:
+
+```fsharp
+let profile_view_handler (user_repo: UserRepo) : HttpHandler = ...
+
+route "/profile" (profile_view_handler resolved.UserRepo)
+```
+
+Repos, the bucket, and AI are records of functions. Implementations are static members. Adding a dependency means a field on the record, a value in `get_resolved_services`, and a parameter on the handlers that use it.
+
+## Argument order
+
+The volatility rule is in `fsharp-authoring`. On this stack the four scopes are:
+
+| Scope | Here |
+|---|---|
+| Process | `ResolvedServices`, built once in `get_resolved_services`. A handler's leading arguments are the slices it uses (`user_repo`, `bucket`, `ai`). |
+| Composition | Fixed when the route or pipeline is built, then reused: `require_authed_full`'s failure handlers, the content type closed over in `BucketAbstraction.SupabaseProvider`, the callbacks closed over by `get_mp4_transcription_fn`. |
+| Operation | The request. `Ct` is `ctx.RequestAborted`, shared by every call that request makes. |
+| Call | The route capture, the form body, the entity id. |
+
+Returning `HttpHandler` means the process and composition arguments are already applied. Giraffe supplies `next` and `ctx` per request, so those are the operation arguments and they stay off the handler's own parameter list. The `profile_view_handler` binding above is that cut: `resolved.UserRepo` is the process argument, and the route stores the handler.
+
+`>>` composes process setup of one shape (`configure_general >> configure_auth config`). `>=>` composes handlers at the operation scope (`setStatusCode 404 >=> htmlView ...`). Do not mix them.
+
+A repo field starts at `Ct -> input -> ...` because holding the repo already applied the process scope.
+
+## Handlers
+
+Giraffe endpoint routing. Group routes in `GET` / `POST` lists.
+
+- **Full page** — `htmlView (Views.Area.page ...)`. Comment `// full view` when the file mixes kinds.
+- **Fragment** — an HTML node and `text/html`, no layout. HTMX swaps it. Comment `// non-view` or treat it as a partial.
+- **JSON** — `json {| id = media.Id |}` for a one-off body.
+- **Stream** — `SSE.start` with a serializer and a stop signal (`TranscriptCompleted` and `Failed` stop).
+
+`require_authed user_repo (fun (auth, user) -> handler)` is the default gate. `require_authed_full` takes the not-authed and user-missing handlers when those are not "redirect to login" and "sign out and redirect".
+
+`navigate_to ctx url` sends `HX-Redirect` when the request is HTMX, otherwise a normal redirect.
+
+`invoke_handler` / `invoke_handler_task` run an `HttpHandler` value you already built. Use them when the handler is the result of a `Task` or a `match`, not when you can `return! handler next ctx` directly.
+
+An id with more than one meaning is an active pattern (`InvalidId` / `LiveJob` / `MaybeStored`) and the handler matches on it.
+
+OpenAPI (`configureEndpoint`, `addOpenApiSimple`) goes on routes that are an API. Page routes stay plain.
+
+## Errors on the wire
+
+Build the failure handler next to the success path and pass it in:
+
+```fsharp
+let missing = setStatusCode 404 >=> htmlView (Views.Error.not_found "No such transcript.")
+let unauthorized = setStatusCode 401 >=> text "Sign in to upload a video."
+```
+
+Inside a handler, a `TaskResult<_, string>` becomes a status:
+
+- `Error msg` → `400` and `text msg` for a bad request
+- missing entity → the `missing` handler
+- not signed in → the `unauthorized` handler, or `require_authed`'s redirect
+
+A background job does not throw into the request. It pushes `TranscriptEvent.Failed message` on the `ObservableState`.
+
+`get_exception_handler` is the leftover path: log, `500`, the exception message in Development, a fixed sentence otherwise.
+
+## Views and mounts
+
+Full pages are `XmlNode list` piped into `layout` (`Views/Layout.fs`), which supplies the header, the stylesheet, and HTMX.
+
+`mount` is the island placeholder. It is an empty `div` whose id is `m-{guid:N}` and whose `data-mount` attribute is `Encode.toString 0 (Codecs.componentEncoder comp)`.
+
+```fsharp
+div [ _class "mt-6" ] [ mount (TranscriptJob id) ]
+script [ _type "module"; _src "/js/app.js" ] []
+```
+
+Put the module script on every page that mounts. Pages with no island omit it. HTMX itself is already in the layout.
+
+Fragments returned to HTMX do not call `layout` and do not include the script.
+
+## Fable components
+
+One `[<RequireQualifiedAccess>] module` per component file under `namespace LangApp.Client`. The module is Elmish: `Model`, `Msg`, `init`, `update`, `view`, and a public `mount_and_run`.
+
+```fsharp
+let public mount_and_run (target: string) (jobId: Guid) : unit =
+    Program.mkProgram (init jobId) update view
+    |> Program.withReactSynchronous target
+    |> Program.run
+```
+
+`view` is Feliz. `init` returns the model and the starting `Cmd`. Failures from a promise are a `Msg` (`Cmd.OfPromise.either ... okMsg (fun ex -> Failed ex.Message)`), not a thrown exception in `update`.
+
+`Main.fs` is the only mounter. On load it queries `[data-mount]`, decodes with `Codecs.componentDecoder`, and `dispatch` matches `Component` to `mount_and_run`, passing the element's id as `target`.
+
+`Component` and the codecs live in `Common/Mounts.fs`. Codecs are `Encode.Auto.generateEncoder<ConcreteType>()` for a concrete type. Do not codec a generic `T`; Fable will not do it reliably. The same rule applies to `TranscriptEvent`.
+
+The client calls back over the routes the server already defined (`fetch` to `POST /video`, `EventSource` on `/transcript/{id}/events`, `htmx.ajax` for a fragment).
+
+## Add a client island
+
+1. Add a case to `Component` in `src/LangApp.Common/Mounts.fs`. The Auto codec picks it up.
+2. Add `Something.fs` in `src/LangApp.Client` **above** `Main.fs` in the fsproj, with `mount_and_run`.
+3. Add a match arm in `Main.dispatch`.
+4. From the view, emit `mount (Something payload)` and include `/js/app.js` if that page does not already.
+
+Server-rendered, no island: a page that is HTML after the request (a finished transcript, a profile, a 404). Island: the browser must keep state or stream (upload, live job).

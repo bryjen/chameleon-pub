@@ -1,0 +1,2626 @@
+[
+ {
+  "name": "verb achieved",
+  "input": [
+   "Achieved, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb accelerated",
+  "input": [
+   "Accelerated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb administered",
+  "input": [
+   "Administered, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb advanced",
+  "input": [
+   "Advanced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb analyzed",
+  "input": [
+   "Analyzed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb architected",
+  "input": [
+   "Architected, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb automated",
+  "input": [
+   "Automated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb built",
+  "input": [
+   "Built, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb centralized",
+  "input": [
+   "Centralized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb championed",
+  "input": [
+   "Championed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb collaborated",
+  "input": [
+   "Collaborated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb conceptualized",
+  "input": [
+   "Conceptualized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb consolidated",
+  "input": [
+   "Consolidated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb contributed",
+  "input": [
+   "Contributed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb converted",
+  "input": [
+   "Converted, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb coordinated",
+  "input": [
+   "Coordinated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb created",
+  "input": [
+   "Created, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb decreased",
+  "input": [
+   "Decreased, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb delivered",
+  "input": [
+   "Delivered, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb designed",
+  "input": [
+   "Designed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb developed",
+  "input": [
+   "Developed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb directed",
+  "input": [
+   "Directed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb drove",
+  "input": [
+   "Drove, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb eliminated",
+  "input": [
+   "Eliminated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb enabled",
+  "input": [
+   "Enabled, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb engineered",
+  "input": [
+   "Engineered, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb established",
+  "input": [
+   "Established, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb exceeded",
+  "input": [
+   "Exceeded, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb executed",
+  "input": [
+   "Executed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb expanded",
+  "input": [
+   "Expanded, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb facilitated",
+  "input": [
+   "Facilitated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb founded",
+  "input": [
+   "Founded, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb generated",
+  "input": [
+   "Generated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb grew",
+  "input": [
+   "Grew, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb headed",
+  "input": [
+   "Headed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb identified",
+  "input": [
+   "Identified, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb implemented",
+  "input": [
+   "Implemented, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb improved",
+  "input": [
+   "Improved, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb increased",
+  "input": [
+   "Increased, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb influenced",
+  "input": [
+   "Influenced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb initiated",
+  "input": [
+   "Initiated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb innovated",
+  "input": [
+   "Innovated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb integrated",
+  "input": [
+   "Integrated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb introduced",
+  "input": [
+   "Introduced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb launched",
+  "input": [
+   "Launched, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb led",
+  "input": [
+   "Led, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb leveraged",
+  "input": [
+   "Leveraged, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb managed",
+  "input": [
+   "Managed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb maximized",
+  "input": [
+   "Maximized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb mentored",
+  "input": [
+   "Mentored, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb migrated",
+  "input": [
+   "Migrated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb modernized",
+  "input": [
+   "Modernized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb negotiated",
+  "input": [
+   "Negotiated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb operated",
+  "input": [
+   "Operated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb optimized",
+  "input": [
+   "Optimized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb orchestrated",
+  "input": [
+   "Orchestrated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb organized",
+  "input": [
+   "Organized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb outperformed",
+  "input": [
+   "Outperformed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb overhauled",
+  "input": [
+   "Overhauled, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb oversaw",
+  "input": [
+   "Oversaw, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb pioneered",
+  "input": [
+   "Pioneered, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb planned",
+  "input": [
+   "Planned, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb presented",
+  "input": [
+   "Presented, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb prioritized",
+  "input": [
+   "Prioritized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb produced",
+  "input": [
+   "Produced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb programmed",
+  "input": [
+   "Programmed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb proposed",
+  "input": [
+   "Proposed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb published",
+  "input": [
+   "Published, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb raised",
+  "input": [
+   "Raised, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb recommended",
+  "input": [
+   "Recommended, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb redesigned",
+  "input": [
+   "Redesigned, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb reduced",
+  "input": [
+   "Reduced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb refactored",
+  "input": [
+   "Refactored, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb reformed",
+  "input": [
+   "Reformed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb re-engineered",
+  "input": [
+   "Re-engineered, things"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb reorganized",
+  "input": [
+   "Reorganized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb replaced",
+  "input": [
+   "Replaced, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb researched",
+  "input": [
+   "Researched, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb resolved",
+  "input": [
+   "Resolved, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb restructured",
+  "input": [
+   "Restructured, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb revamped",
+  "input": [
+   "Revamped, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb revolutionized",
+  "input": [
+   "Revolutionized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb scaled",
+  "input": [
+   "Scaled, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb secured",
+  "input": [
+   "Secured, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb simplified",
+  "input": [
+   "Simplified, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb spearheaded",
+  "input": [
+   "Spearheaded, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb standardized",
+  "input": [
+   "Standardized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb streamlined",
+  "input": [
+   "Streamlined, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb strengthened",
+  "input": [
+   "Strengthened, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb supervised",
+  "input": [
+   "Supervised, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb surpassed",
+  "input": [
+   "Surpassed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb synchronized",
+  "input": [
+   "Synchronized, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb trained",
+  "input": [
+   "Trained, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb transformed",
+  "input": [
+   "Transformed, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb translated",
+  "input": [
+   "Translated, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb unified",
+  "input": [
+   "Unified, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "verb upgraded",
+  "input": [
+   "Upgraded, things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern grew 30%",
+  "input": [
+   "grew 30%"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern grew 30 %",
+  "input": [
+   "grew 30 %"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern saved $1,200",
+  "input": [
+   "saved $1,200"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern saved $",
+  "input": [
+   "saved $"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern a 3x gain",
+  "input": [
+   "a 3x gain"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern ran it 4 Times",
+  "input": [
+   "ran it 4 Times"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern for 10+ Users",
+  "input": [
+   "for 10+ Users"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern for 2 customers",
+  "input": [
+   "for 2 customers"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern led 5 team",
+  "input": [
+   "led 5 team"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern shipped 3 projects",
+  "input": [
+   "shipped 3 projects"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern ran 2 Services",
+  "input": [
+   "ran 2 Services"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern built 1 system",
+  "input": [
+   "built 1 system"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern top 5 entry",
+  "input": [
+   "top 5 entry"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern ranked #1",
+  "input": [
+   "ranked #1"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern First 3 hires",
+  "input": [
+   "First 3 hires"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern took 2 weeks",
+  "input": [
+   "took 2 weeks"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern saved 5hours",
+  "input": [
+   "saved 5hours"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern over 2 years",
+  "input": [
+   "over 2 years"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern served 100,000",
+  "input": [
+   "served 100,000"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern raised 5 million",
+  "input": [
+   "raised 5 million"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern got 10k",
+  "input": [
+   "got 10k"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern got 10 K users",
+  "input": [
+   "got 10 K users"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern got 10kg",
+  "input": [
+   "got 10kg"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern cost 2 b",
+  "input": [
+   "cost 2 b"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern cost 2 bb",
+  "input": [
+   "cost 2 bb"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern used Python 3 services",
+  "input": [
+   "used Python 3 services"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern stored files in S3 buckets",
+  "input": [
+   "stored files in S3 buckets"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern studied for 2 years",
+  "input": [
+   "studied for 2 years"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern no numbers here",
+  "input": [
+   "no numbers here"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern full-width ５０% gain",
+  "input": [
+   "full-width ５０% gain"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern arabic-indic ٥٠% gain",
+  "input": [
+   "arabic-indic ٥٠% gain"
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern got 10ké",
+  "input": [
+   "got 10ké"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern got 10 mé",
+  "input": [
+   "got 10 mé"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "pattern é10k kept",
+  "input": [
+   "é10k kept"
+  ],
+  "expect": {
+   "score": 50,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 0,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "1 bullets",
+  "input": [
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "2 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 2,
+   "totalBullets": 2,
+   "actionVerbCount": 2,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 2 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "3 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 90,
+   "quantifiedBullets": 3,
+   "totalBullets": 3,
+   "actionVerbCount": 3,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 3 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "4 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 90,
+   "quantifiedBullets": 4,
+   "totalBullets": 4,
+   "actionVerbCount": 4,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 4 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "5 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 95,
+   "quantifiedBullets": 5,
+   "totalBullets": 5,
+   "actionVerbCount": 5,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs"
+   ]
+  }
+ },
+ {
+  "name": "7 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 95,
+   "quantifiedBullets": 7,
+   "totalBullets": 7,
+   "actionVerbCount": 7,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs"
+   ]
+  }
+ },
+ {
+  "name": "8 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 100,
+   "quantifiedBullets": 8,
+   "totalBullets": 8,
+   "actionVerbCount": 8,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs"
+   ]
+  }
+ },
+ {
+  "name": "9 bullets",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more",
+   "Built a thing for 40% more"
+  ],
+  "expect": {
+   "score": 100,
+   "quantifiedBullets": 9,
+   "totalBullets": 9,
+   "actionVerbCount": 9,
+   "highlights": [
+    "100% of bullets are quantified (excellent)",
+    "strong use of action verbs"
+   ]
+  }
+ },
+ {
+  "name": "nothing quantified of five",
+  "input": [
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 25,
+   "quantifiedBullets": 0,
+   "totalBullets": 5,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)"
+   ]
+  }
+ },
+ {
+  "name": "quantified at 0.2",
+  "input": [
+   "Worked on a thing for 40% more",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 45,
+   "quantifiedBullets": 1,
+   "totalBullets": 5,
+   "actionVerbCount": 0,
+   "highlights": [
+    "20% of bullets are quantified (good, aim for 40%+)",
+    "0% bullets start with action verbs (aim for 70%+)"
+   ]
+  }
+ },
+ {
+  "name": "quantified at 0.4",
+  "input": [
+   "Worked on a thing for 40% more",
+   "Worked on a thing for 40% more",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 65,
+   "quantifiedBullets": 2,
+   "totalBullets": 5,
+   "actionVerbCount": 0,
+   "highlights": [
+    "40% of bullets are quantified (excellent)",
+    "0% bullets start with action verbs (aim for 70%+)"
+   ]
+  }
+ },
+ {
+  "name": "verbs at 0.7",
+  "input": [
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 60,
+   "quantifiedBullets": 0,
+   "totalBullets": 10,
+   "actionVerbCount": 7,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs"
+   ]
+  }
+ },
+ {
+  "name": "both just under",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Built a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 66,
+   "quantifiedBullets": 1,
+   "totalBullets": 10,
+   "actionVerbCount": 6,
+   "highlights": [
+    "only 10% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "60% bullets start with action verbs (aim for 70%+)"
+   ]
+  }
+ },
+ {
+  "name": "one third",
+  "input": [
+   "Built a thing for 40% more",
+   "Built a thing",
+   "Worked on a thing"
+  ],
+  "expect": {
+   "score": 82,
+   "quantifiedBullets": 1,
+   "totalBullets": 3,
+   "actionVerbCount": 2,
+   "highlights": [
+    "33% of bullets are quantified (good, aim for 40%+)",
+    "67% bullets start with action verbs (aim for 70%+)",
+    "only 3 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "bold opening",
+  "input": [
+   "**Built** a thing",
+   "  **Led** 3 teams"
+  ],
+  "expect": {
+   "score": 80,
+   "quantifiedBullets": 1,
+   "totalBullets": 2,
+   "actionVerbCount": 2,
+   "highlights": [
+    "50% of bullets are quantified (excellent)",
+    "strong use of action verbs",
+    "only 2 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "leading space and punctuation",
+  "input": [
+   "   \"Improved\" things",
+   "- Designed it",
+   "• Led it",
+   "re-engineered it"
+  ],
+  "expect": {
+   "score": 31,
+   "quantifiedBullets": 0,
+   "totalBullets": 4,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "25% bullets start with action verbs (aim for 70%+)",
+    "only 4 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "blank bullets",
+  "input": [
+   "",
+   "   "
+  ],
+  "expect": {
+   "score": 10,
+   "quantifiedBullets": 0,
+   "totalBullets": 2,
+   "actionVerbCount": 0,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "0% bullets start with action verbs (aim for 70%+)",
+    "only 2 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "dotted capital i",
+  "input": [
+   "İmproved things"
+  ],
+  "expect": {
+   "score": 40,
+   "quantifiedBullets": 0,
+   "totalBullets": 1,
+   "actionVerbCount": 1,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "strong use of action verbs",
+    "only 1 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "tab and no-break space",
+  "input": [
+   "Built\tthings",
+   "Led people",
+   "﻿Managedall"
+  ],
+  "expect": {
+   "score": 49,
+   "quantifiedBullets": 0,
+   "totalBullets": 3,
+   "actionVerbCount": 2,
+   "highlights": [
+    "only 0% of bullets are quantified (add numbers, percentages, dollar amounts)",
+    "67% bullets start with action verbs (aim for 70%+)",
+    "only 3 experience bullets. consider adding more detail."
+   ]
+  }
+ },
+ {
+  "name": "empty",
+  "input": [],
+  "expect": {
+   "score": 0,
+   "quantifiedBullets": 0,
+   "totalBullets": 0,
+   "actionVerbCount": 0,
+   "highlights": [
+    "no experience bullets found"
+   ]
+  }
+ }
+]

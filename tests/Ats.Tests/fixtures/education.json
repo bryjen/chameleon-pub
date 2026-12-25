@@ -1,0 +1,949 @@
+[
+ {
+  "name": "degree phd",
+  "input": "phd",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: phd",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree ph.d",
+  "input": "ph.d",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: ph.d",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree doctor",
+  "input": "doctor",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: doctor",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree doctorate",
+  "input": "doctorate",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: doctor",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree master",
+  "input": "master",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: master",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree master's",
+  "input": "master's",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: master",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree mba",
+  "input": "mba",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: mba",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree ms",
+  "input": "ms",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: ms",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree m.s",
+  "input": "m.s",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: m.s",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree ma",
+  "input": "ma",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: ma",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree m.a",
+  "input": "m.a",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: m.a",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree m.b.a",
+  "input": "m.b.a",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: m.b.a",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree bachelor",
+  "input": "bachelor",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: bachelor",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree bachelor's",
+  "input": "bachelor's",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: bachelor",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree bs",
+  "input": "bs",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: bs",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree b.s",
+  "input": "b.s",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: b.s",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree ba",
+  "input": "ba",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: ba",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree b.a",
+  "input": "b.a",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: b.a",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree b.eng",
+  "input": "b.eng",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: b.eng",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree associate",
+  "input": "associate",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: associate",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree associate's",
+  "input": "associate's",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: associate",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree as",
+  "input": "as",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: as",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree a.s",
+  "input": "a.s",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: a.s",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree aa",
+  "input": "aa",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: aa",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree a.a",
+  "input": "a.a",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: a.a",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree diploma",
+  "input": "diploma",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: ma",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree certificate",
+  "input": "certificate",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: certificate",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "degree certification",
+  "input": "certification",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: certification",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"\"",
+  "input": "",
+  "expect": {
+   "score": 20,
+   "notes": [
+    "no education section found. most positions require at least a degree listing."
+   ]
+  }
+ },
+ {
+  "name": "\"   \\n \"",
+  "input": "   \n ",
+  "expect": {
+   "score": 20,
+   "notes": [
+    "no education section found. most positions require at least a degree listing."
+   ]
+  }
+ },
+ {
+  "name": "\"nothing here\"",
+  "input": "nothing here",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"PhD and BSc\"",
+  "input": "PhD and BSc",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "degree detected: phd",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"Studied mathematics at Springfield College 2020\"",
+  "input": "Studied mathematics at Springfield College 2020",
+  "expect": {
+   "score": 80,
+   "notes": [
+    "degree detected: ma",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"Diploma, Dawson College 2021\"",
+  "input": "Diploma, Dawson College 2021",
+  "expect": {
+   "score": 65,
+   "notes": [
+    "degree detected: ma",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"BSc Computer Science, MIT 2024\"",
+  "input": "BSc Computer Science, MIT 2024",
+  "expect": {
+   "score": 80,
+   "notes": [
+    "degree detected: bs",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"McGill University\"",
+  "input": "McGill University",
+  "expect": {
+   "score": 20,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"mcgill university\"",
+  "input": "mcgill university",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"MIT\"",
+  "input": "MIT",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"class of 1999\"",
+  "input": "class of 1999",
+  "expect": {
+   "score": 45,
+   "notes": [
+    "degree detected: as",
+    "institution name may not be clearly parseable",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"class of 2099\"",
+  "input": "class of 2099",
+  "expect": {
+   "score": 45,
+   "notes": [
+    "degree detected: as",
+    "institution name may not be clearly parseable",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"year 3024\"",
+  "input": "year 3024",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"x2024\"",
+  "input": "x2024",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"é2024é\"",
+  "input": "é2024é",
+  "expect": {
+   "score": 15,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"Studied in France\"",
+  "input": "Studied in France",
+  "expect": {
+   "score": 15,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"studied in france\"",
+  "input": "studied in france",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"Master of Arts\"",
+  "input": "Master of Arts",
+  "expect": {
+   "score": 45,
+   "notes": [
+    "degree detected: master",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"applied Physics\"",
+  "input": "applied Physics",
+  "expect": {
+   "score": 15,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"DESIGN school\"",
+  "input": "DESIGN school",
+  "expect": {
+   "score": 15,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "field of study detected"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA 3.85/4.0\"",
+  "input": "GPA 3.85/4.0",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (3.85)"
+   ]
+  }
+ },
+ {
+  "name": "\"gpa: 3.5\"",
+  "input": "gpa: 3.5",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (3.5)"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA: 3.49\"",
+  "input": "GPA: 3.49",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA 3.0\"",
+  "input": "GPA 3.0",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA 2.9\"",
+  "input": "GPA 2.9",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "consider removing GPA below 3.0 unless required"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA: 4.00\"",
+  "input": "GPA: 4.00",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (4)"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA: 3\"",
+  "input": "GPA: 3",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed"
+   ]
+  }
+ },
+ {
+  "name": "\"3.7 / 4\"",
+  "input": "3.7 / 4",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (3.7)"
+   ]
+  }
+ },
+ {
+  "name": "\"4.0/4\"",
+  "input": "4.0/4",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (4)"
+   ]
+  }
+ },
+ {
+  "name": "\"version 3.11 4\"",
+  "input": "version 3.11 4",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed"
+   ]
+  }
+ },
+ {
+  "name": "\"agpa 3.9\"",
+  "input": "agpa 3.9",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"GPA 9.75\"",
+  "input": "GPA 9.75",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "GPA listed",
+    "strong GPA (9.75)"
+   ]
+  }
+ },
+ {
+  "name": "\"Cum Laude\"",
+  "input": "Cum Laude",
+  "expect": {
+   "score": 30,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"magna cum laude\"",
+  "input": "magna cum laude",
+  "expect": {
+   "score": 40,
+   "notes": [
+    "degree detected: ma",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"summa cum laude\"",
+  "input": "summa cum laude",
+  "expect": {
+   "score": 40,
+   "notes": [
+    "degree detected: ma",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"Dean's List\"",
+  "input": "Dean's List",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"deans list\"",
+  "input": "deans list",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"dean list\"",
+  "input": "dean list",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"with honor\"",
+  "input": "with honor",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"Honors\"",
+  "input": "Honors",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"honours\"",
+  "input": "honours",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"with distinction\"",
+  "input": "with distinction",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ },
+ {
+  "name": "\"indistinct\"",
+  "input": "indistinct",
+  "expect": {
+   "score": 0,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study"
+   ]
+  }
+ },
+ {
+  "name": "\"éhonorsé\"",
+  "input": "éhonorsé",
+  "expect": {
+   "score": 10,
+   "notes": [
+    "no clear degree type found. ensure your degree is explicitly stated.",
+    "institution name may not be clearly parseable",
+    "no graduation date found. include your graduation year.",
+    "consider explicitly stating your field of study",
+    "academic honors detected"
+   ]
+  }
+ }
+]

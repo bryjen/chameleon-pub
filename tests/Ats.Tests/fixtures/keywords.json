@@ -1,0 +1,2341 @@
+[
+ {
+  "name": "exact, exact hits",
+  "input": {
+   "resume": "python and react developer",
+   "job": "React, Python, Docker",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "react",
+    "python"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, synonym hits",
+  "input": {
+   "resume": "k8s js postgres",
+   "job": "Kubernetes JavaScript PostgreSQL",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "kubernetes",
+    "javascript",
+    "postgresql"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, java in javascript",
+  "input": {
+   "resume": "javascript",
+   "job": "java",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "java"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, sql in nosql",
+  "input": {
+   "resume": "nosql",
+   "job": "sql",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "sql"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, age in management",
+  "input": {
+   "resume": "management",
+   "job": "age",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "age"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, two-letter terms",
+  "input": {
+   "resume": "ml ai go",
+   "job": "ML AI Go R UI",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 75,
+   "matched": [
+    "ml",
+    "ai",
+    "go"
+   ],
+   "missing": [
+    "ui"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, dot net",
+  "input": {
+   "resume": "dotnet developer",
+   "job": ".NET asp.net",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "net",
+    "asp.net"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, phrase only in the text",
+  "input": {
+   "resume": "managed amazon web services, machine learning",
+   "job": "amazon-web machine-learning web services",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "web",
+    "services"
+   ],
+   "missing": [
+    "amazon-web",
+    "machine-learning"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, resume has a longer term",
+  "input": {
+   "resume": "typescripting microservices",
+   "job": "typescript service",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "typescript",
+    "service"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, resume has a shorter term",
+  "input": {
+   "resume": "script",
+   "job": "typescript javascript",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "typescript",
+    "javascript"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, repeated job terms",
+  "input": {
+   "resume": "c#",
+   "job": "C# c# C# docker Docker",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "c#"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, blank job",
+  "input": {
+   "resume": "x",
+   "job": "   ",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, empty job",
+  "input": {
+   "resume": "x",
+   "job": "",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, stop-word job",
+  "input": {
+   "resume": "x",
+   "job": "the and of",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, chinese job",
+  "input": {
+   "resume": "anything",
+   "job": "负责分布式系统的设计与开发",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, empty resume",
+  "input": {
+   "resume": "",
+   "job": "python docker",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "python",
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, accented",
+  "input": {
+   "resume": "développeur sécurité",
+   "job": "Développeur SÉCURITÉ réseau",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "développeur",
+    "sécurit"
+   ],
+   "missing": [
+    "réseau"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, dotted capital i",
+  "input": {
+   "resume": "İstanbul",
+   "job": "istanbul İSTANBUL",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "stanbul"
+   ],
+   "missing": [
+    "istanbul"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "exact, sample job post",
+  "input": {
+   "resume": "Software developer. C#, .NET, JavaScript, TypeScript, React, SQL Server, PostgreSQL, Docker, Azure, CI/CD, Git, REST APIs, agile team, testing, code review.",
+   "job": "﻿Traditional surveys fall short in today’s world. That’s why we built ThoughtExchange, a platform powered by cutting-edge AI that helps leaders meaningfully connect with their communities and uncover immediate, actionable insights that drive real change.\n\nWe empower K12 leaders with the high-quality data they need to make informed decisions and create lasting impact. Our mission fuels everything we do, and we’re proud to work alongside a team of brilliant, curious, and collaborative individuals. \n\nAt ThoughtExchange, we’re reshaping how organizations engage their people for good. If you’re passionate about making a difference, we’d love to have you on the journey.\n\nThe Role: \n\nAs an Intermediate Software Developer at ThoughtExchange, you'll own the delivery of features and small-to-medium projects from start to finish. You'll have a real, visible impact on team outcomes, independently shipping moderately complex features with quality, reliability, and urgency. You'll be a technical owner within your team, working closely with Product and Design, and helping shape your team's technical direction, culture, and delivery excellence. This role is a great fit for someone with a strong foundation in software development who's ready to grow their system design skills and take on more ownership!\n\nHiring Timelines: \n\nWe're accepting applications now and will begin reviewing resumes in January 2027. Thanks for your patience over the holiday period. You'll hear from us once our review is underway.\n\nWhat You’ll Do: \n\n- Own the end-to-end delivery of moderately complex features and small-to-medium projects, from idea through production\n- Design, build, test, and maintain clean, reliable, well-documented code\n- Act as the technical owner for your features or projects, ensuring quality, performance, scalability, and security\n- Build and maintain automated tests to support safe, reliable deployments\n- Scope, estimate, and manage your own work, communicating progress, risks, and blockers clearly and on time\n- Independently debug issues and investigate unfamiliar parts of the codebase, including participating in the support rotation\n- Collaborate closely with Product, Design, and Engineering teammates on requirements, feasibility, and design\n- Actively participate in stand-ups, technical discussions, and code reviews, giving and receiving thoughtful feedback\n- Support and mentor more junior developers while helping improve team processes and ways of working\n- Build an understanding of our product, customers, and how your work connects to company goals\n\nWhat We’re Looking for:\n\n- 3+ years of professional experience in software development, computer science, or computer engineering (co-op/internship experience counts toward this)\n- Proficiency in at least one core programming language used by our teams (e.g., .NET, JavaScript, TypeScript), with the ability to independently deliver moderately complex features\n- Solid working knowledge of relational databases (e.g., SQL Server), including schema design, querying, and performance considerations\n- Experience working within a modern JavaScript/TypeScript ecosystem — frameworks, build tools, package managers, and debugging workflows\n- Hands-on experience writing and maintaining automated tests\n- Ability to scope, estimate, and execute moderately complex work with minimal guidance\n- Strong collaboration skills — you work well independently and as part of a cross-functional team\n- Clear written and verbal communication skills\n\nNice to Have:\n\n- Experience with system monitoring, logging, and observability tools (e.g., Sentry, Scalyr, Azure Logs)\n- Exposure to Flutter or similar cross-platform mobile frameworks\n- Working knowledge of cloud infrastructure concepts, preferably Azure\n- Comfort navigating and debugging unfamiliar areas of a production codebase\n- A growth mindset, a sense of ownership, and a willingness to mentor others\n\nSalary Range\n\nThe hiring range for this role is $109,150 -128,412 CAD. Your specific compensation within this range is determined based on your job-related skills, knowledge, experience, and our internal equity assessment. \n \nThis job posting is for an actual vacancy.\n\nWe do not use artificial intelligence (AI) to screen resumes or evaluate candidate fit against job criteria. All interview and hiring decisions are made by people.\n\nIf you don’t see yourself fully reflected in every job requirement listed in the posting above, we still encourage you to reach out, apply, and tell us more about yourself in your application. Research has shown that some individuals only apply when they feel 100% qualified. We are committed to removing obstacles to ensure we have the best talent. \n \nThoughtExchange prioritizes accessibility. Support is available upon request for candidates participating in all aspects of the selection process. Finally, we know from time to time, emergencies happen, and you may need to reschedule an interview - we understand and encourage you to be in communication without worrying about losing the opportunity or your credibility.\n \nWhat we offer: \nThoughtExchange wants to ensure our people are heard, supported, and cared for, so we invest in our employees. We continuously ask our employees what they need to ensure we're supporting their successes in the workplace and in life.\n \nWe are proud to offer our employees the following:\n \nBenefits & Well-Being: From day one, you’ll receive a benefits package focused on health & wellness that includes a generous time off policy, flexible extended benefits plan options, and company-wide wellness days off scheduled throughout the year. Our benefits package also includes maternity & parental leave top-up programs, as well as access to Maple & Inklbot, which support our employees' primary care, mental health, and wellness needs.\n \nFlexibility: We’ve been remote-first for over ten years. We’re contribution-focused and operate on mutual trust because we need you to feel empowered to be your best self. You know the circumstances in which you excel—where you work and how you structure your day.\n \nCulture: We walk the walk when it comes to our product, ensuring that no critical decisions are made without including our employees' perspectives. We value and prioritize everyone’s voice, so we use our anonymous, anti-bias platform to ensure people feel comfortable sharing their genuine thoughts and feedback.\n \nCompensation: We want you to do your best work, and part of that is being happy with your compensation. We pay fairly, considering the complexities of market rates, experience, location, and demand. We believe in pay transparency and pay equity. In addition to competitive pay and benefits, employees receive share options when joining the company.\n \nConnection: In addition to remote hubs of employees across Canada and the US and offices in Rossland and Vancouver, we get together as a company every few years in some pretty cool locations. We also connect virtually as a company every month and celebrate one another in our #gratitude Slack channel. \n \nGrowth: We host regular learning sessions. You also have access to an annual Professional Development stipend & Company Coach to ensure you can grow in your role & advance your career.",
+   "strategy": "exact"
+  },
+  "expect": {
+   "score": 2,
+   "matched": [
+    "team",
+    "software",
+    "developer",
+    "review",
+    "code",
+    "net",
+    "javascript",
+    "typescript",
+    "sql",
+    "server",
+    "azure"
+   ],
+   "missing": [
+    "traditional",
+    "surveys",
+    "fall",
+    "short",
+    "today’s",
+    "world",
+    "that’s",
+    "built",
+    "thoughtexchange",
+    "platform",
+    "powered",
+    "cutting-edge",
+    "ai",
+    "helps",
+    "leaders",
+    "meaningfully",
+    "connect",
+    "communities",
+    "uncover",
+    "immediate",
+    "actionable",
+    "insights",
+    "drive",
+    "real",
+    "change",
+    "empower",
+    "k12",
+    "high-quality",
+    "data",
+    "make",
+    "informed",
+    "decisions",
+    "create",
+    "lasting",
+    "impact",
+    "mission",
+    "fuels",
+    "everything",
+    "we’re",
+    "proud",
+    "work",
+    "alongside",
+    "brilliant",
+    "curious",
+    "collaborative",
+    "individuals",
+    "reshaping",
+    "organizations",
+    "engage",
+    "people",
+    "good",
+    "you’re",
+    "passionate",
+    "making",
+    "difference",
+    "we’d",
+    "love",
+    "journey",
+    "role",
+    "intermediate",
+    "you'll",
+    "delivery",
+    "features",
+    "small-to-medium",
+    "projects",
+    "start",
+    "finish",
+    "visible",
+    "outcomes",
+    "independently",
+    "shipping",
+    "moderately",
+    "complex",
+    "quality",
+    "reliability",
+    "urgency",
+    "technical",
+    "owner",
+    "within",
+    "working",
+    "closely",
+    "product",
+    "design",
+    "helping",
+    "shape",
+    "team's",
+    "direction",
+    "culture",
+    "excellence",
+    "great",
+    "fit",
+    "someone",
+    "strong",
+    "foundation",
+    "development",
+    "who's",
+    "ready",
+    "grow",
+    "system",
+    "skills",
+    "take",
+    "ownership",
+    "hiring",
+    "timelines",
+    "we're",
+    "accepting",
+    "applications",
+    "begin",
+    "reviewing",
+    "resumes",
+    "january",
+    "2027",
+    "thanks",
+    "patience",
+    "holiday",
+    "period",
+    "hear",
+    "once",
+    "underway",
+    "you’ll",
+    "end-to-end",
+    "idea",
+    "production",
+    "build",
+    "test",
+    "maintain",
+    "clean",
+    "reliable",
+    "well-documented",
+    "act",
+    "ensuring",
+    "performance",
+    "scalability",
+    "security",
+    "automated",
+    "tests",
+    "support",
+    "safe",
+    "deployments",
+    "scope",
+    "estimate",
+    "manage",
+    "communicating",
+    "progress",
+    "risks",
+    "blockers",
+    "clearly",
+    "time",
+    "debug",
+    "issues",
+    "investigate",
+    "unfamiliar",
+    "parts",
+    "codebase",
+    "including",
+    "participating",
+    "rotation",
+    "collaborate",
+    "engineering",
+    "teammates",
+    "requirements",
+    "feasibility",
+    "actively",
+    "participate",
+    "stand-ups",
+    "discussions",
+    "reviews",
+    "giving",
+    "receiving",
+    "thoughtful",
+    "feedback",
+    "mentor",
+    "junior",
+    "developers",
+    "improve",
+    "processes",
+    "ways",
+    "understanding",
+    "customers",
+    "connects",
+    "company",
+    "goals",
+    "looking",
+    "3+",
+    "years",
+    "professional",
+    "experience",
+    "computer",
+    "science",
+    "co-op/internship",
+    "counts",
+    "toward",
+    "proficiency",
+    "least",
+    "one",
+    "core",
+    "programming",
+    "language",
+    "used",
+    "teams",
+    "e.g",
+    "ability",
+    "deliver",
+    "solid",
+    "knowledge",
+    "relational",
+    "databases",
+    "schema",
+    "querying",
+    "considerations",
+    "modern",
+    "javascript/typescript",
+    "ecosystem",
+    "frameworks",
+    "tools",
+    "package",
+    "managers",
+    "debugging",
+    "workflows",
+    "hands-on",
+    "writing",
+    "maintaining",
+    "execute",
+    "minimal",
+    "guidance",
+    "collaboration",
+    "well",
+    "part",
+    "cross-functional",
+    "clear",
+    "written",
+    "verbal",
+    "communication",
+    "nice",
+    "monitoring",
+    "logging",
+    "observability",
+    "sentry",
+    "scalyr",
+    "logs",
+    "exposure",
+    "flutter",
+    "similar",
+    "cross-platform",
+    "mobile",
+    "cloud",
+    "infrastructure",
+    "concepts",
+    "preferably",
+    "comfort",
+    "navigating",
+    "areas",
+    "growth",
+    "mindset",
+    "sense",
+    "willingness",
+    "others",
+    "salary",
+    "range",
+    "109",
+    "150",
+    "128",
+    "412",
+    "cad",
+    "specific",
+    "compensation",
+    "determined",
+    "based",
+    "job-related",
+    "internal",
+    "equity",
+    "assessment",
+    "job",
+    "posting",
+    "actual",
+    "vacancy",
+    "use",
+    "artificial",
+    "intelligence",
+    "screen",
+    "evaluate",
+    "candidate",
+    "against",
+    "criteria",
+    "interview",
+    "made",
+    "don’t",
+    "see",
+    "yourself",
+    "fully",
+    "reflected",
+    "every",
+    "requirement",
+    "listed",
+    "still",
+    "encourage",
+    "reach",
+    "apply",
+    "tell",
+    "application",
+    "research",
+    "shown",
+    "feel",
+    "100",
+    "qualified",
+    "committed",
+    "removing",
+    "obstacles",
+    "ensure",
+    "best",
+    "talent",
+    "prioritizes",
+    "accessibility",
+    "available",
+    "upon",
+    "request",
+    "candidates",
+    "aspects",
+    "selection",
+    "process",
+    "finally",
+    "know",
+    "emergencies",
+    "happen",
+    "reschedule",
+    "understand",
+    "without",
+    "worrying",
+    "losing",
+    "opportunity",
+    "credibility",
+    "offer",
+    "wants",
+    "heard",
+    "supported",
+    "cared",
+    "invest",
+    "employees",
+    "continuously",
+    "ask",
+    "supporting",
+    "successes",
+    "workplace",
+    "life",
+    "following",
+    "benefits",
+    "well-being",
+    "day",
+    "receive",
+    "focused",
+    "health",
+    "wellness",
+    "includes",
+    "generous",
+    "off",
+    "policy",
+    "flexible",
+    "extended",
+    "plan",
+    "options",
+    "company-wide",
+    "days",
+    "scheduled",
+    "throughout",
+    "year",
+    "maternity",
+    "parental",
+    "leave",
+    "top-up",
+    "programs",
+    "access",
+    "maple",
+    "inklbot",
+    "primary",
+    "care",
+    "mental",
+    "needs",
+    "flexibility",
+    "we’ve",
+    "remote-first",
+    "ten",
+    "contribution-focused",
+    "operate",
+    "mutual",
+    "trust",
+    "empowered",
+    "self",
+    "circumstances",
+    "excel—where",
+    "structure",
+    "walk",
+    "comes",
+    "critical",
+    "perspectives",
+    "value",
+    "prioritize",
+    "everyone’s",
+    "voice",
+    "anonymous",
+    "anti-bias",
+    "comfortable",
+    "sharing",
+    "genuine",
+    "thoughts",
+    "want",
+    "happy",
+    "pay",
+    "fairly",
+    "considering",
+    "complexities",
+    "market",
+    "rates",
+    "location",
+    "demand",
+    "believe",
+    "transparency",
+    "addition",
+    "competitive",
+    "share",
+    "joining",
+    "connection",
+    "remote",
+    "hubs",
+    "across",
+    "canada",
+    "offices",
+    "rossland",
+    "vancouver",
+    "together",
+    "pretty",
+    "cool",
+    "locations",
+    "virtually",
+    "month",
+    "celebrate",
+    "another",
+    "#gratitude",
+    "slack",
+    "channel",
+    "host",
+    "regular",
+    "learning",
+    "sessions",
+    "annual",
+    "stipend",
+    "coach",
+    "advance",
+    "career"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, exact hits",
+  "input": {
+   "resume": "python and react developer",
+   "job": "React, Python, Docker",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "react",
+    "python"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, synonym hits",
+  "input": {
+   "resume": "k8s js postgres",
+   "job": "Kubernetes JavaScript PostgreSQL",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "kubernetes",
+    "javascript",
+    "postgresql"
+   ]
+  }
+ },
+ {
+  "name": "fuzzy, java in javascript",
+  "input": {
+   "resume": "javascript",
+   "job": "java",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "java"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, sql in nosql",
+  "input": {
+   "resume": "nosql",
+   "job": "sql",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "sql"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, age in management",
+  "input": {
+   "resume": "management",
+   "job": "age",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "age"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, two-letter terms",
+  "input": {
+   "resume": "ml ai go",
+   "job": "ML AI Go R UI",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 75,
+   "matched": [
+    "ml",
+    "ai",
+    "go"
+   ],
+   "missing": [
+    "ui"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, dot net",
+  "input": {
+   "resume": "dotnet developer",
+   "job": ".NET asp.net",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 40,
+   "matched": [],
+   "missing": [
+    "net"
+   ],
+   "synonymMatched": [
+    "asp.net"
+   ]
+  }
+ },
+ {
+  "name": "fuzzy, phrase only in the text",
+  "input": {
+   "resume": "managed amazon web services, machine learning",
+   "job": "amazon-web machine-learning web services",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "web",
+    "services"
+   ],
+   "missing": [
+    "amazon-web",
+    "machine-learning"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, resume has a longer term",
+  "input": {
+   "resume": "typescripting microservices",
+   "job": "typescript service",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "typescript",
+    "service"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, resume has a shorter term",
+  "input": {
+   "resume": "script",
+   "job": "typescript javascript",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "typescript",
+    "javascript"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, repeated job terms",
+  "input": {
+   "resume": "c#",
+   "job": "C# c# C# docker Docker",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "c#"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, blank job",
+  "input": {
+   "resume": "x",
+   "job": "   ",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, empty job",
+  "input": {
+   "resume": "x",
+   "job": "",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, stop-word job",
+  "input": {
+   "resume": "x",
+   "job": "the and of",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, chinese job",
+  "input": {
+   "resume": "anything",
+   "job": "负责分布式系统的设计与开发",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, empty resume",
+  "input": {
+   "resume": "",
+   "job": "python docker",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "python",
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, accented",
+  "input": {
+   "resume": "développeur sécurité",
+   "job": "Développeur SÉCURITÉ réseau",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "développeur",
+    "sécurit"
+   ],
+   "missing": [
+    "réseau"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, dotted capital i",
+  "input": {
+   "resume": "İstanbul",
+   "job": "istanbul İSTANBUL",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "stanbul"
+   ],
+   "missing": [
+    "istanbul"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "fuzzy, sample job post",
+  "input": {
+   "resume": "Software developer. C#, .NET, JavaScript, TypeScript, React, SQL Server, PostgreSQL, Docker, Azure, CI/CD, Git, REST APIs, agile team, testing, code review.",
+   "job": "﻿Traditional surveys fall short in today’s world. That’s why we built ThoughtExchange, a platform powered by cutting-edge AI that helps leaders meaningfully connect with their communities and uncover immediate, actionable insights that drive real change.\n\nWe empower K12 leaders with the high-quality data they need to make informed decisions and create lasting impact. Our mission fuels everything we do, and we’re proud to work alongside a team of brilliant, curious, and collaborative individuals. \n\nAt ThoughtExchange, we’re reshaping how organizations engage their people for good. If you’re passionate about making a difference, we’d love to have you on the journey.\n\nThe Role: \n\nAs an Intermediate Software Developer at ThoughtExchange, you'll own the delivery of features and small-to-medium projects from start to finish. You'll have a real, visible impact on team outcomes, independently shipping moderately complex features with quality, reliability, and urgency. You'll be a technical owner within your team, working closely with Product and Design, and helping shape your team's technical direction, culture, and delivery excellence. This role is a great fit for someone with a strong foundation in software development who's ready to grow their system design skills and take on more ownership!\n\nHiring Timelines: \n\nWe're accepting applications now and will begin reviewing resumes in January 2027. Thanks for your patience over the holiday period. You'll hear from us once our review is underway.\n\nWhat You’ll Do: \n\n- Own the end-to-end delivery of moderately complex features and small-to-medium projects, from idea through production\n- Design, build, test, and maintain clean, reliable, well-documented code\n- Act as the technical owner for your features or projects, ensuring quality, performance, scalability, and security\n- Build and maintain automated tests to support safe, reliable deployments\n- Scope, estimate, and manage your own work, communicating progress, risks, and blockers clearly and on time\n- Independently debug issues and investigate unfamiliar parts of the codebase, including participating in the support rotation\n- Collaborate closely with Product, Design, and Engineering teammates on requirements, feasibility, and design\n- Actively participate in stand-ups, technical discussions, and code reviews, giving and receiving thoughtful feedback\n- Support and mentor more junior developers while helping improve team processes and ways of working\n- Build an understanding of our product, customers, and how your work connects to company goals\n\nWhat We’re Looking for:\n\n- 3+ years of professional experience in software development, computer science, or computer engineering (co-op/internship experience counts toward this)\n- Proficiency in at least one core programming language used by our teams (e.g., .NET, JavaScript, TypeScript), with the ability to independently deliver moderately complex features\n- Solid working knowledge of relational databases (e.g., SQL Server), including schema design, querying, and performance considerations\n- Experience working within a modern JavaScript/TypeScript ecosystem — frameworks, build tools, package managers, and debugging workflows\n- Hands-on experience writing and maintaining automated tests\n- Ability to scope, estimate, and execute moderately complex work with minimal guidance\n- Strong collaboration skills — you work well independently and as part of a cross-functional team\n- Clear written and verbal communication skills\n\nNice to Have:\n\n- Experience with system monitoring, logging, and observability tools (e.g., Sentry, Scalyr, Azure Logs)\n- Exposure to Flutter or similar cross-platform mobile frameworks\n- Working knowledge of cloud infrastructure concepts, preferably Azure\n- Comfort navigating and debugging unfamiliar areas of a production codebase\n- A growth mindset, a sense of ownership, and a willingness to mentor others\n\nSalary Range\n\nThe hiring range for this role is $109,150 -128,412 CAD. Your specific compensation within this range is determined based on your job-related skills, knowledge, experience, and our internal equity assessment. \n \nThis job posting is for an actual vacancy.\n\nWe do not use artificial intelligence (AI) to screen resumes or evaluate candidate fit against job criteria. All interview and hiring decisions are made by people.\n\nIf you don’t see yourself fully reflected in every job requirement listed in the posting above, we still encourage you to reach out, apply, and tell us more about yourself in your application. Research has shown that some individuals only apply when they feel 100% qualified. We are committed to removing obstacles to ensure we have the best talent. \n \nThoughtExchange prioritizes accessibility. Support is available upon request for candidates participating in all aspects of the selection process. Finally, we know from time to time, emergencies happen, and you may need to reschedule an interview - we understand and encourage you to be in communication without worrying about losing the opportunity or your credibility.\n \nWhat we offer: \nThoughtExchange wants to ensure our people are heard, supported, and cared for, so we invest in our employees. We continuously ask our employees what they need to ensure we're supporting their successes in the workplace and in life.\n \nWe are proud to offer our employees the following:\n \nBenefits & Well-Being: From day one, you’ll receive a benefits package focused on health & wellness that includes a generous time off policy, flexible extended benefits plan options, and company-wide wellness days off scheduled throughout the year. Our benefits package also includes maternity & parental leave top-up programs, as well as access to Maple & Inklbot, which support our employees' primary care, mental health, and wellness needs.\n \nFlexibility: We’ve been remote-first for over ten years. We’re contribution-focused and operate on mutual trust because we need you to feel empowered to be your best self. You know the circumstances in which you excel—where you work and how you structure your day.\n \nCulture: We walk the walk when it comes to our product, ensuring that no critical decisions are made without including our employees' perspectives. We value and prioritize everyone’s voice, so we use our anonymous, anti-bias platform to ensure people feel comfortable sharing their genuine thoughts and feedback.\n \nCompensation: We want you to do your best work, and part of that is being happy with your compensation. We pay fairly, considering the complexities of market rates, experience, location, and demand. We believe in pay transparency and pay equity. In addition to competitive pay and benefits, employees receive share options when joining the company.\n \nConnection: In addition to remote hubs of employees across Canada and the US and offices in Rossland and Vancouver, we get together as a company every few years in some pretty cool locations. We also connect virtually as a company every month and celebrate one another in our #gratitude Slack channel. \n \nGrowth: We host regular learning sessions. You also have access to an annual Professional Development stipend & Company Coach to ensure you can grow in your role & advance your career.",
+   "strategy": "fuzzy"
+  },
+  "expect": {
+   "score": 2,
+   "matched": [
+    "team",
+    "software",
+    "developer",
+    "review",
+    "code",
+    "net",
+    "javascript",
+    "typescript",
+    "sql",
+    "server",
+    "azure"
+   ],
+   "missing": [
+    "traditional",
+    "surveys",
+    "fall",
+    "short",
+    "today’s",
+    "world",
+    "that’s",
+    "built",
+    "thoughtexchange",
+    "platform",
+    "powered",
+    "cutting-edge",
+    "ai",
+    "helps",
+    "leaders",
+    "meaningfully",
+    "connect",
+    "communities",
+    "uncover",
+    "immediate",
+    "actionable",
+    "insights",
+    "drive",
+    "real",
+    "change",
+    "empower",
+    "k12",
+    "high-quality",
+    "data",
+    "make",
+    "informed",
+    "decisions",
+    "create",
+    "lasting",
+    "impact",
+    "mission",
+    "fuels",
+    "everything",
+    "we’re",
+    "proud",
+    "work",
+    "alongside",
+    "brilliant",
+    "curious",
+    "collaborative",
+    "individuals",
+    "reshaping",
+    "organizations",
+    "engage",
+    "people",
+    "good",
+    "you’re",
+    "passionate",
+    "making",
+    "difference",
+    "we’d",
+    "love",
+    "journey",
+    "role",
+    "intermediate",
+    "you'll",
+    "delivery",
+    "features",
+    "small-to-medium",
+    "projects",
+    "start",
+    "finish",
+    "visible",
+    "outcomes",
+    "independently",
+    "shipping",
+    "moderately",
+    "complex",
+    "quality",
+    "reliability",
+    "urgency",
+    "technical",
+    "owner",
+    "within",
+    "working",
+    "closely",
+    "product",
+    "design",
+    "helping",
+    "shape",
+    "team's",
+    "direction",
+    "culture",
+    "excellence",
+    "great",
+    "fit",
+    "someone",
+    "strong",
+    "foundation",
+    "development",
+    "who's",
+    "ready",
+    "grow",
+    "system",
+    "skills",
+    "take",
+    "ownership",
+    "hiring",
+    "timelines",
+    "we're",
+    "accepting",
+    "applications",
+    "begin",
+    "reviewing",
+    "resumes",
+    "january",
+    "2027",
+    "thanks",
+    "patience",
+    "holiday",
+    "period",
+    "hear",
+    "once",
+    "underway",
+    "you’ll",
+    "end-to-end",
+    "idea",
+    "production",
+    "build",
+    "test",
+    "maintain",
+    "clean",
+    "reliable",
+    "well-documented",
+    "act",
+    "ensuring",
+    "performance",
+    "scalability",
+    "security",
+    "automated",
+    "tests",
+    "support",
+    "safe",
+    "deployments",
+    "scope",
+    "estimate",
+    "manage",
+    "communicating",
+    "progress",
+    "risks",
+    "blockers",
+    "clearly",
+    "time",
+    "debug",
+    "issues",
+    "investigate",
+    "unfamiliar",
+    "parts",
+    "codebase",
+    "including",
+    "participating",
+    "rotation",
+    "collaborate",
+    "engineering",
+    "teammates",
+    "requirements",
+    "feasibility",
+    "actively",
+    "participate",
+    "stand-ups",
+    "discussions",
+    "reviews",
+    "giving",
+    "receiving",
+    "thoughtful",
+    "feedback",
+    "mentor",
+    "junior",
+    "developers",
+    "improve",
+    "processes",
+    "ways",
+    "understanding",
+    "customers",
+    "connects",
+    "company",
+    "goals",
+    "looking",
+    "3+",
+    "years",
+    "professional",
+    "experience",
+    "computer",
+    "science",
+    "co-op/internship",
+    "counts",
+    "toward",
+    "proficiency",
+    "least",
+    "one",
+    "core",
+    "programming",
+    "language",
+    "used",
+    "teams",
+    "e.g",
+    "ability",
+    "deliver",
+    "solid",
+    "knowledge",
+    "relational",
+    "databases",
+    "schema",
+    "querying",
+    "considerations",
+    "modern",
+    "javascript/typescript",
+    "ecosystem",
+    "frameworks",
+    "tools",
+    "package",
+    "managers",
+    "debugging",
+    "workflows",
+    "hands-on",
+    "writing",
+    "maintaining",
+    "execute",
+    "minimal",
+    "guidance",
+    "collaboration",
+    "well",
+    "part",
+    "cross-functional",
+    "clear",
+    "written",
+    "verbal",
+    "communication",
+    "nice",
+    "monitoring",
+    "logging",
+    "observability",
+    "sentry",
+    "scalyr",
+    "logs",
+    "exposure",
+    "flutter",
+    "similar",
+    "cross-platform",
+    "mobile",
+    "cloud",
+    "infrastructure",
+    "concepts",
+    "preferably",
+    "comfort",
+    "navigating",
+    "areas",
+    "growth",
+    "mindset",
+    "sense",
+    "willingness",
+    "others",
+    "salary",
+    "range",
+    "109",
+    "150",
+    "128",
+    "412",
+    "cad",
+    "specific",
+    "compensation",
+    "determined",
+    "based",
+    "job-related",
+    "internal",
+    "equity",
+    "assessment",
+    "job",
+    "posting",
+    "actual",
+    "vacancy",
+    "use",
+    "artificial",
+    "intelligence",
+    "screen",
+    "evaluate",
+    "candidate",
+    "against",
+    "criteria",
+    "interview",
+    "made",
+    "don’t",
+    "see",
+    "yourself",
+    "fully",
+    "reflected",
+    "every",
+    "requirement",
+    "listed",
+    "still",
+    "encourage",
+    "reach",
+    "apply",
+    "tell",
+    "application",
+    "research",
+    "shown",
+    "feel",
+    "100",
+    "qualified",
+    "committed",
+    "removing",
+    "obstacles",
+    "ensure",
+    "best",
+    "talent",
+    "prioritizes",
+    "accessibility",
+    "available",
+    "upon",
+    "request",
+    "candidates",
+    "aspects",
+    "selection",
+    "process",
+    "finally",
+    "know",
+    "emergencies",
+    "happen",
+    "reschedule",
+    "understand",
+    "without",
+    "worrying",
+    "losing",
+    "opportunity",
+    "credibility",
+    "offer",
+    "wants",
+    "heard",
+    "supported",
+    "cared",
+    "invest",
+    "employees",
+    "continuously",
+    "ask",
+    "supporting",
+    "successes",
+    "workplace",
+    "life",
+    "following",
+    "benefits",
+    "well-being",
+    "day",
+    "receive",
+    "focused",
+    "health",
+    "wellness",
+    "includes",
+    "generous",
+    "off",
+    "policy",
+    "flexible",
+    "extended",
+    "plan",
+    "options",
+    "company-wide",
+    "days",
+    "scheduled",
+    "throughout",
+    "year",
+    "maternity",
+    "parental",
+    "leave",
+    "top-up",
+    "programs",
+    "access",
+    "maple",
+    "inklbot",
+    "primary",
+    "care",
+    "mental",
+    "needs",
+    "flexibility",
+    "we’ve",
+    "remote-first",
+    "ten",
+    "contribution-focused",
+    "operate",
+    "mutual",
+    "trust",
+    "empowered",
+    "self",
+    "circumstances",
+    "excel—where",
+    "structure",
+    "walk",
+    "comes",
+    "critical",
+    "perspectives",
+    "value",
+    "prioritize",
+    "everyone’s",
+    "voice",
+    "anonymous",
+    "anti-bias",
+    "comfortable",
+    "sharing",
+    "genuine",
+    "thoughts",
+    "want",
+    "happy",
+    "pay",
+    "fairly",
+    "considering",
+    "complexities",
+    "market",
+    "rates",
+    "location",
+    "demand",
+    "believe",
+    "transparency",
+    "addition",
+    "competitive",
+    "share",
+    "joining",
+    "connection",
+    "remote",
+    "hubs",
+    "across",
+    "canada",
+    "offices",
+    "rossland",
+    "vancouver",
+    "together",
+    "pretty",
+    "cool",
+    "locations",
+    "virtually",
+    "month",
+    "celebrate",
+    "another",
+    "#gratitude",
+    "slack",
+    "channel",
+    "host",
+    "regular",
+    "learning",
+    "sessions",
+    "annual",
+    "stipend",
+    "coach",
+    "advance",
+    "career"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, exact hits",
+  "input": {
+   "resume": "python and react developer",
+   "job": "React, Python, Docker",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "react",
+    "python"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, synonym hits",
+  "input": {
+   "resume": "k8s js postgres",
+   "job": "Kubernetes JavaScript PostgreSQL",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "kubernetes",
+    "javascript",
+    "postgresql"
+   ]
+  }
+ },
+ {
+  "name": "semantic, java in javascript",
+  "input": {
+   "resume": "javascript",
+   "job": "java",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "java"
+   ]
+  }
+ },
+ {
+  "name": "semantic, sql in nosql",
+  "input": {
+   "resume": "nosql",
+   "job": "sql",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "sql"
+   ]
+  }
+ },
+ {
+  "name": "semantic, age in management",
+  "input": {
+   "resume": "management",
+   "job": "age",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "age"
+   ]
+  }
+ },
+ {
+  "name": "semantic, two-letter terms",
+  "input": {
+   "resume": "ml ai go",
+   "job": "ML AI Go R UI",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 75,
+   "matched": [
+    "ml",
+    "ai",
+    "go"
+   ],
+   "missing": [
+    "ui"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, dot net",
+  "input": {
+   "resume": "dotnet developer",
+   "job": ".NET asp.net",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "net",
+    "asp.net"
+   ]
+  }
+ },
+ {
+  "name": "semantic, phrase only in the text",
+  "input": {
+   "resume": "managed amazon web services, machine learning",
+   "job": "amazon-web machine-learning web services",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 90,
+   "matched": [
+    "web",
+    "services"
+   ],
+   "missing": [],
+   "synonymMatched": [
+    "amazon-web",
+    "machine-learning"
+   ]
+  }
+ },
+ {
+  "name": "semantic, resume has a longer term",
+  "input": {
+   "resume": "typescripting microservices",
+   "job": "typescript service",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "typescript",
+    "service"
+   ]
+  }
+ },
+ {
+  "name": "semantic, resume has a shorter term",
+  "input": {
+   "resume": "script",
+   "job": "typescript javascript",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 80,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": [
+    "typescript",
+    "javascript"
+   ]
+  }
+ },
+ {
+  "name": "semantic, repeated job terms",
+  "input": {
+   "resume": "c#",
+   "job": "C# c# C# docker Docker",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 50,
+   "matched": [
+    "c#"
+   ],
+   "missing": [
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, blank job",
+  "input": {
+   "resume": "x",
+   "job": "   ",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, empty job",
+  "input": {
+   "resume": "x",
+   "job": "",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, stop-word job",
+  "input": {
+   "resume": "x",
+   "job": "the and of",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, chinese job",
+  "input": {
+   "resume": "anything",
+   "job": "负责分布式系统的设计与开发",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 100,
+   "matched": [],
+   "missing": [],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, empty resume",
+  "input": {
+   "resume": "",
+   "job": "python docker",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 0,
+   "matched": [],
+   "missing": [
+    "python",
+    "docker"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, accented",
+  "input": {
+   "resume": "développeur sécurité",
+   "job": "Développeur SÉCURITÉ réseau",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 67,
+   "matched": [
+    "développeur",
+    "sécurit"
+   ],
+   "missing": [
+    "réseau"
+   ],
+   "synonymMatched": []
+  }
+ },
+ {
+  "name": "semantic, dotted capital i",
+  "input": {
+   "resume": "İstanbul",
+   "job": "istanbul İSTANBUL",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 90,
+   "matched": [
+    "stanbul"
+   ],
+   "missing": [],
+   "synonymMatched": [
+    "istanbul"
+   ]
+  }
+ },
+ {
+  "name": "semantic, sample job post",
+  "input": {
+   "resume": "Software developer. C#, .NET, JavaScript, TypeScript, React, SQL Server, PostgreSQL, Docker, Azure, CI/CD, Git, REST APIs, agile team, testing, code review.",
+   "job": "﻿Traditional surveys fall short in today’s world. That’s why we built ThoughtExchange, a platform powered by cutting-edge AI that helps leaders meaningfully connect with their communities and uncover immediate, actionable insights that drive real change.\n\nWe empower K12 leaders with the high-quality data they need to make informed decisions and create lasting impact. Our mission fuels everything we do, and we’re proud to work alongside a team of brilliant, curious, and collaborative individuals. \n\nAt ThoughtExchange, we’re reshaping how organizations engage their people for good. If you’re passionate about making a difference, we’d love to have you on the journey.\n\nThe Role: \n\nAs an Intermediate Software Developer at ThoughtExchange, you'll own the delivery of features and small-to-medium projects from start to finish. You'll have a real, visible impact on team outcomes, independently shipping moderately complex features with quality, reliability, and urgency. You'll be a technical owner within your team, working closely with Product and Design, and helping shape your team's technical direction, culture, and delivery excellence. This role is a great fit for someone with a strong foundation in software development who's ready to grow their system design skills and take on more ownership!\n\nHiring Timelines: \n\nWe're accepting applications now and will begin reviewing resumes in January 2027. Thanks for your patience over the holiday period. You'll hear from us once our review is underway.\n\nWhat You’ll Do: \n\n- Own the end-to-end delivery of moderately complex features and small-to-medium projects, from idea through production\n- Design, build, test, and maintain clean, reliable, well-documented code\n- Act as the technical owner for your features or projects, ensuring quality, performance, scalability, and security\n- Build and maintain automated tests to support safe, reliable deployments\n- Scope, estimate, and manage your own work, communicating progress, risks, and blockers clearly and on time\n- Independently debug issues and investigate unfamiliar parts of the codebase, including participating in the support rotation\n- Collaborate closely with Product, Design, and Engineering teammates on requirements, feasibility, and design\n- Actively participate in stand-ups, technical discussions, and code reviews, giving and receiving thoughtful feedback\n- Support and mentor more junior developers while helping improve team processes and ways of working\n- Build an understanding of our product, customers, and how your work connects to company goals\n\nWhat We’re Looking for:\n\n- 3+ years of professional experience in software development, computer science, or computer engineering (co-op/internship experience counts toward this)\n- Proficiency in at least one core programming language used by our teams (e.g., .NET, JavaScript, TypeScript), with the ability to independently deliver moderately complex features\n- Solid working knowledge of relational databases (e.g., SQL Server), including schema design, querying, and performance considerations\n- Experience working within a modern JavaScript/TypeScript ecosystem — frameworks, build tools, package managers, and debugging workflows\n- Hands-on experience writing and maintaining automated tests\n- Ability to scope, estimate, and execute moderately complex work with minimal guidance\n- Strong collaboration skills — you work well independently and as part of a cross-functional team\n- Clear written and verbal communication skills\n\nNice to Have:\n\n- Experience with system monitoring, logging, and observability tools (e.g., Sentry, Scalyr, Azure Logs)\n- Exposure to Flutter or similar cross-platform mobile frameworks\n- Working knowledge of cloud infrastructure concepts, preferably Azure\n- Comfort navigating and debugging unfamiliar areas of a production codebase\n- A growth mindset, a sense of ownership, and a willingness to mentor others\n\nSalary Range\n\nThe hiring range for this role is $109,150 -128,412 CAD. Your specific compensation within this range is determined based on your job-related skills, knowledge, experience, and our internal equity assessment. \n \nThis job posting is for an actual vacancy.\n\nWe do not use artificial intelligence (AI) to screen resumes or evaluate candidate fit against job criteria. All interview and hiring decisions are made by people.\n\nIf you don’t see yourself fully reflected in every job requirement listed in the posting above, we still encourage you to reach out, apply, and tell us more about yourself in your application. Research has shown that some individuals only apply when they feel 100% qualified. We are committed to removing obstacles to ensure we have the best talent. \n \nThoughtExchange prioritizes accessibility. Support is available upon request for candidates participating in all aspects of the selection process. Finally, we know from time to time, emergencies happen, and you may need to reschedule an interview - we understand and encourage you to be in communication without worrying about losing the opportunity or your credibility.\n \nWhat we offer: \nThoughtExchange wants to ensure our people are heard, supported, and cared for, so we invest in our employees. We continuously ask our employees what they need to ensure we're supporting their successes in the workplace and in life.\n \nWe are proud to offer our employees the following:\n \nBenefits & Well-Being: From day one, you’ll receive a benefits package focused on health & wellness that includes a generous time off policy, flexible extended benefits plan options, and company-wide wellness days off scheduled throughout the year. Our benefits package also includes maternity & parental leave top-up programs, as well as access to Maple & Inklbot, which support our employees' primary care, mental health, and wellness needs.\n \nFlexibility: We’ve been remote-first for over ten years. We’re contribution-focused and operate on mutual trust because we need you to feel empowered to be your best self. You know the circumstances in which you excel—where you work and how you structure your day.\n \nCulture: We walk the walk when it comes to our product, ensuring that no critical decisions are made without including our employees' perspectives. We value and prioritize everyone’s voice, so we use our anonymous, anti-bias platform to ensure people feel comfortable sharing their genuine thoughts and feedback.\n \nCompensation: We want you to do your best work, and part of that is being happy with your compensation. We pay fairly, considering the complexities of market rates, experience, location, and demand. We believe in pay transparency and pay equity. In addition to competitive pay and benefits, employees receive share options when joining the company.\n \nConnection: In addition to remote hubs of employees across Canada and the US and offices in Rossland and Vancouver, we get together as a company every few years in some pretty cool locations. We also connect virtually as a company every month and celebrate one another in our #gratitude Slack channel. \n \nGrowth: We host regular learning sessions. You also have access to an annual Professional Development stipend & Company Coach to ensure you can grow in your role & advance your career.",
+   "strategy": "semantic"
+  },
+  "expect": {
+   "score": 4,
+   "matched": [
+    "team",
+    "software",
+    "developer",
+    "review",
+    "code",
+    "net",
+    "javascript",
+    "typescript",
+    "sql",
+    "server",
+    "azure"
+   ],
+   "missing": [
+    "traditional",
+    "surveys",
+    "fall",
+    "short",
+    "today’s",
+    "world",
+    "that’s",
+    "built",
+    "thoughtexchange",
+    "platform",
+    "powered",
+    "cutting-edge",
+    "ai",
+    "helps",
+    "leaders",
+    "meaningfully",
+    "connect",
+    "communities",
+    "uncover",
+    "immediate",
+    "actionable",
+    "insights",
+    "drive",
+    "real",
+    "change",
+    "empower",
+    "k12",
+    "high-quality",
+    "data",
+    "make",
+    "informed",
+    "decisions",
+    "create",
+    "lasting",
+    "impact",
+    "mission",
+    "fuels",
+    "everything",
+    "we’re",
+    "proud",
+    "work",
+    "alongside",
+    "brilliant",
+    "curious",
+    "collaborative",
+    "individuals",
+    "reshaping",
+    "organizations",
+    "engage",
+    "people",
+    "good",
+    "you’re",
+    "passionate",
+    "making",
+    "difference",
+    "we’d",
+    "love",
+    "journey",
+    "role",
+    "intermediate",
+    "you'll",
+    "delivery",
+    "features",
+    "small-to-medium",
+    "projects",
+    "start",
+    "finish",
+    "visible",
+    "outcomes",
+    "independently",
+    "shipping",
+    "moderately",
+    "complex",
+    "quality",
+    "reliability",
+    "urgency",
+    "technical",
+    "owner",
+    "within",
+    "working",
+    "closely",
+    "product",
+    "design",
+    "helping",
+    "shape",
+    "direction",
+    "culture",
+    "excellence",
+    "great",
+    "fit",
+    "someone",
+    "strong",
+    "foundation",
+    "development",
+    "who's",
+    "ready",
+    "grow",
+    "system",
+    "skills",
+    "take",
+    "ownership",
+    "hiring",
+    "timelines",
+    "we're",
+    "accepting",
+    "applications",
+    "begin",
+    "resumes",
+    "january",
+    "2027",
+    "thanks",
+    "patience",
+    "holiday",
+    "period",
+    "hear",
+    "once",
+    "underway",
+    "you’ll",
+    "end-to-end",
+    "idea",
+    "production",
+    "build",
+    "maintain",
+    "clean",
+    "reliable",
+    "well-documented",
+    "ensuring",
+    "performance",
+    "scalability",
+    "security",
+    "automated",
+    "tests",
+    "support",
+    "safe",
+    "deployments",
+    "scope",
+    "estimate",
+    "manage",
+    "communicating",
+    "progress",
+    "risks",
+    "blockers",
+    "clearly",
+    "time",
+    "debug",
+    "issues",
+    "investigate",
+    "unfamiliar",
+    "parts",
+    "including",
+    "participating",
+    "rotation",
+    "collaborate",
+    "engineering",
+    "requirements",
+    "feasibility",
+    "actively",
+    "participate",
+    "stand-ups",
+    "discussions",
+    "giving",
+    "receiving",
+    "thoughtful",
+    "feedback",
+    "mentor",
+    "junior",
+    "improve",
+    "processes",
+    "ways",
+    "understanding",
+    "customers",
+    "connects",
+    "company",
+    "goals",
+    "looking",
+    "3+",
+    "years",
+    "professional",
+    "experience",
+    "computer",
+    "science",
+    "co-op/internship",
+    "counts",
+    "toward",
+    "proficiency",
+    "least",
+    "one",
+    "core",
+    "programming",
+    "language",
+    "used",
+    "e.g",
+    "ability",
+    "deliver",
+    "solid",
+    "knowledge",
+    "relational",
+    "databases",
+    "schema",
+    "querying",
+    "considerations",
+    "modern",
+    "ecosystem",
+    "frameworks",
+    "tools",
+    "package",
+    "managers",
+    "debugging",
+    "workflows",
+    "hands-on",
+    "writing",
+    "maintaining",
+    "execute",
+    "minimal",
+    "guidance",
+    "collaboration",
+    "well",
+    "part",
+    "cross-functional",
+    "clear",
+    "written",
+    "verbal",
+    "communication",
+    "nice",
+    "monitoring",
+    "logging",
+    "observability",
+    "sentry",
+    "scalyr",
+    "logs",
+    "exposure",
+    "flutter",
+    "similar",
+    "cross-platform",
+    "mobile",
+    "cloud",
+    "infrastructure",
+    "concepts",
+    "preferably",
+    "comfort",
+    "navigating",
+    "areas",
+    "growth",
+    "mindset",
+    "sense",
+    "willingness",
+    "others",
+    "salary",
+    "range",
+    "109",
+    "150",
+    "128",
+    "412",
+    "cad",
+    "specific",
+    "compensation",
+    "determined",
+    "based",
+    "job-related",
+    "internal",
+    "equity",
+    "assessment",
+    "job",
+    "posting",
+    "actual",
+    "vacancy",
+    "use",
+    "artificial",
+    "intelligence",
+    "screen",
+    "evaluate",
+    "candidate",
+    "against",
+    "criteria",
+    "interview",
+    "made",
+    "don’t",
+    "see",
+    "yourself",
+    "fully",
+    "reflected",
+    "every",
+    "requirement",
+    "listed",
+    "still",
+    "encourage",
+    "reach",
+    "apply",
+    "tell",
+    "application",
+    "research",
+    "shown",
+    "feel",
+    "100",
+    "qualified",
+    "committed",
+    "removing",
+    "obstacles",
+    "ensure",
+    "best",
+    "talent",
+    "prioritizes",
+    "accessibility",
+    "available",
+    "upon",
+    "request",
+    "candidates",
+    "aspects",
+    "selection",
+    "process",
+    "finally",
+    "know",
+    "emergencies",
+    "happen",
+    "reschedule",
+    "understand",
+    "without",
+    "worrying",
+    "losing",
+    "opportunity",
+    "credibility",
+    "offer",
+    "wants",
+    "heard",
+    "supported",
+    "cared",
+    "invest",
+    "employees",
+    "continuously",
+    "ask",
+    "supporting",
+    "successes",
+    "workplace",
+    "life",
+    "following",
+    "benefits",
+    "well-being",
+    "day",
+    "receive",
+    "focused",
+    "health",
+    "wellness",
+    "includes",
+    "generous",
+    "off",
+    "policy",
+    "flexible",
+    "extended",
+    "plan",
+    "options",
+    "company-wide",
+    "days",
+    "scheduled",
+    "throughout",
+    "year",
+    "maternity",
+    "parental",
+    "leave",
+    "top-up",
+    "programs",
+    "access",
+    "maple",
+    "inklbot",
+    "primary",
+    "care",
+    "mental",
+    "needs",
+    "flexibility",
+    "we’ve",
+    "remote-first",
+    "ten",
+    "contribution-focused",
+    "operate",
+    "mutual",
+    "trust",
+    "empowered",
+    "self",
+    "circumstances",
+    "excel—where",
+    "structure",
+    "walk",
+    "comes",
+    "critical",
+    "perspectives",
+    "value",
+    "prioritize",
+    "everyone’s",
+    "voice",
+    "anonymous",
+    "anti-bias",
+    "comfortable",
+    "sharing",
+    "genuine",
+    "thoughts",
+    "want",
+    "happy",
+    "pay",
+    "fairly",
+    "considering",
+    "complexities",
+    "market",
+    "rates",
+    "location",
+    "demand",
+    "believe",
+    "transparency",
+    "addition",
+    "competitive",
+    "share",
+    "joining",
+    "connection",
+    "remote",
+    "hubs",
+    "across",
+    "canada",
+    "offices",
+    "rossland",
+    "vancouver",
+    "together",
+    "pretty",
+    "cool",
+    "locations",
+    "virtually",
+    "month",
+    "celebrate",
+    "another",
+    "#gratitude",
+    "slack",
+    "channel",
+    "host",
+    "regular",
+    "learning",
+    "sessions",
+    "annual",
+    "stipend",
+    "coach",
+    "advance",
+    "career"
+   ],
+   "synonymMatched": [
+    "team's",
+    "reviewing",
+    "test",
+    "act",
+    "codebase",
+    "teammates",
+    "reviews",
+    "developers",
+    "teams",
+    "javascript/typescript"
+   ]
+  }
+ }
+]

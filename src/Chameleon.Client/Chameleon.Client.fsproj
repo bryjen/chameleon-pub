@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Shadcn\Primitives\ReactCompat.fs" />
+    <Compile Include="Shadcn\Primitives\Props.fs" />
+    <Compile Include="Shadcn\Primitives\RadixUI.fs" />
+    <Compile Include="Shadcn\Primitives\Shadcn.fs" />
+    <Compile Include="Shadcn\Primitives\Icons.fs" />
+    <Compile Include="IslandRuntime.fs" />
+    <Compile Include="Charts\RadarChart.fs" />
+    <Compile Include="Charts\DonutChart.fs" />
+    <Compile Include="Shadcn\SelectMenu.fs" />
+    <Compile Include="Shadcn\Overlay.fs" />
+    <Compile Include="Islands\ClientButtonSample.fs" />
+    <Compile Include="Islands\TailorLogs.fs" />
+    <Compile Include="Islands\TailorJob.fs" />
+    <Compile Include="Islands\CoverEditor.fs" />
+    <Compile Include="Islands\AtsTier.fs" />
+    <Compile Include="Islands\AtsDetails.fs" />
+    <Compile Include="Islands\AtsPanel.fs" />
+    <Compile Include="Islands\DetectorPanel.fs" />
+    <Compile Include="Main.fs" />
+    <Content Include="vite.config.js" />
+    <Content Include="package.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Browser.Dom" Version="2.20.0" />
+    <PackageReference Include="Fable.Browser.EventSource" Version="1.0.0" />
+    <PackageReference Include="Fable.Browser.Url" Version="1.4.0" />
+    <PackageReference Include="Fable.Elmish" Version="5.0.2" />
+    <PackageReference Include="Fable.Elmish.React" Version="5.6.0" />
+    <PackageReference Include="Fable.Fetch" Version="2.7.0" />
+    <PackageReference Include="Fable.Promise" Version="3.3.0" />
+      
+    <PackageReference Include="Feliz" Version="3.4.0" />
+    <PackageReference Include="Feliz.UseElmish" Version="5.0.0" />
+    <PackageReference Include="Thoth.Json.JavaScript" Version="0.6.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Chameleon.Common\Chameleon.Common.fsproj" />
+  </ItemGroup>
+
+</Project>

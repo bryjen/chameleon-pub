@@ -1,0 +1,52 @@
+# ---- .NET / F# ----
+bin/
+obj/
+*.user
+*.suo
+project.lock.json
+artifacts/
+
+# ---- Rider / JetBrains ----
+.idea/
+*.sln.iml
+
+# ---- Visual Studio ----
+.vs/
+
+# ---- Fable ----
+.fable-out/
+fable_modules/
+.fable/
+*.fs.js
+*.fs.js.map
+
+# ---- Node / npm / Vite (in src/Chameleon.Client) ----
+node_modules/
+npm-debug.log*
+.vite/
+dist/
+
+# ---- Vite build output served by the server ----
+src/Chameleon.Server/WebRoot/js/
+
+# ---- Env / secrets ----
+.env
+.env.*
+appsettings.*.local.json
+appsettings.json
+appsettings.Development.json
+appsettings.Production.json
+
+
+# ---- Logs ----
+*.log
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+nul
+/context
+_build_out
+/out
+

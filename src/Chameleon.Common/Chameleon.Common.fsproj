@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <LangVersion>11.0</LangVersion>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Types.fs" />
+        <Compile Include="Reports.fs" />
+        <Compile Include="Mounts.fs" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="FsToolkit.ErrorHandling" Version="5.2.0" />
+      <PackageReference Include="Thoth.Json.Core" Version="0.10.1" />
+      <PackageReference Include="Thoth.Json.Core.Auto" Version="0.2.0" />
+    </ItemGroup>
+
+</Project>

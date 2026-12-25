@@ -1,0 +1,162 @@
+[
+ {
+  "name": "none",
+  "input": {
+   "present": [],
+   "required": [
+    "contact",
+    "experience"
+   ]
+  },
+  "expect": {
+   "score": 0,
+   "present": [],
+   "missing": [
+    "contact",
+    "experience"
+   ]
+  }
+ },
+ {
+  "name": "one of three",
+  "input": {
+   "present": [
+    "contact"
+   ],
+   "required": [
+    "contact",
+    "experience",
+    "education"
+   ]
+  },
+  "expect": {
+   "score": 33,
+   "present": [
+    "contact"
+   ],
+   "missing": [
+    "experience",
+    "education"
+   ]
+  }
+ },
+ {
+  "name": "two of three",
+  "input": {
+   "present": [
+    "education",
+    "contact"
+   ],
+   "required": [
+    "contact",
+    "experience",
+    "education"
+   ]
+  },
+  "expect": {
+   "score": 67,
+   "present": [
+    "contact",
+    "education"
+   ],
+   "missing": [
+    "experience"
+   ]
+  }
+ },
+ {
+  "name": "all",
+  "input": {
+   "present": [
+    "contact",
+    "experience",
+    "education",
+    "skills"
+   ],
+   "required": [
+    "contact",
+    "experience",
+    "education",
+    "skills"
+   ]
+  },
+  "expect": {
+   "score": 100,
+   "present": [
+    "contact",
+    "experience",
+    "education",
+    "skills"
+   ],
+   "missing": []
+  }
+ },
+ {
+  "name": "mixed case",
+  "input": {
+   "present": [
+    "Contact",
+    "EXPERIENCE"
+   ],
+   "required": [
+    "contact",
+    "Experience"
+   ]
+  },
+  "expect": {
+   "score": 100,
+   "present": [
+    "contact",
+    "Experience"
+   ],
+   "missing": []
+  }
+ },
+ {
+  "name": "nothing required",
+  "input": {
+   "present": [
+    "contact"
+   ],
+   "required": []
+  },
+  "expect": {
+   "score": 100,
+   "present": [],
+   "missing": []
+  }
+ },
+ {
+  "name": "one of eight",
+  "input": {
+   "present": [
+    "a"
+   ],
+   "required": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  },
+  "expect": {
+   "score": 13,
+   "present": [
+    "a"
+   ],
+   "missing": [
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ]
+  }
+ }
+]

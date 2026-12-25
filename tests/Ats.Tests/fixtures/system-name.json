@@ -1,0 +1,92 @@
+[
+ {
+  "name": "\"Workday\"",
+  "input": "Workday",
+  "expect": "Workday"
+ },
+ {
+  "name": "\"Taleo\"",
+  "input": "Taleo",
+  "expect": "Taleo"
+ },
+ {
+  "name": "\"iCIMS\"",
+  "input": "iCIMS",
+  "expect": "iCIMS"
+ },
+ {
+  "name": "\"Greenhouse\"",
+  "input": "Greenhouse",
+  "expect": "Greenhouse"
+ },
+ {
+  "name": "\"Lever\"",
+  "input": "Lever",
+  "expect": "Lever"
+ },
+ {
+  "name": "\"SuccessFactors\"",
+  "input": "SuccessFactors",
+  "expect": "SuccessFactors"
+ },
+ {
+  "name": "\"SAP SuccessFactors\"",
+  "input": "SAP SuccessFactors",
+  "expect": "SuccessFactors"
+ },
+ {
+  "name": "\"Oracle Taleo\"",
+  "input": "Oracle Taleo",
+  "expect": "Taleo"
+ },
+ {
+  "name": "\"ICIMS\"",
+  "input": "ICIMS",
+  "expect": "iCIMS"
+ },
+ {
+  "name": "\"Lever (Employ Inc.)\"",
+  "input": "Lever (Employ Inc.)",
+  "expect": "Lever"
+ },
+ {
+  "name": "\"Work day\"",
+  "input": "Work day",
+  "expect": "Workday"
+ },
+ {
+  "name": "\"greenhouse software\"",
+  "input": "greenhouse software",
+  "expect": "Greenhouse"
+ },
+ {
+  "name": "\"Success-Factors\"",
+  "input": "Success-Factors",
+  "expect": "SuccessFactors"
+ },
+ {
+  "name": "\"Workday/Taleo\"",
+  "input": "Workday/Taleo",
+  "expect": "Workday"
+ },
+ {
+  "name": "\"Taleo and Workday\"",
+  "input": "Taleo and Workday",
+  "expect": "Workday"
+ },
+ {
+  "name": "\"İCIMS\"",
+  "input": "İCIMS",
+  "expect": "iCIMS"
+ },
+ {
+  "name": "\"BambooHR\"",
+  "input": "BambooHR",
+  "expect": "BambooHR"
+ },
+ {
+  "name": "\"\"",
+  "input": "",
+  "expect": ""
+ }
+]

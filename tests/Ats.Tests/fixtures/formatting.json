@@ -1,0 +1,3125 @@
+[
+ {
+  "name": "clean at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "columns at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 86.5,
+   "issues": [
+    "multi-column layout detected"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-14)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "tables at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": true,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 89.2,
+   "issues": [
+    "tables detected in resume"
+   ],
+   "details": [
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-11)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "images at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": true,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "images or graphics detected"
+   ],
+   "details": [
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-7)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two pages at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 2,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three pages at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 3,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 95.5,
+   "issues": [
+    "resume is 3 pages"
+   ],
+   "details": [
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-5)",
+    "clean single-column layout detected (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "0 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 0
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 91,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 0 words detected. this may indicate parsing issues or insufficient content. (-9)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "149 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 149
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 91,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 149 words detected. this may indicate parsing issues or insufficient content. (-9)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "150 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 150
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "299 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 299
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "300 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 300
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "800 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 800
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "801 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 801
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1500 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1500
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1501 words at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1501
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 97.3,
+   "issues": [
+    "resume is quite long"
+   ],
+   "details": [
+    "1501 words is above average. consider trimming to the most relevant content. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 5 percent at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "éééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 6 percent at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "ééééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "accented french at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "Développé des systèmes répartis à Montréal, créé des données.",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "emoji surrogates at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "😀😀😀 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "typographic dashes at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "— – • · “x” ’",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "no-break spaces at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "a b﻿cd",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "empty text at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "crlf text at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 97.3,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three caps lines at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "four caps lines at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 97.3,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "4 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 30 characters at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 31 characters at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 97.3,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps padded to 31 at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    ",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "digits only lines at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with sharp s at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "STRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with ligature at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "OFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with accents at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "DÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 90.1,
+   "issues": [
+    "unusual characters detected",
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two bullet styles at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n- c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 92.8,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three bullet styles at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n* c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 91,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "3 different bullet styles detected. use a consistent format. (-2)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "all bullet styles at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "  - a\n• b\n* c\n· d\n▪ e\n► f\n➤ g\n○ h\n● i\n-no space\n",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 91,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "9 different bullet styles detected. use a consistent format. (-2)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "everything at once at 0.9",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\n- a\n• b\n* c\néééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": true,
+    "hasImages": true,
+    "pageCount": 4,
+    "wordCount": 20
+   },
+   "strictness": 0.9
+  },
+  "expect": {
+   "score": 43.3,
+   "issues": [
+    "multi-column layout detected",
+    "tables detected in resume",
+    "images or graphics detected",
+    "resume is 4 pages",
+    "resume appears very short",
+    "unusual characters detected",
+    "excessive use of all-caps text",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-14)",
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-11)",
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-7)",
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-5)",
+    "only 20 words detected. this may indicate parsing issues or insufficient content. (-9)",
+    "high density of special characters suggests formatting issues or encoding problems. (-7)",
+    "4 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "3 different bullet styles detected. use a consistent format. (-2)"
+   ]
+  }
+ },
+ {
+  "name": "clean at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "columns at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 94.75,
+   "issues": [
+    "multi-column layout detected"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-5)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "tables at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": true,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 95.8,
+   "issues": [
+    "tables detected in resume"
+   ],
+   "details": [
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-4)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "images at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": true,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "images or graphics detected"
+   ],
+   "details": [
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-3)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two pages at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 2,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three pages at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 3,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 98.25,
+   "issues": [
+    "resume is 3 pages"
+   ],
+   "details": [
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-2)",
+    "clean single-column layout detected (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "0 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 0
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 96.5,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 0 words detected. this may indicate parsing issues or insufficient content. (-4)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "149 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 149
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 96.5,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 149 words detected. this may indicate parsing issues or insufficient content. (-4)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "150 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 150
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "299 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 299
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "300 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 300
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "800 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 800
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "801 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 801
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1500 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1500
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1501 words at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1501
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 98.95,
+   "issues": [
+    "resume is quite long"
+   ],
+   "details": [
+    "1501 words is above average. consider trimming to the most relevant content. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 5 percent at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "éééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 6 percent at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "ééééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "accented french at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "Développé des systèmes répartis à Montréal, créé des données.",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "emoji surrogates at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "😀😀😀 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "typographic dashes at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "— – • · “x” ’",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "no-break spaces at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "a b﻿cd",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "empty text at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "crlf text at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 98.95,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three caps lines at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "four caps lines at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 98.95,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "4 lines are fully uppercase. this can cause parsing confusion. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 30 characters at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 31 characters at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 98.95,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps padded to 31 at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    ",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "digits only lines at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with sharp s at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "STRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with ligature at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "OFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with accents at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "DÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 96.15,
+   "issues": [
+    "unusual characters detected",
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "5 lines are fully uppercase. this can cause parsing confusion. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two bullet styles at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n- c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 97.2,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three bullet styles at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n* c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 96.5,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "3 different bullet styles detected. use a consistent format. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "all bullet styles at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "  - a\n• b\n* c\n· d\n▪ e\n► f\n➤ g\n○ h\n● i\n-no space\n",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 96.5,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "9 different bullet styles detected. use a consistent format. (-1)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "everything at once at 0.35",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\n- a\n• b\n* c\néééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": true,
+    "hasImages": true,
+    "pageCount": 4,
+    "wordCount": 20
+   },
+   "strictness": 0.35
+  },
+  "expect": {
+   "score": 77.95,
+   "issues": [
+    "multi-column layout detected",
+    "tables detected in resume",
+    "images or graphics detected",
+    "resume is 4 pages",
+    "resume appears very short",
+    "unusual characters detected",
+    "excessive use of all-caps text",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-5)",
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-4)",
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-3)",
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-2)",
+    "only 20 words detected. this may indicate parsing issues or insufficient content. (-4)",
+    "high density of special characters suggests formatting issues or encoding problems. (-3)",
+    "4 lines are fully uppercase. this can cause parsing confusion. (-1)",
+    "3 different bullet styles detected. use a consistent format. (-1)"
+   ]
+  }
+ },
+ {
+  "name": "clean at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "columns at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 85,
+   "issues": [
+    "multi-column layout detected"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-15)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "tables at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": true,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 88,
+   "issues": [
+    "tables detected in resume"
+   ],
+   "details": [
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-12)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "images at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": true,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "images or graphics detected"
+   ],
+   "details": [
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-8)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two pages at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 2,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three pages at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 3,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 95,
+   "issues": [
+    "resume is 3 pages"
+   ],
+   "details": [
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-5)",
+    "clean single-column layout detected (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "0 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 0
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 90,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 0 words detected. this may indicate parsing issues or insufficient content. (-10)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "149 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 149
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 90,
+   "issues": [
+    "resume appears very short"
+   ],
+   "details": [
+    "only 149 words detected. this may indicate parsing issues or insufficient content. (-10)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "150 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 150
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "299 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 299
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "300 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 300
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "800 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 800
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "801 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 801
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1500 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1500
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "1501 words at 1",
+  "input": {
+   "input": {
+    "resumeText": "Jane Doe\nExperience",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 1501
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 97,
+   "issues": [
+    "resume is quite long"
+   ],
+   "details": [
+    "1501 words is above average. consider trimming to the most relevant content. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 5 percent at 1",
+  "input": {
+   "input": {
+    "resumeText": "éééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "specials at 6 percent at 1",
+  "input": {
+   "input": {
+    "resumeText": "ééééééaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "accented french at 1",
+  "input": {
+   "input": {
+    "resumeText": "Développé des systèmes répartis à Montréal, créé des données.",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "emoji surrogates at 1",
+  "input": {
+   "input": {
+    "resumeText": "😀😀😀 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "typographic dashes at 1",
+  "input": {
+   "input": {
+    "resumeText": "— – • · “x” ’",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "no-break spaces at 1",
+  "input": {
+   "input": {
+    "resumeText": "a b﻿cd",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "empty text at 1",
+  "input": {
+   "input": {
+    "resumeText": "",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "crlf text at 1",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\r\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 97,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three caps lines at 1",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "four caps lines at 1",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 97,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "4 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 30 characters at 1",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps of 31 characters at 1",
+  "input": {
+   "input": {
+    "resumeText": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 97,
+   "issues": [
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps padded to 31 at 1",
+  "input": {
+   "input": {
+    "resumeText": "    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    \n    AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA    ",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "digits only lines at 1",
+  "input": {
+   "input": {
+    "resumeText": "1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123\n1234567890 1234567890 1234567890 123",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with sharp s at 1",
+  "input": {
+   "input": {
+    "resumeText": "STRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE\nSTRAßE STRAßE STRAßE STRAßE STRAßE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with ligature at 1",
+  "input": {
+   "input": {
+    "resumeText": "OFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER\nOFﬁCE MANAGER AND SENIOR TEAM LEADER",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 100,
+   "issues": [],
+   "details": [
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "caps with accents at 1",
+  "input": {
+   "input": {
+    "resumeText": "DÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE\nDÉVELOPPEUR PRINCIPAL ET CHEF D’ÉQUIPE",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 89,
+   "issues": [
+    "unusual characters detected",
+    "excessive use of all-caps text"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "5 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "two bullet styles at 1",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n- c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 92,
+   "issues": [
+    "unusual characters detected"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "three bullet styles at 1",
+  "input": {
+   "input": {
+    "resumeText": "- a\n• b\n* c",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 90,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "3 different bullet styles detected. use a consistent format. (-2)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "all bullet styles at 1",
+  "input": {
+   "input": {
+    "resumeText": "  - a\n• b\n* c\n· d\n▪ e\n► f\n➤ g\n○ h\n● i\n-no space\n",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 400
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 90,
+   "issues": [
+    "unusual characters detected",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "9 different bullet styles detected. use a consistent format. (-2)",
+    "clean single-column layout detected (good)",
+    "appropriate page length (good)",
+    "word count is in the ideal range (good)"
+   ]
+  }
+ },
+ {
+  "name": "everything at once at 1",
+  "input": {
+   "input": {
+    "resumeText": "SENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\nSENIOR SOFTWARE DEVELOPER AND TEAM LEAD\n- a\n• b\n* c\néééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé",
+    "resumeSkills": [],
+    "resumeSections": [],
+    "experienceBullets": [],
+    "educationText": "",
+    "hasMultipleColumns": true,
+    "hasTables": true,
+    "hasImages": true,
+    "pageCount": 4,
+    "wordCount": 20
+   },
+   "strictness": 1
+  },
+  "expect": {
+   "score": 37,
+   "issues": [
+    "multi-column layout detected",
+    "tables detected in resume",
+    "images or graphics detected",
+    "resume is 4 pages",
+    "resume appears very short",
+    "unusual characters detected",
+    "excessive use of all-caps text",
+    "inconsistent bullet point styles"
+   ],
+   "details": [
+    "multi-column layouts confuse most ATS parsers. text may be read out of order. (-15)",
+    "tables are poorly supported by many ATS systems. content inside tables may be skipped entirely. (-12)",
+    "ATS systems cannot read text embedded in images. logos, icons, and headshots add no value. (-8)",
+    "most ATS systems and recruiters prefer 1-2 pages. longer resumes may be truncated. (-5)",
+    "only 20 words detected. this may indicate parsing issues or insufficient content. (-10)",
+    "high density of special characters suggests formatting issues or encoding problems. (-8)",
+    "4 lines are fully uppercase. this can cause parsing confusion. (-3)",
+    "3 different bullet styles detected. use a consistent format. (-2)"
+   ]
+  }
+ }
+]

@@ -1,0 +1,2414 @@
+[
+ {
+  "name": "0.0 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "0.1 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "0.2 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "0.3 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "1.0 \"Zoë Müller\"",
+  "input": {
+   "line": "Zoë Müller",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Zoë Müller"
+ },
+ {
+  "name": "1.1 \"Zoë Müller\"",
+  "input": {
+   "line": "Zoë Müller",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Zoë Müller"
+ },
+ {
+  "name": "1.2 \"Zoë Müller\"",
+  "input": {
+   "line": "Zoë Müller",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Zoë Müller"
+ },
+ {
+  "name": "1.3 \"Zoë Müller\"",
+  "input": {
+   "line": "Zoë Müller",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Zoë Müller"
+ },
+ {
+  "name": "2.0 \"Nguyễn Văn An\"",
+  "input": {
+   "line": "Nguyễn Văn An",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Nguyễn Văn An"
+ },
+ {
+  "name": "2.1 \"Nguyễn Văn An\"",
+  "input": {
+   "line": "Nguyễn Văn An",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Nguyễn Văn An"
+ },
+ {
+  "name": "2.2 \"Nguyễn Văn An\"",
+  "input": {
+   "line": "Nguyễn Văn An",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Nguyễn Văn An"
+ },
+ {
+  "name": "2.3 \"Nguyễn Văn An\"",
+  "input": {
+   "line": "Nguyễn Văn An",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Nguyễn Văn An"
+ },
+ {
+  "name": "3.0 \"Иван Петров\"",
+  "input": {
+   "line": "Иван Петров",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Иван Петров"
+ },
+ {
+  "name": "3.1 \"Иван Петров\"",
+  "input": {
+   "line": "Иван Петров",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Иван Петров"
+ },
+ {
+  "name": "3.2 \"Иван Петров\"",
+  "input": {
+   "line": "Иван Петров",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Иван Петров"
+ },
+ {
+  "name": "3.3 \"Иван Петров\"",
+  "input": {
+   "line": "Иван Петров",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Иван Петров"
+ },
+ {
+  "name": "4.0 \"王伟\"",
+  "input": {
+   "line": "王伟",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "王伟"
+ },
+ {
+  "name": "4.1 \"王伟\"",
+  "input": {
+   "line": "王伟",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "王伟"
+ },
+ {
+  "name": "4.2 \"王伟\"",
+  "input": {
+   "line": "王伟",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "王伟"
+ },
+ {
+  "name": "4.3 \"王伟\"",
+  "input": {
+   "line": "王伟",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "王伟"
+ },
+ {
+  "name": "5.0 \"Jane O’Brien\"",
+  "input": {
+   "line": "Jane O’Brien",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane O’Brien"
+ },
+ {
+  "name": "5.1 \"Jane O’Brien\"",
+  "input": {
+   "line": "Jane O’Brien",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane O’Brien"
+ },
+ {
+  "name": "5.2 \"Jane O’Brien\"",
+  "input": {
+   "line": "Jane O’Brien",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane O’Brien"
+ },
+ {
+  "name": "5.3 \"Jane O’Brien\"",
+  "input": {
+   "line": "Jane O’Brien",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane O’Brien"
+ },
+ {
+  "name": "6.0 \"Jane Doe, PhD\"",
+  "input": {
+   "line": "Jane Doe, PhD",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "6.1 \"Jane Doe, PhD\"",
+  "input": {
+   "line": "Jane Doe, PhD",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "6.2 \"Jane Doe, PhD\"",
+  "input": {
+   "line": "Jane Doe, PhD",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "6.3 \"Jane Doe, PhD\"",
+  "input": {
+   "line": "Jane Doe, PhD",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "7.0 \"Jane Doe, MBA, CPA\"",
+  "input": {
+   "line": "Jane Doe, MBA, CPA",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "7.1 \"Jane Doe, MBA, CPA\"",
+  "input": {
+   "line": "Jane Doe, MBA, CPA",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "7.2 \"Jane Doe, MBA, CPA\"",
+  "input": {
+   "line": "Jane Doe, MBA, CPA",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "7.3 \"Jane Doe, MBA, CPA\"",
+  "input": {
+   "line": "Jane Doe, MBA, CPA",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "8.0 \"Dr. Søren Ångström, M.D.\"",
+  "input": {
+   "line": "Dr. Søren Ångström, M.D.",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Søren Ångström"
+ },
+ {
+  "name": "8.1 \"Dr. Søren Ångström, M.D.\"",
+  "input": {
+   "line": "Dr. Søren Ångström, M.D.",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Søren Ångström"
+ },
+ {
+  "name": "8.2 \"Dr. Søren Ångström, M.D.\"",
+  "input": {
+   "line": "Dr. Søren Ångström, M.D.",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Søren Ångström"
+ },
+ {
+  "name": "8.3 \"Dr. Søren Ångström, M.D.\"",
+  "input": {
+   "line": "Dr. Søren Ångström, M.D.",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Søren Ångström"
+ },
+ {
+  "name": "9.0 \"Jane Doe (She/Her)\"",
+  "input": {
+   "line": "Jane Doe (She/Her)",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "9.1 \"Jane Doe (She/Her)\"",
+  "input": {
+   "line": "Jane Doe (She/Her)",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "9.2 \"Jane Doe (She/Her)\"",
+  "input": {
+   "line": "Jane Doe (She/Her)",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "9.3 \"Jane Doe (She/Her)\"",
+  "input": {
+   "line": "Jane Doe (She/Her)",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "10.0 \"Jane Doe | Toronto, ON\"",
+  "input": {
+   "line": "Jane Doe | Toronto, ON",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "10.1 \"Jane Doe | Toronto, ON\"",
+  "input": {
+   "line": "Jane Doe | Toronto, ON",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "10.2 \"Jane Doe | Toronto, ON\"",
+  "input": {
+   "line": "Jane Doe | Toronto, ON",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "10.3 \"Jane Doe | Toronto, ON\"",
+  "input": {
+   "line": "Jane Doe | Toronto, ON",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "11.0 \"Jane Doe | Software Engineer\"",
+  "input": {
+   "line": "Jane Doe | Software Engineer",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "11.1 \"Jane Doe | Software Engineer\"",
+  "input": {
+   "line": "Jane Doe | Software Engineer",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "11.2 \"Jane Doe | Software Engineer\"",
+  "input": {
+   "line": "Jane Doe | Software Engineer",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "11.3 \"Jane Doe | Software Engineer\"",
+  "input": {
+   "line": "Jane Doe | Software Engineer",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "12.0 \"JANE DOE | SOFTWARE ENGINEER\"",
+  "input": {
+   "line": "JANE DOE | SOFTWARE ENGINEER",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "JANE DOE"
+ },
+ {
+  "name": "12.1 \"JANE DOE | SOFTWARE ENGINEER\"",
+  "input": {
+   "line": "JANE DOE | SOFTWARE ENGINEER",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "JANE DOE"
+ },
+ {
+  "name": "12.2 \"JANE DOE | SOFTWARE ENGINEER\"",
+  "input": {
+   "line": "JANE DOE | SOFTWARE ENGINEER",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "12.3 \"JANE DOE | SOFTWARE ENGINEER\"",
+  "input": {
+   "line": "JANE DOE | SOFTWARE ENGINEER",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "13.0 \"Jane Doe ● Berlin\"",
+  "input": {
+   "line": "Jane Doe ● Berlin",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "13.1 \"Jane Doe ● Berlin\"",
+  "input": {
+   "line": "Jane Doe ● Berlin",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "13.2 \"Jane Doe ● Berlin\"",
+  "input": {
+   "line": "Jane Doe ● Berlin",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "13.3 \"Jane Doe ● Berlin\"",
+  "input": {
+   "line": "Jane Doe ● Berlin",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "14.0 \"Jane Doe – jane@x.com\"",
+  "input": {
+   "line": "Jane Doe – jane@x.com",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "14.1 \"Jane Doe – jane@x.com\"",
+  "input": {
+   "line": "Jane Doe – jane@x.com",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "14.2 \"Jane Doe – jane@x.com\"",
+  "input": {
+   "line": "Jane Doe – jane@x.com",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "14.3 \"Jane Doe – jane@x.com\"",
+  "input": {
+   "line": "Jane Doe – jane@x.com",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "15.0 \"Registered Nurse | BLS, ACLS\"",
+  "input": {
+   "line": "Registered Nurse | BLS, ACLS",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "15.1 \"Registered Nurse | BLS, ACLS\"",
+  "input": {
+   "line": "Registered Nurse | BLS, ACLS",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "15.2 \"Registered Nurse | BLS, ACLS\"",
+  "input": {
+   "line": "Registered Nurse | BLS, ACLS",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "15.3 \"Registered Nurse | BLS, ACLS\"",
+  "input": {
+   "line": "Registered Nurse | BLS, ACLS",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "16.0 \"Machine Learning, Python, SQL\"",
+  "input": {
+   "line": "Machine Learning, Python, SQL",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "16.1 \"Machine Learning, Python, SQL\"",
+  "input": {
+   "line": "Machine Learning, Python, SQL",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "16.2 \"Machine Learning, Python, SQL\"",
+  "input": {
+   "line": "Machine Learning, Python, SQL",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "16.3 \"Machine Learning, Python, SQL\"",
+  "input": {
+   "line": "Machine Learning, Python, SQL",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "17.0 \"Data Science | Python | SQL\"",
+  "input": {
+   "line": "Data Science | Python | SQL",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "17.1 \"Data Science | Python | SQL\"",
+  "input": {
+   "line": "Data Science | Python | SQL",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "17.2 \"Data Science | Python | SQL\"",
+  "input": {
+   "line": "Data Science | Python | SQL",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "17.3 \"Data Science | Python | SQL\"",
+  "input": {
+   "line": "Data Science | Python | SQL",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "18.0 \"Tech Lead | Acme\"",
+  "input": {
+   "line": "Tech Lead | Acme",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "18.1 \"Tech Lead | Acme\"",
+  "input": {
+   "line": "Tech Lead | Acme",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "18.2 \"Tech Lead | Acme\"",
+  "input": {
+   "line": "Tech Lead | Acme",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "18.3 \"Tech Lead | Acme\"",
+  "input": {
+   "line": "Tech Lead | Acme",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "19.0 \"Staff Accountant (CPA)\"",
+  "input": {
+   "line": "Staff Accountant (CPA)",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "19.1 \"Staff Accountant (CPA)\"",
+  "input": {
+   "line": "Staff Accountant (CPA)",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "19.2 \"Staff Accountant (CPA)\"",
+  "input": {
+   "line": "Staff Accountant (CPA)",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "19.3 \"Staff Accountant (CPA)\"",
+  "input": {
+   "line": "Staff Accountant (CPA)",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "20.0 \"San Francisco - CA\"",
+  "input": {
+   "line": "San Francisco - CA",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "20.1 \"San Francisco - CA\"",
+  "input": {
+   "line": "San Francisco - CA",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "20.2 \"San Francisco - CA\"",
+  "input": {
+   "line": "San Francisco - CA",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "20.3 \"San Francisco - CA\"",
+  "input": {
+   "line": "San Francisco - CA",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "21.0 \"Thunder Bay - ON P7B 1A1\"",
+  "input": {
+   "line": "Thunder Bay - ON P7B 1A1",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "21.1 \"Thunder Bay - ON P7B 1A1\"",
+  "input": {
+   "line": "Thunder Bay - ON P7B 1A1",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "21.2 \"Thunder Bay - ON P7B 1A1\"",
+  "input": {
+   "line": "Thunder Bay - ON P7B 1A1",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "21.3 \"Thunder Bay - ON P7B 1A1\"",
+  "input": {
+   "line": "Thunder Bay - ON P7B 1A1",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "22.0 \"Silver Spring, MD\"",
+  "input": {
+   "line": "Silver Spring, MD",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "22.1 \"Silver Spring, MD\"",
+  "input": {
+   "line": "Silver Spring, MD",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "22.2 \"Silver Spring, MD\"",
+  "input": {
+   "line": "Silver Spring, MD",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "22.3 \"Silver Spring, MD\"",
+  "input": {
+   "line": "Silver Spring, MD",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "23.0 \"Senior Software Engineer\"",
+  "input": {
+   "line": "Senior Software Engineer",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "23.1 \"Senior Software Engineer\"",
+  "input": {
+   "line": "Senior Software Engineer",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "23.2 \"Senior Software Engineer\"",
+  "input": {
+   "line": "Senior Software Engineer",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "23.3 \"Senior Software Engineer\"",
+  "input": {
+   "line": "Senior Software Engineer",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "24.0 \"Curriculum Vitae\"",
+  "input": {
+   "line": "Curriculum Vitae",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "24.1 \"Curriculum Vitae\"",
+  "input": {
+   "line": "Curriculum Vitae",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "24.2 \"Curriculum Vitae\"",
+  "input": {
+   "line": "Curriculum Vitae",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "24.3 \"Curriculum Vitae\"",
+  "input": {
+   "line": "Curriculum Vitae",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "25.0 \"Core Competencies | Leadership\"",
+  "input": {
+   "line": "Core Competencies | Leadership",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "25.1 \"Core Competencies | Leadership\"",
+  "input": {
+   "line": "Core Competencies | Leadership",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "25.2 \"Core Competencies | Leadership\"",
+  "input": {
+   "line": "Core Competencies | Leadership",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "25.3 \"Core Competencies | Leadership\"",
+  "input": {
+   "line": "Core Competencies | Leadership",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "26.0 \"Développeur Web | Paris\"",
+  "input": {
+   "line": "Développeur Web | Paris",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "26.1 \"Développeur Web | Paris\"",
+  "input": {
+   "line": "Développeur Web | Paris",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "26.2 \"Développeur Web | Paris\"",
+  "input": {
+   "line": "Développeur Web | Paris",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "26.3 \"Développeur Web | Paris\"",
+  "input": {
+   "line": "Développeur Web | Paris",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "27.0 \"Northwind Traders | Jan 2021 - Present\"",
+  "input": {
+   "line": "Northwind Traders | Jan 2021 - Present",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "27.1 \"Northwind Traders | Jan 2021 - Present\"",
+  "input": {
+   "line": "Northwind Traders | Jan 2021 - Present",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "27.2 \"Northwind Traders | Jan 2021 - Present\"",
+  "input": {
+   "line": "Northwind Traders | Jan 2021 - Present",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "27.3 \"Northwind Traders | Jan 2021 - Present\"",
+  "input": {
+   "line": "Northwind Traders | Jan 2021 - Present",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "28.0 \"个人简历\"",
+  "input": {
+   "line": "个人简历",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "28.1 \"个人简历\"",
+  "input": {
+   "line": "个人简历",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "28.2 \"个人简历\"",
+  "input": {
+   "line": "个人简历",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "28.3 \"个人简历\"",
+  "input": {
+   "line": "个人简历",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "29.0 \"Compétences Techniques\"",
+  "input": {
+   "line": "Compétences Techniques",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "29.1 \"Compétences Techniques\"",
+  "input": {
+   "line": "Compétences Techniques",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "29.2 \"Compétences Techniques\"",
+  "input": {
+   "line": "Compétences Techniques",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "29.3 \"Compétences Techniques\"",
+  "input": {
+   "line": "Compétences Techniques",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "30.0 \"Jane | Toronto, ON\"",
+  "input": {
+   "line": "Jane | Toronto, ON",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "30.1 \"Jane | Toronto, ON\"",
+  "input": {
+   "line": "Jane | Toronto, ON",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "30.2 \"Jane | Toronto, ON\"",
+  "input": {
+   "line": "Jane | Toronto, ON",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "30.3 \"Jane | Toronto, ON\"",
+  "input": {
+   "line": "Jane | Toronto, ON",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "31.0 \"Prof. Ada Lovelace\"",
+  "input": {
+   "line": "Prof. Ada Lovelace",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Ada Lovelace"
+ },
+ {
+  "name": "31.1 \"Prof. Ada Lovelace\"",
+  "input": {
+   "line": "Prof. Ada Lovelace",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Ada Lovelace"
+ },
+ {
+  "name": "31.2 \"Prof. Ada Lovelace\"",
+  "input": {
+   "line": "Prof. Ada Lovelace",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Ada Lovelace"
+ },
+ {
+  "name": "31.3 \"Prof. Ada Lovelace\"",
+  "input": {
+   "line": "Prof. Ada Lovelace",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Ada Lovelace"
+ },
+ {
+  "name": "32.0 \"Mr John Smith Jr. III\"",
+  "input": {
+   "line": "Mr John Smith Jr. III",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "32.1 \"Mr John Smith Jr. III\"",
+  "input": {
+   "line": "Mr John Smith Jr. III",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "32.2 \"Mr John Smith Jr. III\"",
+  "input": {
+   "line": "Mr John Smith Jr. III",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "32.3 \"Mr John Smith Jr. III\"",
+  "input": {
+   "line": "Mr John Smith Jr. III",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "33.0 \"Ludwig van Beethoven\"",
+  "input": {
+   "line": "Ludwig van Beethoven",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Ludwig van Beethoven"
+ },
+ {
+  "name": "33.1 \"Ludwig van Beethoven\"",
+  "input": {
+   "line": "Ludwig van Beethoven",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Ludwig van Beethoven"
+ },
+ {
+  "name": "33.2 \"Ludwig van Beethoven\"",
+  "input": {
+   "line": "Ludwig van Beethoven",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Ludwig van Beethoven"
+ },
+ {
+  "name": "33.3 \"Ludwig van Beethoven\"",
+  "input": {
+   "line": "Ludwig van Beethoven",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Ludwig van Beethoven"
+ },
+ {
+  "name": "34.0 \"Jane van der Berg | Oslo\"",
+  "input": {
+   "line": "Jane van der Berg | Oslo",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane van der Berg"
+ },
+ {
+  "name": "34.1 \"Jane van der Berg | Oslo\"",
+  "input": {
+   "line": "Jane van der Berg | Oslo",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane van der Berg"
+ },
+ {
+  "name": "34.2 \"Jane van der Berg | Oslo\"",
+  "input": {
+   "line": "Jane van der Berg | Oslo",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "34.3 \"Jane van der Berg | Oslo\"",
+  "input": {
+   "line": "Jane van der Berg | Oslo",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "35.0 \"Maria de la Cruz, RN, BSN\"",
+  "input": {
+   "line": "Maria de la Cruz, RN, BSN",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Maria de la Cruz"
+ },
+ {
+  "name": "35.1 \"Maria de la Cruz, RN, BSN\"",
+  "input": {
+   "line": "Maria de la Cruz, RN, BSN",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Maria de la Cruz"
+ },
+ {
+  "name": "35.2 \"Maria de la Cruz, RN, BSN\"",
+  "input": {
+   "line": "Maria de la Cruz, RN, BSN",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Maria de la Cruz"
+ },
+ {
+  "name": "35.3 \"Maria de la Cruz, RN, BSN\"",
+  "input": {
+   "line": "Maria de la Cruz, RN, BSN",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Maria de la Cruz"
+ },
+ {
+  "name": "36.0 \"John Smith shrm-scp\"",
+  "input": {
+   "line": "John Smith shrm-scp",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "36.1 \"John Smith shrm-scp\"",
+  "input": {
+   "line": "John Smith shrm-scp",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "36.2 \"John Smith shrm-scp\"",
+  "input": {
+   "line": "John Smith shrm-scp",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "36.3 \"John Smith shrm-scp\"",
+  "input": {
+   "line": "John Smith shrm-scp",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "John Smith"
+ },
+ {
+  "name": "37.0 \"TORONTO ON M5V 2T6\"",
+  "input": {
+   "line": "TORONTO ON M5V 2T6",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "37.1 \"TORONTO ON M5V 2T6\"",
+  "input": {
+   "line": "TORONTO ON M5V 2T6",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "37.2 \"TORONTO ON M5V 2T6\"",
+  "input": {
+   "line": "TORONTO ON M5V 2T6",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "37.3 \"TORONTO ON M5V 2T6\"",
+  "input": {
+   "line": "TORONTO ON M5V 2T6",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "38.0 \"Austin TX 78701\"",
+  "input": {
+   "line": "Austin TX 78701",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "38.1 \"Austin TX 78701\"",
+  "input": {
+   "line": "Austin TX 78701",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "38.2 \"Austin TX 78701\"",
+  "input": {
+   "line": "Austin TX 78701",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "38.3 \"Austin TX 78701\"",
+  "input": {
+   "line": "Austin TX 78701",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "39.0 \"Jane Doe 2019\"",
+  "input": {
+   "line": "Jane Doe 2019",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "39.1 \"Jane Doe 2019\"",
+  "input": {
+   "line": "Jane Doe 2019",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "39.2 \"Jane Doe 2019\"",
+  "input": {
+   "line": "Jane Doe 2019",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "39.3 \"Jane Doe 2019\"",
+  "input": {
+   "line": "Jane Doe 2019",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "40.0 \"Jane Doe (416) 555-0142\"",
+  "input": {
+   "line": "Jane Doe (416) 555-0142",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "40.1 \"Jane Doe (416) 555-0142\"",
+  "input": {
+   "line": "Jane Doe (416) 555-0142",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "40.2 \"Jane Doe (416) 555-0142\"",
+  "input": {
+   "line": "Jane Doe (416) 555-0142",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "40.3 \"Jane Doe (416) 555-0142\"",
+  "input": {
+   "line": "Jane Doe (416) 555-0142",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "41.0 \"Jane Doe jane@x.com\"",
+  "input": {
+   "line": "Jane Doe jane@x.com",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "41.1 \"Jane Doe jane@x.com\"",
+  "input": {
+   "line": "Jane Doe jane@x.com",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "41.2 \"Jane Doe jane@x.com\"",
+  "input": {
+   "line": "Jane Doe jane@x.com",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "41.3 \"Jane Doe jane@x.com\"",
+  "input": {
+   "line": "Jane Doe jane@x.com",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "42.0 \"Jane Doe www.jane.dev\"",
+  "input": {
+   "line": "Jane Doe www.jane.dev",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "42.1 \"Jane Doe www.jane.dev\"",
+  "input": {
+   "line": "Jane Doe www.jane.dev",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "42.2 \"Jane Doe www.jane.dev\"",
+  "input": {
+   "line": "Jane Doe www.jane.dev",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "42.3 \"Jane Doe www.jane.dev\"",
+  "input": {
+   "line": "Jane Doe www.jane.dev",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "43.0 \"Jane Doe - Berlin\"",
+  "input": {
+   "line": "Jane Doe - Berlin",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "43.1 \"Jane Doe - Berlin\"",
+  "input": {
+   "line": "Jane Doe - Berlin",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "43.2 \"Jane Doe - Berlin\"",
+  "input": {
+   "line": "Jane Doe - Berlin",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "43.3 \"Jane Doe - Berlin\"",
+  "input": {
+   "line": "Jane Doe - Berlin",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "44.0 \"Jane Doe-Berlin\"",
+  "input": {
+   "line": "Jane Doe-Berlin",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe-Berlin"
+ },
+ {
+  "name": "44.1 \"Jane Doe-Berlin\"",
+  "input": {
+   "line": "Jane Doe-Berlin",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe-Berlin"
+ },
+ {
+  "name": "44.2 \"Jane Doe-Berlin\"",
+  "input": {
+   "line": "Jane Doe-Berlin",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe-Berlin"
+ },
+ {
+  "name": "44.3 \"Jane Doe-Berlin\"",
+  "input": {
+   "line": "Jane Doe-Berlin",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe-Berlin"
+ },
+ {
+  "name": "45.0 \"jane doe\"",
+  "input": {
+   "line": "jane doe",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "45.1 \"jane doe\"",
+  "input": {
+   "line": "jane doe",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "45.2 \"jane doe\"",
+  "input": {
+   "line": "jane doe",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "45.3 \"jane doe\"",
+  "input": {
+   "line": "jane doe",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "46.0 \"JANE\"",
+  "input": {
+   "line": "JANE",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "46.1 \"JANE\"",
+  "input": {
+   "line": "JANE",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "46.2 \"JANE\"",
+  "input": {
+   "line": "JANE",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "46.3 \"JANE\"",
+  "input": {
+   "line": "JANE",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "47.0 \"Anne Marie Louise Van Damme Smith\"",
+  "input": {
+   "line": "Anne Marie Louise Van Damme Smith",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "47.1 \"Anne Marie Louise Van Damme Smith\"",
+  "input": {
+   "line": "Anne Marie Louise Van Damme Smith",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "47.2 \"Anne Marie Louise Van Damme Smith\"",
+  "input": {
+   "line": "Anne Marie Louise Van Damme Smith",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "47.3 \"Anne Marie Louise Van Damme Smith\"",
+  "input": {
+   "line": "Anne Marie Louise Van Damme Smith",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "48.0 \"Bartholomew Maximillian Featherstonehaugh Cholmondeley\"",
+  "input": {
+   "line": "Bartholomew Maximillian Featherstonehaugh Cholmondeley",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "48.1 \"Bartholomew Maximillian Featherstonehaugh Cholmondeley\"",
+  "input": {
+   "line": "Bartholomew Maximillian Featherstonehaugh Cholmondeley",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "48.2 \"Bartholomew Maximillian Featherstonehaugh Cholmondeley\"",
+  "input": {
+   "line": "Bartholomew Maximillian Featherstonehaugh Cholmondeley",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "48.3 \"Bartholomew Maximillian Featherstonehaugh Cholmondeley\"",
+  "input": {
+   "line": "Bartholomew Maximillian Featherstonehaugh Cholmondeley",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "49.0 \"Mary-Jane O'Neil\"",
+  "input": {
+   "line": "Mary-Jane O'Neil",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Mary-Jane O'Neil"
+ },
+ {
+  "name": "49.1 \"Mary-Jane O'Neil\"",
+  "input": {
+   "line": "Mary-Jane O'Neil",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Mary-Jane O'Neil"
+ },
+ {
+  "name": "49.2 \"Mary-Jane O'Neil\"",
+  "input": {
+   "line": "Mary-Jane O'Neil",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Mary-Jane O'Neil"
+ },
+ {
+  "name": "49.3 \"Mary-Jane O'Neil\"",
+  "input": {
+   "line": "Mary-Jane O'Neil",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Mary-Jane O'Neil"
+ },
+ {
+  "name": "50.0 \"J. R. R. Tolkien\"",
+  "input": {
+   "line": "J. R. R. Tolkien",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "J. R. R. Tolkien"
+ },
+ {
+  "name": "50.1 \"J. R. R. Tolkien\"",
+  "input": {
+   "line": "J. R. R. Tolkien",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "J. R. R. Tolkien"
+ },
+ {
+  "name": "50.2 \"J. R. R. Tolkien\"",
+  "input": {
+   "line": "J. R. R. Tolkien",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "J. R. R. Tolkien"
+ },
+ {
+  "name": "50.3 \"J. R. R. Tolkien\"",
+  "input": {
+   "line": "J. R. R. Tolkien",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "J. R. R. Tolkien"
+ },
+ {
+  "name": "51.0 \"王小明\"",
+  "input": {
+   "line": "王小明",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "王小明"
+ },
+ {
+  "name": "51.1 \"王小明\"",
+  "input": {
+   "line": "王小明",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "王小明"
+ },
+ {
+  "name": "51.2 \"王小明\"",
+  "input": {
+   "line": "王小明",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "王小明"
+ },
+ {
+  "name": "51.3 \"王小明\"",
+  "input": {
+   "line": "王小明",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "王小明"
+ },
+ {
+  "name": "52.0 \"王 明\"",
+  "input": {
+   "line": "王 明",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "王 明"
+ },
+ {
+  "name": "52.1 \"王 明\"",
+  "input": {
+   "line": "王 明",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "王 明"
+ },
+ {
+  "name": "52.2 \"王 明\"",
+  "input": {
+   "line": "王 明",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "王 明"
+ },
+ {
+  "name": "52.3 \"王 明\"",
+  "input": {
+   "line": "王 明",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "王 明"
+ },
+ {
+  "name": "53.0 \"欧阳娜娜\"",
+  "input": {
+   "line": "欧阳娜娜",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "53.1 \"欧阳娜娜\"",
+  "input": {
+   "line": "欧阳娜娜",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "53.2 \"欧阳娜娜\"",
+  "input": {
+   "line": "欧阳娜娜",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "53.3 \"欧阳娜娜\"",
+  "input": {
+   "line": "欧阳娜娜",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "54.0 \"李经理\"",
+  "input": {
+   "line": "李经理",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "李经理"
+ },
+ {
+  "name": "54.1 \"李经理\"",
+  "input": {
+   "line": "李经理",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "李经理"
+ },
+ {
+  "name": "54.2 \"李经理\"",
+  "input": {
+   "line": "李经理",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "李经理"
+ },
+ {
+  "name": "54.3 \"李经理\"",
+  "input": {
+   "line": "李经理",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "李经理"
+ },
+ {
+  "name": "55.0 \"王府井市\"",
+  "input": {
+   "line": "王府井市",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "55.1 \"王府井市\"",
+  "input": {
+   "line": "王府井市",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "55.2 \"王府井市\"",
+  "input": {
+   "line": "王府井市",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "55.3 \"王府井市\"",
+  "input": {
+   "line": "王府井市",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "56.0 \"李𠀀\"",
+  "input": {
+   "line": "李𠀀",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "李𠀀"
+ },
+ {
+  "name": "56.1 \"李𠀀\"",
+  "input": {
+   "line": "李𠀀",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "李𠀀"
+ },
+ {
+  "name": "56.2 \"李𠀀\"",
+  "input": {
+   "line": "李𠀀",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "李𠀀"
+ },
+ {
+  "name": "56.3 \"李𠀀\"",
+  "input": {
+   "line": "李𠀀",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "李𠀀"
+ },
+ {
+  "name": "57.0 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "57.1 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "57.2 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "57.3 \"José García\"",
+  "input": {
+   "line": "José García",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "José García"
+ },
+ {
+  "name": "58.0 \"Jane Doe, Machine Learning\"",
+  "input": {
+   "line": "Jane Doe, Machine Learning",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "58.1 \"Jane Doe, Machine Learning\"",
+  "input": {
+   "line": "Jane Doe, Machine Learning",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "58.2 \"Jane Doe, Machine Learning\"",
+  "input": {
+   "line": "Jane Doe, Machine Learning",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "58.3 \"Jane Doe, Machine Learning\"",
+  "input": {
+   "line": "Jane Doe, Machine Learning",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "59.0 \"Jane Doe [Contract]\"",
+  "input": {
+   "line": "Jane Doe [Contract]",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "59.1 \"Jane Doe [Contract]\"",
+  "input": {
+   "line": "Jane Doe [Contract]",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "59.2 \"Jane Doe [Contract]\"",
+  "input": {
+   "line": "Jane Doe [Contract]",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "59.3 \"Jane Doe [Contract]\"",
+  "input": {
+   "line": "Jane Doe [Contract]",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "60.0 \"Innovation Station\"",
+  "input": {
+   "line": "Innovation Station",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "60.1 \"Innovation Station\"",
+  "input": {
+   "line": "Innovation Station",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "60.2 \"Innovation Station\"",
+  "input": {
+   "line": "Innovation Station",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "60.3 \"Innovation Station\"",
+  "input": {
+   "line": "Innovation Station",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "61.0 \"Acme Solutions\"",
+  "input": {
+   "line": "Acme Solutions",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "61.1 \"Acme Solutions\"",
+  "input": {
+   "line": "Acme Solutions",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "61.2 \"Acme Solutions\"",
+  "input": {
+   "line": "Acme Solutions",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "61.3 \"Acme Solutions\"",
+  "input": {
+   "line": "Acme Solutions",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "62.0 \"Jane Doe; Berlin\"",
+  "input": {
+   "line": "Jane Doe; Berlin",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "62.1 \"Jane Doe; Berlin\"",
+  "input": {
+   "line": "Jane Doe; Berlin",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "62.2 \"Jane Doe; Berlin\"",
+  "input": {
+   "line": "Jane Doe; Berlin",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "62.3 \"Jane Doe; Berlin\"",
+  "input": {
+   "line": "Jane Doe; Berlin",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "63.0 \"Jane Doe • they/them\"",
+  "input": {
+   "line": "Jane Doe • they/them",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "63.1 \"Jane Doe • they/them\"",
+  "input": {
+   "line": "Jane Doe • they/them",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "63.2 \"Jane Doe • they/them\"",
+  "input": {
+   "line": "Jane Doe • they/them",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "63.3 \"Jane Doe • they/them\"",
+  "input": {
+   "line": "Jane Doe • they/them",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "64.0 \"Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆\"",
+  "input": {
+   "line": "Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "64.1 \"Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆\"",
+  "input": {
+   "line": "Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "64.2 \"Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆\"",
+  "input": {
+   "line": "Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "64.3 \"Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆\"",
+  "input": {
+   "line": "Jane Doe · ◦ ∙ ⋅ ■ ▪ ◆",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "65.0 \"\"",
+  "input": {
+   "line": "",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "65.1 \"\"",
+  "input": {
+   "line": "",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "65.2 \"\"",
+  "input": {
+   "line": "",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "65.3 \"\"",
+  "input": {
+   "line": "",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ },
+ {
+  "name": "66.0 \"   \"",
+  "input": {
+   "line": "   ",
+   "handles": "",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "66.1 \"   \"",
+  "input": {
+   "line": "   ",
+   "handles": " jdoe jane.doe maria",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "66.2 \"   \"",
+  "input": {
+   "line": "   ",
+   "handles": " zzz",
+   "detailsOnly": false
+  },
+  "expect": null
+ },
+ {
+  "name": "66.3 \"   \"",
+  "input": {
+   "line": "   ",
+   "handles": "",
+   "detailsOnly": true
+  },
+  "expect": null
+ }
+]

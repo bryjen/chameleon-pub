@@ -1,0 +1,83 @@
+﻿Skills
+Languages: C#, F#, Python, TypeScript/JavaScript, SQL
+Backend: .NET, ASP.NET Core, Entity Framework Core, Node.js
+Frontend: React, Blazor, Svelte, Tailwind CSS
+AI/ML: PyTorch, Azure AI Foundry, Claude and OpenAI APIs
+Cloud & DevOps: Azure, Google Cloud Platform, Docker, GitHub Actions
+Databases: PostgreSQL, SQL Server, MySQL, SQLite
+Spoken Languages: English (Native), French (Professional)
+
+Technologies
+Languages: C#, F#, Go, Python, TypeScript, JavaScript, SQL
+Frameworks: .NET, ASP.NET Core, Blazor, Entity Framework Core, React, FastAPI
+Tools & Platforms: Microsoft Azure, Docker, GitHub Actions, Grafana Loki, OpenTelemetry
+AI/ML: PyTorch, scikit-learn, Claude, OpenAI
+Databases: PostgreSQL, SQL Server, MySQL, SQLite
+
+Education
+Example University, Bachelor of Computer Science Sept 2022 – Dec 2026
+• GPA: 3.8/4.3
+
+Work Experience
+Software Developer, Ridgeline Commerce Ltd., Toronto, ON, Full-time Mar 2026 – Present
+• Developed and maintained REST API endpoints in C# (.NET) for an order management service handling 50,000+ daily requests.
+• Refactored legacy SQL stored procedures into Entity Framework queries, cutting average report load time by 40%.
+• Wrote unit and integration tests with xUnit, raising code coverage on the core billing module from 35% to 78%.
+
+Junior Developer, Maplewood Digital, Ottawa, ON, Full-time Jan 2025 – Feb 2026
+• Built responsive customer-facing features in React and TypeScript for three e-commerce client sites.
+• Integrated Stripe payment flows and webhook handling, reducing failed checkout reports by 25%.
+• Delivered 30+ user stories across weekly sprints using Jira and Git-based code reviews.
+
+Software Developer Intern, Hallton Analytics Inc., Kitchener, ON, Co-op May 2024 – Aug 2024
+• Built a Python ETL script with pandas that consolidated data from four CSV sources into PostgreSQL, saving the team about 6 hours of manual work weekly.
+• Created a Flask dashboard for internal QA metrics, helping the team catch regressions a day sooner on average.
+• Set up GitHub Actions workflows to run linting and tests on every pull request, catching build breaks before merge.
+
+
+## Tidewater
+**Dates:** Jan 2026 - Apr 2026
+**Link:**
+**Technologies:** TypeScript, Node.js, Express, React 18, Vite, PostgreSQL, Prisma, Redis, Docker, Jest, Playwright
+**APIs / services:** Stripe Billing, SendGrid, Mapbox Geocoding API, AWS S3
+
+- [fullstack][backend] Built a shift-scheduling web app where staff set availability and managers publish weekly rosters.
+- [backend][data] Designed the Prisma schema for shifts, shift swaps and time-off requests, with a migration for each release.
+- [backend][integration] Integrated Stripe Billing for per-seat subscriptions, handling webhook retries and idempotent updates.
+- Reduced failed webhook syncs from 6% to under 0.5% after adding retries with exponential backoff.
+
+
+## Kestrel Logs
+**Dates:** Jun 2025 - Sep 2025
+**Link:**
+**Technologies:** Go, gRPC, Protocol Buffers, SQLite, Prometheus, Grafana, Docker, Make
+**APIs / services:** None
+
+- [backend][ownership] Built a log ingestion service in Go that accepts batched events over gRPC.
+- [backend][data] Implemented a write-ahead buffer in SQLite so no events were lost during service restarts.
+- Sustained 8,000 events per second on a single 2 vCPU instance in load tests.
+- Cut p95 query latency for one-hour log windows from 1.9 s to 340 ms after adding a composite index.
+
+
+## Ledgerly
+**Dates:** Sep 2025 - Dec 2025
+**Link:**
+**Technologies:** Python, FastAPI, SQLAlchemy, Alembic, Pydantic, Celery, Redis, Vue 3, Pinia, Chart.js, pytest
+**APIs / services:** Open Exchange Rates API, Twilio, Google Sheets API
+
+- [fullstack][backend] Built a personal expense tracker with FastAPI endpoints and a Vue 3 single-page frontend.
+- [backend][integration] Built a CSV import parser that handles three bank export formats and flags duplicate rows.
+- [backend][integration] Integrated Open Exchange Rates to convert multi-currency transactions, caching daily rates in Redis.
+- Reduced the time to complete a monthly budget review from 45 minutes to 10 minutes in a 6-user beta.
+
+
+## Harbor Inventory
+**Dates:** Feb 2025 - May 2025
+**Link:**
+**Technologies:** C#, .NET 9, ASP.NET Core Web API, Entity Framework Core, SQL Server, Angular 17, Bootstrap 5, Azure DevOps, xUnit, Moq
+**APIs / services:** Azure Blob Storage, SendGrid, Azure Service Bus
+
+- [fullstack][backend] Built a warehouse inventory web app for tracking stock levels, purchase orders and bin locations across two sites.
+- [backend][integration] Integrated Azure Service Bus to process incoming supplier shipment messages, with dead-letter handling for malformed payloads.
+- [backend][security] Implemented role-based permissions so floor staff can adjust stock while only managers can approve write-offs.
+- Cut stock count time for one warehouse from about 2 days per quarter to 6 hours using barcode scanning.

@@ -1,0 +1,35 @@
+﻿Software Engineer, Applied AI Platform
+Lumen Labs | Montréal, QC (hybrid) | Full-time
+
+About the role
+Lumen Labs builds developer tools that put large language models into production software. We're looking for a software engineer to help build and maintain the services that connect our customers' applications to model providers.
+
+You'll work on backend services and internal tooling, and you'll own features end to end: design, implementation, testing, and rollout.
+
+What you'll do
+- Build and maintain backend services in Java and Spring Boot, deployed on Kubernetes.
+- Design event-driven pipelines with Apache Kafka, and manage infrastructure as code with Terraform.
+- Integrate model APIs and help choose the right model for each workload, handling retries, rate limits, and cost tracking.
+- Build internal admin tools in Angular and maintain shared component libraries.
+- Improve our CI/CD pipelines in Jenkins, and help monitor services with Prometheus and Datadog.
+- Write unit and integration tests, review peers' code, and document the decisions behind your changes.
+
+What we're looking for
+- 5+ years of professional experience building distributed backend systems.
+- Strong experience with Java, Spring Boot, and one relational database such as MySQL or Oracle.
+- Hands-on experience with AWS (EC2, S3, Lambda, or EKS).
+- Experience with Kubernetes and Helm in production.
+- Working knowledge of Go or Rust is a plus.
+- Working proficiency in English; French is required for our Québec-facing customer work.
+
+Nice to have
+- Experience with Redis, RabbitMQ, or gRPC.
+- Familiarity with SOC 2 or ISO 27001 compliance processes.
+- Experience mentoring engineers or leading a technical design review.
+
+Compensation and benefits
+- Salary range: $120,000 to $150,000 CAD, based on experience
+- Health and dental coverage, RRSP matching, and a learning budget
+- Hybrid schedule with three office days per week in Montréal
+
+Lumen Labs is an equal opportunity employer. We welcome applications from people of all backgrounds, and we'll provide accommodations on request throughout the hiring process.

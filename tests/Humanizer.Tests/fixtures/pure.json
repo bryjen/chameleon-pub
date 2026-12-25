@@ -1,0 +1,366 @@
+{
+  "plan": [
+    {
+      "strength": "light",
+      "intermediate": "fi",
+      "expect": {
+        "llm": [
+          "中文"
+        ],
+        "pivots": [],
+        "code": "zh"
+      }
+    },
+    {
+      "strength": "light",
+      "intermediate": "de",
+      "expect": {
+        "llm": [
+          "中文"
+        ],
+        "pivots": [],
+        "code": "zh"
+      }
+    },
+    {
+      "strength": "medium",
+      "intermediate": "fi",
+      "expect": {
+        "llm": [
+          "中文",
+          "日语"
+        ],
+        "pivots": [
+          "fi"
+        ],
+        "code": "ja"
+      }
+    },
+    {
+      "strength": "medium",
+      "intermediate": "de",
+      "expect": {
+        "llm": [
+          "中文",
+          "日语"
+        ],
+        "pivots": [
+          "de"
+        ],
+        "code": "ja"
+      }
+    },
+    {
+      "strength": "strong",
+      "intermediate": "fi",
+      "expect": {
+        "llm": [
+          "中文",
+          "日语"
+        ],
+        "pivots": [
+          "fi",
+          "de",
+          "ko"
+        ],
+        "code": "ja"
+      }
+    },
+    {
+      "strength": "strong",
+      "intermediate": "de",
+      "expect": {
+        "llm": [
+          "中文",
+          "日语"
+        ],
+        "pivots": [
+          "de",
+          "de",
+          "ko"
+        ],
+        "code": "ja"
+      }
+    }
+  ],
+  "split": [
+    {
+      "text": "One sentence.",
+      "max_len": 4500,
+      "expect": [
+        "One sentence."
+      ]
+    },
+    {
+      "text": "A b. C d. E f. G h.",
+      "max_len": 8,
+      "expect": [
+        "A b.",
+        "C d.",
+        "E f.",
+        "G h."
+      ]
+    },
+    {
+      "text": "Sentence number 0 describes the billing service and the reporting work in some detail. Sentence number 1 describes the billing service and the reporting work in some detail. Sentence number 2 describes the billing service and the reporting work in some detail. Sentence number 3 describes the billing service and the reporting work in some detail. Sentence number 4 describes the billing service and the reporting work in some detail. Sentence number 5 describes the billing service and the reporting work in some detail. Sentence number 6 describes the billing service and the reporting work in some detail. Sentence number 7 describes the billing service and the reporting work in some detail. Sentence number 8 describes the billing service and the reporting work in some detail. Sentence number 9 describes the billing service and the reporting work in some detail. Sentence number 10 describes the billing service and the reporting work in some detail. Sentence number 11 describes the billing service and the reporting work in some detail. Sentence number 12 describes the billing service and the reporting work in some detail. Sentence number 13 describes the billing service and the reporting work in some detail. Sentence number 14 describes the billing service and the reporting work in some detail. Sentence number 15 describes the billing service and the reporting work in some detail. Sentence number 16 describes the billing service and the reporting work in some detail. Sentence number 17 describes the billing service and the reporting work in some detail. Sentence number 18 describes the billing service and the reporting work in some detail. Sentence number 19 describes the billing service and the reporting work in some detail. Sentence number 20 describes the billing service and the reporting work in some detail. Sentence number 21 describes the billing service and the reporting work in some detail. Sentence number 22 describes the billing service and the reporting work in some detail. Sentence number 23 describes the billing service and the reporting work in some detail. Sentence number 24 describes the billing service and the reporting work in some detail. Sentence number 25 describes the billing service and the reporting work in some detail. Sentence number 26 describes the billing service and the reporting work in some detail. Sentence number 27 describes the billing service and the reporting work in some detail. Sentence number 28 describes the billing service and the reporting work in some detail. Sentence number 29 describes the billing service and the reporting work in some detail. Sentence number 30 describes the billing service and the reporting work in some detail. Sentence number 31 describes the billing service and the reporting work in some detail. Sentence number 32 describes the billing service and the reporting work in some detail. Sentence number 33 describes the billing service and the reporting work in some detail. Sentence number 34 describes the billing service and the reporting work in some detail. Sentence number 35 describes the billing service and the reporting work in some detail. Sentence number 36 describes the billing service and the reporting work in some detail. Sentence number 37 describes the billing service and the reporting work in some detail. Sentence number 38 describes the billing service and the reporting work in some detail. Sentence number 39 describes the billing service and the reporting work in some detail. Sentence number 40 describes the billing service and the reporting work in some detail. Sentence number 41 describes the billing service and the reporting work in some detail. Sentence number 42 describes the billing service and the reporting work in some detail. Sentence number 43 describes the billing service and the reporting work in some detail. Sentence number 44 describes the billing service and the reporting work in some detail. Sentence number 45 describes the billing service and the reporting work in some detail. Sentence number 46 describes the billing service and the reporting work in some detail. Sentence number 47 describes the billing service and the reporting work in some detail. Sentence number 48 describes the billing service and the reporting work in some detail. Sentence number 49 describes the billing service and the reporting work in some detail. Sentence number 50 describes the billing service and the reporting work in some detail. Sentence number 51 describes the billing service and the reporting work in some detail. Sentence number 52 describes the billing service and the reporting work in some detail. Sentence number 53 describes the billing service and the reporting work in some detail. Sentence number 54 describes the billing service and the reporting work in some detail. Sentence number 55 describes the billing service and the reporting work in some detail. Sentence number 56 describes the billing service and the reporting work in some detail. Sentence number 57 describes the billing service and the reporting work in some detail. Sentence number 58 describes the billing service and the reporting work in some detail. Sentence number 59 describes the billing service and the reporting work in some detail. Sentence number 60 describes the billing service and the reporting work in some detail. Sentence number 61 describes the billing service and the reporting work in some detail. Sentence number 62 describes the billing service and the reporting work in some detail. Sentence number 63 describes the billing service and the reporting work in some detail. Sentence number 64 describes the billing service and the reporting work in some detail. Sentence number 65 describes the billing service and the reporting work in some detail. Sentence number 66 describes the billing service and the reporting work in some detail. Sentence number 67 describes the billing service and the reporting work in some detail. Sentence number 68 describes the billing service and the reporting work in some detail. Sentence number 69 describes the billing service and the reporting work in some detail. Sentence number 70 describes the billing service and the reporting work in some detail. Sentence number 71 describes the billing service and the reporting work in some detail. Sentence number 72 describes the billing service and the reporting work in some detail. Sentence number 73 describes the billing service and the reporting work in some detail. Sentence number 74 describes the billing service and the reporting work in some detail. Sentence number 75 describes the billing service and the reporting work in some detail. Sentence number 76 describes the billing service and the reporting work in some detail. Sentence number 77 describes the billing service and the reporting work in some detail. Sentence number 78 describes the billing service and the reporting work in some detail. Sentence number 79 describes the billing service and the reporting work in some detail. Sentence number 80 describes the billing service and the reporting work in some detail. Sentence number 81 describes the billing service and the reporting work in some detail. Sentence number 82 describes the billing service and the reporting work in some detail. Sentence number 83 describes the billing service and the reporting work in some detail. Sentence number 84 describes the billing service and the reporting work in some detail. Sentence number 85 describes the billing service and the reporting work in some detail. Sentence number 86 describes the billing service and the reporting work in some detail. Sentence number 87 describes the billing service and the reporting work in some detail. Sentence number 88 describes the billing service and the reporting work in some detail. Sentence number 89 describes the billing service and the reporting work in some detail. Sentence number 90 describes the billing service and the reporting work in some detail. Sentence number 91 describes the billing service and the reporting work in some detail. Sentence number 92 describes the billing service and the reporting work in some detail. Sentence number 93 describes the billing service and the reporting work in some detail. Sentence number 94 describes the billing service and the reporting work in some detail. Sentence number 95 describes the billing service and the reporting work in some detail. Sentence number 96 describes the billing service and the reporting work in some detail. Sentence number 97 describes the billing service and the reporting work in some detail. Sentence number 98 describes the billing service and the reporting work in some detail. Sentence number 99 describes the billing service and the reporting work in some detail. Sentence number 100 describes the billing service and the reporting work in some detail. Sentence number 101 describes the billing service and the reporting work in some detail. Sentence number 102 describes the billing service and the reporting work in some detail. Sentence number 103 describes the billing service and the reporting work in some detail. Sentence number 104 describes the billing service and the reporting work in some detail. Sentence number 105 describes the billing service and the reporting work in some detail. Sentence number 106 describes the billing service and the reporting work in some detail. Sentence number 107 describes the billing service and the reporting work in some detail. Sentence number 108 describes the billing service and the reporting work in some detail. Sentence number 109 describes the billing service and the reporting work in some detail. Sentence number 110 describes the billing service and the reporting work in some detail. Sentence number 111 describes the billing service and the reporting work in some detail. Sentence number 112 describes the billing service and the reporting work in some detail. Sentence number 113 describes the billing service and the reporting work in some detail. Sentence number 114 describes the billing service and the reporting work in some detail. Sentence number 115 describes the billing service and the reporting work in some detail. Sentence number 116 describes the billing service and the reporting work in some detail. Sentence number 117 describes the billing service and the reporting work in some detail. Sentence number 118 describes the billing service and the reporting work in some detail. Sentence number 119 describes the billing service and the reporting work in some detail.",
+      "max_len": 4500,
+      "expect": [
+        "Sentence number 0 describes the billing service and the reporting work in some detail. Sentence number 1 describes the billing service and the reporting work in some detail. Sentence number 2 describes the billing service and the reporting work in some detail. Sentence number 3 describes the billing service and the reporting work in some detail. Sentence number 4 describes the billing service and the reporting work in some detail. Sentence number 5 describes the billing service and the reporting work in some detail. Sentence number 6 describes the billing service and the reporting work in some detail. Sentence number 7 describes the billing service and the reporting work in some detail. Sentence number 8 describes the billing service and the reporting work in some detail. Sentence number 9 describes the billing service and the reporting work in some detail. Sentence number 10 describes the billing service and the reporting work in some detail. Sentence number 11 describes the billing service and the reporting work in some detail. Sentence number 12 describes the billing service and the reporting work in some detail. Sentence number 13 describes the billing service and the reporting work in some detail. Sentence number 14 describes the billing service and the reporting work in some detail. Sentence number 15 describes the billing service and the reporting work in some detail. Sentence number 16 describes the billing service and the reporting work in some detail. Sentence number 17 describes the billing service and the reporting work in some detail. Sentence number 18 describes the billing service and the reporting work in some detail. Sentence number 19 describes the billing service and the reporting work in some detail. Sentence number 20 describes the billing service and the reporting work in some detail. Sentence number 21 describes the billing service and the reporting work in some detail. Sentence number 22 describes the billing service and the reporting work in some detail. Sentence number 23 describes the billing service and the reporting work in some detail. Sentence number 24 describes the billing service and the reporting work in some detail. Sentence number 25 describes the billing service and the reporting work in some detail. Sentence number 26 describes the billing service and the reporting work in some detail. Sentence number 27 describes the billing service and the reporting work in some detail. Sentence number 28 describes the billing service and the reporting work in some detail. Sentence number 29 describes the billing service and the reporting work in some detail. Sentence number 30 describes the billing service and the reporting work in some detail. Sentence number 31 describes the billing service and the reporting work in some detail. Sentence number 32 describes the billing service and the reporting work in some detail. Sentence number 33 describes the billing service and the reporting work in some detail. Sentence number 34 describes the billing service and the reporting work in some detail. Sentence number 35 describes the billing service and the reporting work in some detail. Sentence number 36 describes the billing service and the reporting work in some detail. Sentence number 37 describes the billing service and the reporting work in some detail. Sentence number 38 describes the billing service and the reporting work in some detail. Sentence number 39 describes the billing service and the reporting work in some detail. Sentence number 40 describes the billing service and the reporting work in some detail. Sentence number 41 describes the billing service and the reporting work in some detail. Sentence number 42 describes the billing service and the reporting work in some detail. Sentence number 43 describes the billing service and the reporting work in some detail. Sentence number 44 describes the billing service and the reporting work in some detail. Sentence number 45 describes the billing service and the reporting work in some detail. Sentence number 46 describes the billing service and the reporting work in some detail. Sentence number 47 describes the billing service and the reporting work in some detail. Sentence number 48 describes the billing service and the reporting work in some detail. Sentence number 49 describes the billing service and the reporting work in some detail. Sentence number 50 describes the billing service and the reporting work in some detail.",
+        "Sentence number 51 describes the billing service and the reporting work in some detail. Sentence number 52 describes the billing service and the reporting work in some detail. Sentence number 53 describes the billing service and the reporting work in some detail. Sentence number 54 describes the billing service and the reporting work in some detail. Sentence number 55 describes the billing service and the reporting work in some detail. Sentence number 56 describes the billing service and the reporting work in some detail. Sentence number 57 describes the billing service and the reporting work in some detail. Sentence number 58 describes the billing service and the reporting work in some detail. Sentence number 59 describes the billing service and the reporting work in some detail. Sentence number 60 describes the billing service and the reporting work in some detail. Sentence number 61 describes the billing service and the reporting work in some detail. Sentence number 62 describes the billing service and the reporting work in some detail. Sentence number 63 describes the billing service and the reporting work in some detail. Sentence number 64 describes the billing service and the reporting work in some detail. Sentence number 65 describes the billing service and the reporting work in some detail. Sentence number 66 describes the billing service and the reporting work in some detail. Sentence number 67 describes the billing service and the reporting work in some detail. Sentence number 68 describes the billing service and the reporting work in some detail. Sentence number 69 describes the billing service and the reporting work in some detail. Sentence number 70 describes the billing service and the reporting work in some detail. Sentence number 71 describes the billing service and the reporting work in some detail. Sentence number 72 describes the billing service and the reporting work in some detail. Sentence number 73 describes the billing service and the reporting work in some detail. Sentence number 74 describes the billing service and the reporting work in some detail. Sentence number 75 describes the billing service and the reporting work in some detail. Sentence number 76 describes the billing service and the reporting work in some detail. Sentence number 77 describes the billing service and the reporting work in some detail. Sentence number 78 describes the billing service and the reporting work in some detail. Sentence number 79 describes the billing service and the reporting work in some detail. Sentence number 80 describes the billing service and the reporting work in some detail. Sentence number 81 describes the billing service and the reporting work in some detail. Sentence number 82 describes the billing service and the reporting work in some detail. Sentence number 83 describes the billing service and the reporting work in some detail. Sentence number 84 describes the billing service and the reporting work in some detail. Sentence number 85 describes the billing service and the reporting work in some detail. Sentence number 86 describes the billing service and the reporting work in some detail. Sentence number 87 describes the billing service and the reporting work in some detail. Sentence number 88 describes the billing service and the reporting work in some detail. Sentence number 89 describes the billing service and the reporting work in some detail. Sentence number 90 describes the billing service and the reporting work in some detail. Sentence number 91 describes the billing service and the reporting work in some detail. Sentence number 92 describes the billing service and the reporting work in some detail. Sentence number 93 describes the billing service and the reporting work in some detail. Sentence number 94 describes the billing service and the reporting work in some detail. Sentence number 95 describes the billing service and the reporting work in some detail. Sentence number 96 describes the billing service and the reporting work in some detail. Sentence number 97 describes the billing service and the reporting work in some detail. Sentence number 98 describes the billing service and the reporting work in some detail. Sentence number 99 describes the billing service and the reporting work in some detail. Sentence number 100 describes the billing service and the reporting work in some detail. Sentence number 101 describes the billing service and the reporting work in some detail.",
+        "Sentence number 102 describes the billing service and the reporting work in some detail. Sentence number 103 describes the billing service and the reporting work in some detail. Sentence number 104 describes the billing service and the reporting work in some detail. Sentence number 105 describes the billing service and the reporting work in some detail. Sentence number 106 describes the billing service and the reporting work in some detail. Sentence number 107 describes the billing service and the reporting work in some detail. Sentence number 108 describes the billing service and the reporting work in some detail. Sentence number 109 describes the billing service and the reporting work in some detail. Sentence number 110 describes the billing service and the reporting work in some detail. Sentence number 111 describes the billing service and the reporting work in some detail. Sentence number 112 describes the billing service and the reporting work in some detail. Sentence number 113 describes the billing service and the reporting work in some detail. Sentence number 114 describes the billing service and the reporting work in some detail. Sentence number 115 describes the billing service and the reporting work in some detail. Sentence number 116 describes the billing service and the reporting work in some detail. Sentence number 117 describes the billing service and the reporting work in some detail. Sentence number 118 describes the billing service and the reporting work in some detail. Sentence number 119 describes the billing service and the reporting work in some detail."
+      ]
+    },
+    {
+      "text": "Short。 Next！ Last？",
+      "max_len": 6,
+      "expect": [
+        "Short。",
+        "Next！",
+        "Last？"
+      ]
+    },
+    {
+      "text": "No punctuation at all just words",
+      "max_len": 10,
+      "expect": [
+        "No punctuation at all just words"
+      ]
+    }
+  ],
+  "token_cap": [
+    {
+      "text": "",
+      "expect": 256
+    },
+    {
+      "text": "short",
+      "expect": 256
+    },
+    {
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "expect": 1200
+    },
+    {
+      "text": "中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+      "expect": 480
+    }
+  ],
+  "instruction": [
+    {
+      "target": "中文",
+      "text": "Hello world.",
+      "expect": "翻译为中文，去掉 AI 味道，拟人化改写，保持与原文相近的篇幅，不要添加原文没有的信息，英文专有名词、技术名词和数字保持原样，只输出结果：\nHello world."
+    },
+    {
+      "target": "日语",
+      "text": "Line one\nLine two.",
+      "expect": "翻译为日语，去掉 AI 味道，拟人化改写，保持与原文相近的篇幅，不要添加原文没有的信息，英文专有名词、技术名词和数字保持原样，只输出结果：\nLine one\nLine two."
+    }
+  ],
+  "mark": [
+    {
+      "wrap": "azure",
+      "text": "I built Loki and .NET tools.",
+      "terms": [
+        "Loki",
+        ".NET"
+      ],
+      "expect": {
+        "marked": "I built <mstrans:dictionary translation=\"Loki\">Loki</mstrans:dictionary> and <mstrans:dictionary translation=\".NET\">.NET</mstrans:dictionary> tools.",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "azure",
+      "text": "Azure and Azurean",
+      "terms": [
+        "Azure"
+      ],
+      "expect": {
+        "marked": "<mstrans:dictionary translation=\"Azure\">Azure</mstrans:dictionary> and Azurean",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "azure",
+      "text": "A & B <tag> Loki",
+      "terms": [
+        "Loki"
+      ],
+      "expect": {
+        "marked": "A &amp; B &lt;tag&gt; <mstrans:dictionary translation=\"Loki\">Loki</mstrans:dictionary>",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "azure",
+      "text": "nothing to protect here",
+      "terms": [
+        "Loki"
+      ],
+      "expect": {
+        "marked": "nothing to protect here",
+        "flag": false
+      }
+    },
+    {
+      "wrap": "azure",
+      "text": "Loki Loki Loki",
+      "terms": [],
+      "expect": {
+        "marked": "Loki Loki Loki",
+        "flag": false
+      }
+    },
+    {
+      "wrap": "deepl",
+      "text": "I built Loki and .NET tools.",
+      "terms": [
+        "Loki",
+        ".NET"
+      ],
+      "expect": {
+        "marked": "I built <x>Loki</x> and <x>.NET</x> tools.",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "deepl",
+      "text": "Azure and Azurean",
+      "terms": [
+        "Azure"
+      ],
+      "expect": {
+        "marked": "<x>Azure</x> and Azurean",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "deepl",
+      "text": "A & B <tag> Loki",
+      "terms": [
+        "Loki"
+      ],
+      "expect": {
+        "marked": "A &amp; B &lt;tag&gt; <x>Loki</x>",
+        "flag": true
+      }
+    },
+    {
+      "wrap": "deepl",
+      "text": "nothing to protect here",
+      "terms": [
+        "Loki"
+      ],
+      "expect": {
+        "marked": "nothing to protect here",
+        "flag": false
+      }
+    },
+    {
+      "wrap": "deepl",
+      "text": "Loki Loki Loki",
+      "terms": [],
+      "expect": {
+        "marked": "Loki Loki Loki",
+        "flag": false
+      }
+    }
+  ],
+  "unmark": [
+    {
+      "text": "<mstrans:dictionary translation=\"Loki\">Loki</mstrans:dictionary> &amp; more",
+      "expect": "Loki & more"
+    },
+    {
+      "text": "<x>.NET</x> tools &lt;b&gt;",
+      "expect": ".NET tools <b>"
+    },
+    {
+      "text": "plain text",
+      "expect": "plain text"
+    }
+  ],
+  "normalize_url": [
+    {
+      "base": "https://openrouter.ai/api/v1",
+      "expect": "https://openrouter.ai/api/v1/chat/completions"
+    },
+    {
+      "base": "https://api.deepseek.com/",
+      "expect": "https://api.deepseek.com/chat/completions"
+    },
+    {
+      "base": "https://x.example/v1/chat/completions",
+      "expect": "https://x.example/v1/chat/completions"
+    }
+  ],
+  "protected_terms": [
+    {
+      "env": {},
+      "protect": [],
+      "expect": [
+        ".NET",
+        "CI/CD",
+        "C#",
+        "C++"
+      ]
+    },
+    {
+      "env": {},
+      "protect": [
+        "Loki"
+      ],
+      "expect": [
+        ".NET",
+        "CI/CD",
+        "C#",
+        "C++",
+        "Loki"
+      ]
+    },
+    {
+      "env": {
+        "PROTECT_TERMS_JSON": "[\"Quorvex\", \"Loki\"]"
+      },
+      "protect": [
+        "Loki"
+      ],
+      "expect": [
+        ".NET",
+        "CI/CD",
+        "C#",
+        "C++",
+        "Loki",
+        "Quorvex",
+        "Loki"
+      ]
+    },
+    {
+      "env": {
+        "PROTECT_TERMS_JSON": "not json"
+      },
+      "protect": [],
+      "expect": [
+        ".NET",
+        "CI/CD",
+        "C#",
+        "C++"
+      ]
+    },
+    {
+      "env": {
+        "PROTECT_TERMS_JSON": "[\"Quorvex\", \".NET\"]"
+      },
+      "protect": [],
+      "expect": [
+        ".NET",
+        "CI/CD",
+        "C#",
+        "C++",
+        "Quorvex",
+        ".NET"
+      ]
+    }
+  ]
+}

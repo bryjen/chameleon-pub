@@ -1,0 +1,2317 @@
+[
+ {
+  "name": "0 \"Jordan Avery Whitfield\\njordan.whitfield.dev@exampl\"",
+  "input": "Jordan Avery Whitfield\njordan.whitfield.dev@example.com | (416) 555-0142 | linkedin.com/in/jordan-whitfield | https://github.com/jwhitfield | Toronto, ON\n\nEXPERIENCE\nSenior Software Engineer, Northwind Payments, Jan 2021 - Present\n- Cut p99 latency 38% across 10M+ requests/day, saving $1,200,000 over 2019-2021\n- Shipped C++17 (2019-2021) and Python 3.12 services; GPA 3.8/4.0\n\nREFERENCES\nJane Doe, jane.doe@corp.example.org, +44 20 7946 0958\n\nJordan Avery Whitfield - page 2",
+  "expect": "[name]\n[email] | [phone] | [linkedin] | [github] | Toronto, ON\n\nEXPERIENCE\nSenior Software Engineer, Northwind Payments, Jan 2021 - Present\n- Cut p99 latency 38% across 10M+ requests/day, saving $1,200,000 over 2019-2021\n- Shipped C++17 (2019-2021) and Python 3.12 services; GPA 3.8/4.0\n\nREFERENCES\nJane Doe, [email], [phone]\n\n[name] - page 2"
+ },
+ {
+  "name": "1 \"call 416-555-0142 today\"",
+  "input": "call 416-555-0142 today",
+  "expect": "call [phone] today"
+ },
+ {
+  "name": "2 \"call 416.555.0142 today\"",
+  "input": "call 416.555.0142 today",
+  "expect": "call [phone] today"
+ },
+ {
+  "name": "3 \"call 4165550142 today\"",
+  "input": "call 4165550142 today",
+  "expect": "call [phone] today"
+ },
+ {
+  "name": "4 \"call +1 416 555 0142 today\"",
+  "input": "call +1 416 555 0142 today",
+  "expect": "call [phone] today"
+ },
+ {
+  "name": "5 \"call 1 (416) 555-0142 today\"",
+  "input": "call 1 (416) 555-0142 today",
+  "expect": "call [phone] today"
+ },
+ {
+  "name": "6 \"x\\nwww.janedoe.com/cv | janedoe.dev | ASP.NET\"",
+  "input": "x\nwww.janedoe.com/cv | janedoe.dev | ASP.NET",
+  "expect": "x\n[website] | janedoe.dev | ASP.NET"
+ },
+ {
+  "name": "7 \"EXPERIENCE\\nlinkedin.com/in/jos%C3%A9-garc%C3%ADa-1\"",
+  "input": "EXPERIENCE\nlinkedin.com/in/jos%C3%A9-garc%C3%ADa-12345/ | Berlin",
+  "expect": "EXPERIENCE\n[linkedin] | Berlin"
+ },
+ {
+  "name": "8 \"EXPERIENCE\\nhttps://www.linkedin.com/in/josé-garcía\"",
+  "input": "EXPERIENCE\nhttps://www.linkedin.com/in/josé-garcía | Berlin",
+  "expect": "EXPERIENCE\n[linkedin] | Berlin"
+ },
+ {
+  "name": "9 \"EXPERIENCE\\nlinkedin.com/mwlite/in/jane-doe | Berli\"",
+  "input": "EXPERIENCE\nlinkedin.com/mwlite/in/jane-doe | Berlin",
+  "expect": "EXPERIENCE\n[linkedin] | Berlin"
+ },
+ {
+  "name": "10 \"EXPERIENCE\\nlinkedin.com/pub/jane-doe | Berlin\"",
+  "input": "EXPERIENCE\nlinkedin.com/pub/jane-doe | Berlin",
+  "expect": "EXPERIENCE\n[linkedin] | Berlin"
+ },
+ {
+  "name": "11 \"EXPERIENCE\\njosé@garcía.com | Berlin\"",
+  "input": "EXPERIENCE\njosé@garcía.com | Berlin",
+  "expect": "EXPERIENCE\n[email] | Berlin"
+ },
+ {
+  "name": "12 \"EXPERIENCE\\nj.müller@straße.de | Berlin\"",
+  "input": "EXPERIENCE\nj.müller@straße.de | Berlin",
+  "expect": "EXPERIENCE\n[email] | Berlin"
+ },
+ {
+  "name": "13 \"EXPERIENCE\\n熟悉Python请联系zhang@qq.com谢谢\"",
+  "input": "EXPERIENCE\n熟悉Python请联系zhang@qq.com谢谢",
+  "expect": "EXPERIENCE\n熟悉Python请联系[email]谢谢"
+ },
+ {
+  "name": "14 \"EXPERIENCE\\n作品github.com/zhangwei包含三个项目\"",
+  "input": "EXPERIENCE\n作品github.com/zhangwei包含三个项目",
+  "expect": "EXPERIENCE\n作品[github]包含三个项目"
+ },
+ {
+  "name": "15 \"Software Engineer\\nPriya Raman\\npriya@example.com\\n\\nE\"",
+  "input": "Software Engineer\nPriya Raman\npriya@example.com\n\nEXPERIENCE\n- built things",
+  "expect": "Software Engineer\n[name]\n[email]\n\nEXPERIENCE\n- built things"
+ },
+ {
+  "name": "16 \"EXPERIENCE\\n- Led a team of 5 from 2018 to 2022\\n\\nSK\"",
+  "input": "EXPERIENCE\n- Led a team of 5 from 2018 to 2022\n\nSKILLS\nGo, SQL",
+  "expect": "EXPERIENCE\n- Led a team of 5 from 2018 to 2022\n\nSKILLS\nGo, SQL"
+ },
+ {
+  "name": "17 \"José García\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "José García\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "18 \"Zoë Müller\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Zoë Müller\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "19 \"Nguyễn Văn An\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Nguyễn Văn An\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "20 \"Иван Петров\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Иван Петров\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "21 \"王伟\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "王伟\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "22 \"Jane O’Brien\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane O’Brien\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "23 \"Jane Doe, PhD\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe, PhD\n\nEXPERIENCE\n- Built things",
+  "expect": "[name], PhD\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "24 \"Jane Doe, MBA, CPA\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe, MBA, CPA\n\nEXPERIENCE\n- Built things",
+  "expect": "[name], MBA, CPA\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "25 \"Dr. Søren Ångström, M.D.\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Dr. Søren Ångström, M.D.\n\nEXPERIENCE\n- Built things",
+  "expect": "Dr. [name], M.D.\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "26 \"Jane Doe (She/Her)\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe (She/Her)\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] (She/Her)\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "27 \"Jane Doe | Toronto, ON\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe | Toronto, ON\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] | Toronto, ON\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "28 \"Jane Doe | Software Engineer\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Jane Doe | Software Engineer\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] | Software Engineer\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "29 \"JANE DOE | SOFTWARE ENGINEER\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "JANE DOE | SOFTWARE ENGINEER\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] | SOFTWARE ENGINEER\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "30 \"Jane Doe ● Berlin\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe ● Berlin\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] ● Berlin\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "31 \"Jane Doe – jane@x.com\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe – jane@x.com\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] – [email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "32 \"Registered Nurse | BLS, ACLS\\nMaria Lopez\\n\\nEXPERIEN\"",
+  "input": "Registered Nurse | BLS, ACLS\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Registered Nurse | BLS, ACLS\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "33 \"Machine Learning, Python, SQL\\nMaria Lopez\\n\\nEXPERIE\"",
+  "input": "Machine Learning, Python, SQL\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Machine Learning, Python, SQL\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "34 \"Data Science | Python | SQL\\nMaria Lopez\\n\\nEXPERIENC\"",
+  "input": "Data Science | Python | SQL\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Data Science | Python | SQL\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "35 \"Tech Lead | Acme\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Tech Lead | Acme\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Tech Lead | Acme\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "36 \"Staff Accountant (CPA)\\nMaria Lopez\\n\\nEXPERIENCE\\n- B\"",
+  "input": "Staff Accountant (CPA)\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Staff Accountant (CPA)\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "37 \"San Francisco - CA\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "San Francisco - CA\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "San Francisco - CA\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "38 \"Thunder Bay - ON P7B 1A1\\nMaria Lopez\\n\\nEXPERIENCE\\n-\"",
+  "input": "Thunder Bay - ON P7B 1A1\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Thunder Bay - ON P7B 1A1\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "39 \"Silver Spring, MD\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Silver Spring, MD\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Silver Spring, MD\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "40 \"Senior Software Engineer\\nMaria Lopez\\n\\nEXPERIENCE\\n-\"",
+  "input": "Senior Software Engineer\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Senior Software Engineer\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "41 \"Curriculum Vitae\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Curriculum Vitae\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Curriculum Vitae\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "42 \"Core Competencies | Leadership\\nMaria Lopez\\n\\nEXPERI\"",
+  "input": "Core Competencies | Leadership\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Core Competencies | Leadership\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "43 \"Développeur Web | Paris\\nMaria Lopez\\n\\nEXPERIENCE\\n- \"",
+  "input": "Développeur Web | Paris\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Développeur Web | Paris\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "44 \"Northwind Traders | Jan 2021 - Present\\nMaria Lopez\"",
+  "input": "Northwind Traders | Jan 2021 - Present\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Northwind Traders | Jan 2021 - Present\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "45 \"个人简历\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "个人简历\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "个人简历\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "46 \"Compétences Techniques\\nMaria Lopez\\n\\nEXPERIENCE\\n- B\"",
+  "input": "Compétences Techniques\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Compétences Techniques\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "47 \"Jane | Toronto, ON\\nMaria Lopez\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "Jane | Toronto, ON\nMaria Lopez\n\nEXPERIENCE\n- Built things",
+  "expect": "Jane | Toronto, ON\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "48 \"Javascript | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Javascript | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Javascript | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "49 \"Typescript | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Typescript | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Typescript | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "50 \"Python | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Python | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Python | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "51 \"Java | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Java | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Java | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "52 \"C++ | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "C++ | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "C++ | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "53 \"C# | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "C# | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "C# | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "54 \"Go | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Go | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Go | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "55 \"Rust | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Rust | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Rust | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "56 \"Ruby | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ruby | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ruby | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "57 \"Php | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Php | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Php | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "58 \"Swift | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Swift | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Swift | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "59 \"Kotlin | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Kotlin | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Kotlin | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "60 \"Scala | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Scala | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Scala | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "61 \"R | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "R | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "R | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "62 \"Matlab | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Matlab | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Matlab | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "63 \"Perl | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Perl | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Perl | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "64 \"Haskell | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Haskell | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Haskell | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "65 \"Elixir | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Elixir | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Elixir | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "66 \"Dart | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Dart | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Dart | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "67 \"Lua | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Lua | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lua | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "68 \"Objective-C | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Objective-C | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Objective-C | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "69 \"Assembly | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Assembly | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Assembly | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "70 \"Sql | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sql | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sql | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "71 \"Html | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Html | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Html | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "72 \"Css | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Css | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Css | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "73 \"React | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "React | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "React | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "74 \"Angular | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Angular | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Angular | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "75 \"Vue | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Vue | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vue | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "76 \"Svelte | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Svelte | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Svelte | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "77 \"Next.Js | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Next.Js | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Next.Js | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "78 \"Nuxt | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Nuxt | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Nuxt | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "79 \"Tailwind Css | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Tailwind Css | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Tailwind Css | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "80 \"Sass | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sass | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sass | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "81 \"Css Modules | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Css Modules | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Css Modules | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "82 \"Webpack | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Webpack | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Webpack | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "83 \"Vite | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Vite | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vite | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "84 \"Storybook | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Storybook | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Storybook | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "85 \"Jest | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jest | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Jest | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "86 \"Cypress | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cypress | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cypress | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "87 \"Playwright | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Playwright | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Playwright | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "88 \"Responsive Design | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Responsive Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Responsive Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "89 \"Web Accessibility | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Web Accessibility | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Web Accessibility | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "90 \"Wcag | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Wcag | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Wcag | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "91 \"Single Page Application | Acme\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "Single Page Application | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Single Page Application | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "92 \"Progressive Web App | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Progressive Web App | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Progressive Web App | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "93 \"Pwa | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pwa | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pwa | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "94 \"Node.Js | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Node.Js | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Node.Js | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "95 \"Express | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Express | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Express | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "96 \"Django | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Django | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Django | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "97 \"Flask | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Flask | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Flask | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "98 \"Fastapi | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Fastapi | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Fastapi | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "99 \"Spring Boot | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Spring Boot | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Spring Boot | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "100 \"Ruby On Rails | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ruby On Rails | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ruby On Rails | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "101 \".Net | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": ".Net | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": ".Net | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "102 \"Laravel | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Laravel | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Laravel | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "103 \"Rest Api | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Rest Api | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Rest Api | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "104 \"Graphql | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Graphql | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Graphql | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "105 \"Grpc | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Grpc | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Grpc | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "106 \"Websockets | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Websockets | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Websockets | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "107 \"Microservices | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Microservices | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Microservices | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "108 \"Serverless | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Serverless | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Serverless | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "109 \"Api Gateway | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Api Gateway | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Api Gateway | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "110 \"Message Queue | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Message Queue | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Message Queue | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "111 \"Rabbitmq | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Rabbitmq | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Rabbitmq | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "112 \"Kafka | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Kafka | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Kafka | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "113 \"Redis | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Redis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Redis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "114 \"Postgresql | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Postgresql | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Postgresql | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "115 \"Mysql | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mysql | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mysql | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "116 \"Mongodb | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mongodb | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mongodb | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "117 \"Redis | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Redis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Redis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "118 \"Elasticsearch | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Elasticsearch | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Elasticsearch | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "119 \"Dynamodb | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Dynamodb | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Dynamodb | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "120 \"Cassandra | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cassandra | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cassandra | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "121 \"Sqlite | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sqlite | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sqlite | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "122 \"Oracle | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Oracle | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Oracle | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "123 \"Sql Server | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sql Server | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sql Server | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "124 \"Neo4j | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Neo4j | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Neo4j | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "125 \"Firebase | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Firebase | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Firebase | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "126 \"Supabase | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Supabase | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Supabase | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "127 \"Prisma | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Prisma | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Prisma | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "128 \"Sequelize | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sequelize | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sequelize | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "129 \"Database Design | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Database Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Database Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "130 \"Data Modeling | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Data Modeling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Data Modeling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "131 \"Query Optimization | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Query Optimization | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Query Optimization | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "132 \"Aws | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Aws | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Aws | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "133 \"Google Cloud Platform | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Google Cloud Platform | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Google Cloud Platform | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "134 \"Microsoft Azure | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Microsoft Azure | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Microsoft Azure | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "135 \"Docker | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Docker | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Docker | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "136 \"Kubernetes | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Kubernetes | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Kubernetes | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "137 \"Terraform | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Terraform | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Terraform | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "138 \"Ansible | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ansible | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ansible | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "139 \"Jenkins | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jenkins | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Jenkins | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "140 \"Github Actions | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Github Actions | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Github Actions | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "141 \"Gitlab Ci | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Gitlab Ci | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Gitlab Ci | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "142 \"Circleci | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Circleci | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Circleci | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "143 \"Cloudflare | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cloudflare | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cloudflare | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "144 \"Vercel | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Vercel | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vercel | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "145 \"Netlify | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Netlify | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Netlify | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "146 \"Linux | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Linux | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Linux | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "147 \"Nginx | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Nginx | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Nginx | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "148 \"Monitoring | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Monitoring | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Monitoring | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "149 \"Grafana | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Grafana | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Grafana | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "150 \"Prometheus | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Prometheus | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Prometheus | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "151 \"Datadog | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Datadog | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Datadog | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "152 \"Ci/Cd | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ci/Cd | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ci/Cd | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "153 \"Infrastructure As Code | Acme\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Infrastructure As Code | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Infrastructure As Code | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "154 \"Site Reliability | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Site Reliability | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Site Reliability | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "155 \"Machine Learning | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Machine Learning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Machine Learning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "156 \"Deep Learning | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Deep Learning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Deep Learning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "157 \"Natural Language Processing | Acme\\n\\nEXPERIENCE\\n- B\"",
+  "input": "Natural Language Processing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Natural Language Processing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "158 \"Computer Vision | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Computer Vision | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Computer Vision | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "159 \"Tensorflow | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Tensorflow | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Tensorflow | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "160 \"Pytorch | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pytorch | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pytorch | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "161 \"Scikit-Learn | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Scikit-Learn | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Scikit-Learn | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "162 \"Pandas | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pandas | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pandas | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "163 \"Numpy | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Numpy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Numpy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "164 \"Matplotlib | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Matplotlib | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Matplotlib | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "165 \"Jupyter | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jupyter | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Jupyter | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "166 \"Spark | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Spark | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Spark | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "167 \"Hadoop | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hadoop | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hadoop | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "168 \"Airflow | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Airflow | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Airflow | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "169 \"Mlflow | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mlflow | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mlflow | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "170 \"Data Pipeline | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Data Pipeline | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Data Pipeline | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "171 \"Statistical Analysis | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Statistical Analysis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Statistical Analysis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "172 \"A/B Testing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "A/B Testing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "A/B Testing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "173 \"Regression | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Regression | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Regression | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "174 \"Classification | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Classification | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Classification | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "175 \"Neural Networks | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Neural Networks | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Neural Networks | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "176 \"Transformers | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Transformers | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Transformers | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "177 \"Large Language Models | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Large Language Models | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Large Language Models | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "178 \"Generative Ai | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Generative Ai | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Generative Ai | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "179 \"Ios | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ios | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ios | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "180 \"Android | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Android | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Android | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "181 \"React Native | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "React Native | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "React Native | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "182 \"Flutter | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Flutter | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Flutter | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "183 \"Swift | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Swift | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Swift | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "184 \"Kotlin | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Kotlin | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Kotlin | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "185 \"Xcode | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Xcode | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Xcode | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "186 \"Android Studio | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Android Studio | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Android Studio | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "187 \"Mobile Ui | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mobile Ui | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mobile Ui | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "188 \"App Store | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "App Store | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "App Store | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "189 \"Google Play | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Google Play | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Google Play | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "190 \"Push Notifications | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Push Notifications | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Push Notifications | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "191 \"Mobile Testing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mobile Testing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mobile Testing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "192 \"Responsive Design | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Responsive Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Responsive Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "193 \"Cybersecurity | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cybersecurity | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cybersecurity | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "194 \"Penetration Testing | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Penetration Testing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Penetration Testing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "195 \"Vulnerability Assessment | Acme\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Vulnerability Assessment | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vulnerability Assessment | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "196 \"Soc | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Soc | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Soc | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "197 \"Siem | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Siem | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Siem | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "198 \"Encryption | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Encryption | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Encryption | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "199 \"Oauth | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Oauth | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Oauth | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "200 \"Jwt | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jwt | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Jwt | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "201 \"Ssl/Tls | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ssl/Tls | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ssl/Tls | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "202 \"Firewall | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Firewall | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Firewall | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "203 \"Intrusion Detection | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Intrusion Detection | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Intrusion Detection | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "204 \"Incident Response | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Incident Response | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Incident Response | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "205 \"Compliance | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Compliance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Compliance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "206 \"Gdpr | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Gdpr | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Gdpr | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "207 \"Hipaa | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hipaa | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hipaa | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "208 \"Pci Dss | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pci Dss | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pci Dss | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "209 \"Iso 27001 | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Iso 27001 | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Iso 27001 | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "210 \"Owasp | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Owasp | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Owasp | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "211 \"Security Audit | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Security Audit | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Security Audit | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "212 \"Financial Modeling | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Financial Modeling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Financial Modeling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "213 \"Valuation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Valuation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Valuation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "214 \"Dcf Analysis | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Dcf Analysis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Dcf Analysis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "215 \"Comparable Analysis | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Comparable Analysis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Comparable Analysis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "216 \"Financial Statements | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Financial Statements | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Financial Statements | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "217 \"Balance Sheet | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Balance Sheet | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Balance Sheet | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "218 \"Income Statement | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Income Statement | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Income Statement | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "219 \"Cash Flow | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cash Flow | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cash Flow | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "220 \"Budgeting | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Budgeting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Budgeting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "221 \"Forecasting | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Forecasting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Forecasting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "222 \"Variance Analysis | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Variance Analysis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Variance Analysis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "223 \"Financial Reporting | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Financial Reporting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Financial Reporting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "224 \"Gaap | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Gaap | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Gaap | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "225 \"Ifrs | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ifrs | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ifrs | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "226 \"Bloomberg Terminal | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Bloomberg Terminal | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Bloomberg Terminal | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "227 \"Capital Iq | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Capital Iq | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Capital Iq | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "228 \"Factset | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Factset | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Factset | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "229 \"Mergers And Acquisitions | Acme\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Mergers And Acquisitions | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mergers And Acquisitions | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "230 \"Initial Public Offering | Acme\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "Initial Public Offering | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Initial Public Offering | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "231 \"Debt Financing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Debt Financing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Debt Financing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "232 \"Equity Financing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Equity Financing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Equity Financing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "233 \"Leveraged Buyout | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Leveraged Buyout | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Leveraged Buyout | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "234 \"Pitch Books | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pitch Books | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pitch Books | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "235 \"Deal Execution | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Deal Execution | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Deal Execution | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "236 \"Due Diligence | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Due Diligence | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Due Diligence | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "237 \"Private Equity | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Private Equity | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Private Equity | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "238 \"Venture Capital | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Venture Capital | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Venture Capital | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "239 \"Hedge Fund | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hedge Fund | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hedge Fund | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "240 \"Portfolio Management | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Portfolio Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Portfolio Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "241 \"Asset Management | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Asset Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Asset Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "242 \"Risk Management | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Risk Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Risk Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "243 \"Derivatives | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Derivatives | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Derivatives | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "244 \"Options Pricing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Options Pricing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Options Pricing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "245 \"Accounts Payable | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Accounts Payable | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Accounts Payable | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "246 \"Accounts Receivable | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Accounts Receivable | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Accounts Receivable | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "247 \"General Ledger | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "General Ledger | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "General Ledger | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "248 \"Journal Entries | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Journal Entries | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Journal Entries | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "249 \"Reconciliation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Reconciliation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Reconciliation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "250 \"Tax Preparation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Tax Preparation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Tax Preparation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "251 \"Audit | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Audit | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Audit | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "252 \"Internal Controls | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Internal Controls | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Internal Controls | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "253 \"Sarbanes-Oxley | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sarbanes-Oxley | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sarbanes-Oxley | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "254 \"Sox Compliance | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sox Compliance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sox Compliance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "255 \"Quickbooks | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Quickbooks | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Quickbooks | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "256 \"Sap | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sap | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sap | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "257 \"Oracle Financials | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Oracle Financials | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Oracle Financials | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "258 \"Netsuite | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Netsuite | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Netsuite | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "259 \"Cpa | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cpa | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cpa | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "260 \"Cma | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cma | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cma | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "261 \"Cost Accounting | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cost Accounting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cost Accounting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "262 \"Payroll | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Payroll | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Payroll | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "263 \"Patient Care | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Patient Care | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Patient Care | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "264 \"Clinical Assessment | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Clinical Assessment | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Clinical Assessment | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "265 \"Treatment Planning | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Treatment Planning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Treatment Planning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "266 \"Medication Administration | Acme\\n\\nEXPERIENCE\\n- Bui\"",
+  "input": "Medication Administration | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Medication Administration | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "267 \"Vital Signs | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Vital Signs | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vital Signs | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "268 \"Phlebotomy | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Phlebotomy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Phlebotomy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "269 \"Ehr | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ehr | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ehr | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "270 \"Epic | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Epic | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Epic | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "271 \"Cerner | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cerner | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cerner | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "272 \"Meditech | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Meditech | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Meditech | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "273 \"Hipaa Compliance | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hipaa Compliance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hipaa Compliance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "274 \"Infection Control | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Infection Control | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Infection Control | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "275 \"Patient Safety | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Patient Safety | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Patient Safety | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "276 \"Bls | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Bls | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Bls | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "277 \"Acls | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Acls | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Acls | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "278 \"Pals | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Pals | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pals | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "279 \"Triage | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Triage | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Triage | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "280 \"Nursing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Nursing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Nursing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "281 \"Physician | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Physician | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Physician | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "282 \"Surgery | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Surgery | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Surgery | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "283 \"Diagnostics | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Diagnostics | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Diagnostics | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "284 \"Clinical Trials | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Clinical Trials | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Clinical Trials | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "285 \"Drug Development | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Drug Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Drug Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "286 \"Regulatory Affairs | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Regulatory Affairs | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Regulatory Affairs | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "287 \"Fda Submission | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Fda Submission | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Fda Submission | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "288 \"Gmp | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Gmp | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Gmp | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "289 \"Pharmacovigilance | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Pharmacovigilance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pharmacovigilance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "290 \"Biostatistics | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Biostatistics | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Biostatistics | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "291 \"Clinical Data Management | Acme\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Clinical Data Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Clinical Data Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "292 \"Sas | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sas | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sas | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "293 \"Medical Writing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Medical Writing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Medical Writing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "294 \"Protocol Development | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Protocol Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Protocol Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "295 \"Irb | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Irb | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Irb | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "296 \"Phase I | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Phase I | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Phase I | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "297 \"Phase Ii | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Phase Ii | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Phase Ii | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "298 \"Phase Iii | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Phase Iii | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Phase Iii | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "299 \"Nda | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Nda | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Nda | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "300 \"Ind | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ind | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ind | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "301 \"Seo | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Seo | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Seo | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "302 \"Sem | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sem | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sem | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "303 \"Ppc | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ppc | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ppc | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "304 \"Google Ads | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Google Ads | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Google Ads | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "305 \"Facebook Ads | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Facebook Ads | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Facebook Ads | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "306 \"Social Media Marketing | Acme\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Social Media Marketing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Social Media Marketing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "307 \"Content Marketing | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Content Marketing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Content Marketing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "308 \"Email Marketing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Email Marketing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Email Marketing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "309 \"Marketing Automation | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Marketing Automation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Marketing Automation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "310 \"Hubspot | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hubspot | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hubspot | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "311 \"Mailchimp | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mailchimp | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mailchimp | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "312 \"Google Analytics | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Google Analytics | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Google Analytics | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "313 \"Google Tag Manager | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Google Tag Manager | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Google Tag Manager | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "314 \"Conversion Rate Optimization | Acme\\n\\nEXPERIENCE\\n- \"",
+  "input": "Conversion Rate Optimization | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Conversion Rate Optimization | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "315 \"Landing Page Optimization | Acme\\n\\nEXPERIENCE\\n- Bui\"",
+  "input": "Landing Page Optimization | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Landing Page Optimization | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "316 \"Copywriting | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Copywriting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Copywriting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "317 \"Content Strategy | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Content Strategy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Content Strategy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "318 \"Brand Strategy | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Brand Strategy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Brand Strategy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "319 \"Go-To-Market Strategy | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Go-To-Market Strategy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Go-To-Market Strategy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "320 \"Competitive Analysis | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Competitive Analysis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Competitive Analysis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "321 \"Market Research | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Market Research | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Market Research | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "322 \"Customer Segmentation | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Customer Segmentation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Customer Segmentation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "323 \"Positioning | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Positioning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Positioning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "324 \"Messaging | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Messaging | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Messaging | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "325 \"Product Launch | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Product Launch | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Product Launch | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "326 \"Sales Enablement | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sales Enablement | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sales Enablement | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "327 \"Buyer Persona | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Buyer Persona | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Buyer Persona | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "328 \"Customer Journey | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Customer Journey | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Customer Journey | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "329 \"Demand Generation | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Demand Generation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Demand Generation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "330 \"Lead Generation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Lead Generation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lead Generation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "331 \"Marketing Qualified Leads | Acme\\n\\nEXPERIENCE\\n- Bui\"",
+  "input": "Marketing Qualified Leads | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Marketing Qualified Leads | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "332 \"Business Development | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Business Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Business Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "333 \"Account Management | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Account Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Account Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "334 \"Lead Generation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Lead Generation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lead Generation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "335 \"Pipeline Management | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Pipeline Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Pipeline Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "336 \"Quota Attainment | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Quota Attainment | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Quota Attainment | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "337 \"Cold Calling | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cold Calling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cold Calling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "338 \"Consultative Selling | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Consultative Selling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Consultative Selling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "339 \"Solution Selling | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Solution Selling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Solution Selling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "340 \"Saas Sales | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Saas Sales | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Saas Sales | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "341 \"Enterprise Sales | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Enterprise Sales | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Enterprise Sales | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "342 \"Inside Sales | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Inside Sales | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Inside Sales | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "343 \"Field Sales | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Field Sales | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Field Sales | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "344 \"Salesforce | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Salesforce | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Salesforce | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "345 \"Hubspot Crm | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hubspot Crm | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hubspot Crm | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "346 \"Negotiation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Negotiation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Negotiation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "347 \"Contract Negotiation | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Contract Negotiation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Contract Negotiation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "348 \"Territory Management | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Territory Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Territory Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "349 \"Upselling | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Upselling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Upselling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "350 \"Cross-Selling | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Cross-Selling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Cross-Selling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "351 \"Customer Retention | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Customer Retention | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Customer Retention | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "352 \"Supply Chain Management | Acme\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "Supply Chain Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Supply Chain Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "353 \"Logistics | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Logistics | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Logistics | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "354 \"Procurement | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Procurement | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Procurement | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "355 \"Inventory Management | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Inventory Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Inventory Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "356 \"Warehouse Management | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Warehouse Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Warehouse Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "357 \"Lean Manufacturing | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Lean Manufacturing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lean Manufacturing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "358 \"Six Sigma | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Six Sigma | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Six Sigma | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "359 \"Kaizen | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Kaizen | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Kaizen | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "360 \"Process Improvement | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Process Improvement | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Process Improvement | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "361 \"Quality Assurance | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Quality Assurance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Quality Assurance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "362 \"Quality Control | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Quality Control | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Quality Control | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "363 \"Vendor Management | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Vendor Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Vendor Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "364 \"Contract Management | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Contract Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Contract Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "365 \"Erp | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Erp | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Erp | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "366 \"Sap | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sap | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sap | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "367 \"Oracle | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Oracle | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Oracle | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "368 \"Demand Planning | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Demand Planning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Demand Planning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "369 \"Capacity Planning | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Capacity Planning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Capacity Planning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "370 \"Production Scheduling | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Production Scheduling | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Production Scheduling | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "371 \"Recruiting | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Recruiting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Recruiting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "372 \"Talent Acquisition | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Talent Acquisition | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Talent Acquisition | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "373 \"Interviewing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Interviewing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Interviewing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "374 \"Onboarding | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Onboarding | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Onboarding | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "375 \"Employee Relations | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Employee Relations | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Employee Relations | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "376 \"Performance Management | Acme\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Performance Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Performance Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "377 \"Compensation And Benefits | Acme\\n\\nEXPERIENCE\\n- Bui\"",
+  "input": "Compensation And Benefits | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Compensation And Benefits | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "378 \"Payroll | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Payroll | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Payroll | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "379 \"Hris | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Hris | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Hris | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "380 \"Workday | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Workday | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Workday | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "381 \"Bamboohr | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Bamboohr | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Bamboohr | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "382 \"Successfactors | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Successfactors | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Successfactors | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "383 \"Diversity And Inclusion | Acme\\n\\nEXPERIENCE\\n- Built\"",
+  "input": "Diversity And Inclusion | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Diversity And Inclusion | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "384 \"Employee Engagement | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Employee Engagement | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Employee Engagement | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "385 \"Training And Development | Acme\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Training And Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Training And Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "386 \"Organizational Development | Acme\\n\\nEXPERIENCE\\n- Bu\"",
+  "input": "Organizational Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Organizational Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "387 \"Labor Law | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Labor Law | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Labor Law | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "388 \"Compliance | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Compliance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Compliance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "389 \"Shrm-Cp | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Shrm-Cp | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Shrm-Cp | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "390 \"Phr | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Phr | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Phr | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "391 \"Contract Drafting | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Contract Drafting | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Contract Drafting | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "392 \"Contract Review | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Contract Review | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Contract Review | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "393 \"Legal Research | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Legal Research | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Legal Research | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "394 \"Litigation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Litigation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Litigation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "395 \"Corporate Law | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Corporate Law | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Corporate Law | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "396 \"Intellectual Property | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Intellectual Property | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Intellectual Property | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "397 \"Regulatory Compliance | Acme\\n\\nEXPERIENCE\\n- Built t\"",
+  "input": "Regulatory Compliance | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Regulatory Compliance | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "398 \"Due Diligence | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Due Diligence | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Due Diligence | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "399 \"Legal Writing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Legal Writing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Legal Writing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "400 \"Westlaw | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Westlaw | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Westlaw | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "401 \"Lexisnexis | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Lexisnexis | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lexisnexis | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "402 \"Case Management | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Case Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Case Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "403 \"Mediation | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mediation | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mediation | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "404 \"Arbitration | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Arbitration | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Arbitration | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "405 \"Discovery | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Discovery | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Discovery | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "406 \"Gdpr | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Gdpr | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Gdpr | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "407 \"Ccpa | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ccpa | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ccpa | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "408 \"Data Privacy | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Data Privacy | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Data Privacy | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "409 \"Employment Law | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Employment Law | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Employment Law | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "410 \"Curriculum Development | Acme\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Curriculum Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Curriculum Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "411 \"Lesson Planning | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Lesson Planning | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Lesson Planning | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "412 \"Instruction | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Instruction | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Instruction | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "413 \"Classroom Management | Acme\\n\\nEXPERIENCE\\n- Built th\"",
+  "input": "Classroom Management | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Classroom Management | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "414 \"Student Assessment | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Student Assessment | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Student Assessment | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "415 \"Differentiated Instruction | Acme\\n\\nEXPERIENCE\\n- Bu\"",
+  "input": "Differentiated Instruction | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Differentiated Instruction | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "416 \"Special Education | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Special Education | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Special Education | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "417 \"Iep | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Iep | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Iep | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "418 \"Educational Technology | Acme\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Educational Technology | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Educational Technology | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "419 \"Learning Management System | Acme\\n\\nEXPERIENCE\\n- Bu\"",
+  "input": "Learning Management System | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Learning Management System | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "420 \"Blackboard | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Blackboard | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Blackboard | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "421 \"Canvas | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Canvas | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Canvas | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "422 \"Tutoring | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Tutoring | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Tutoring | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "423 \"Mentoring | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Mentoring | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Mentoring | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "424 \"Academic Advising | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Academic Advising | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Academic Advising | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "425 \"Ui Design | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ui Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ui Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "426 \"Ux Design | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Ux Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Ux Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "427 \"User Research | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "User Research | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "User Research | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "428 \"Wireframing | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Wireframing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Wireframing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "429 \"Prototyping | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Prototyping | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Prototyping | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "430 \"Figma | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Figma | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Figma | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "431 \"Sketch | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Sketch | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Sketch | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "432 \"Adobe Xd | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Adobe Xd | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Adobe Xd | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "433 \"Adobe Photoshop | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Adobe Photoshop | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Adobe Photoshop | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "434 \"Adobe Illustrator | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Adobe Illustrator | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Adobe Illustrator | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "435 \"Adobe Indesign | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Adobe Indesign | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Adobe Indesign | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "436 \"Design Systems | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Design Systems | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Design Systems | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "437 \"Interaction Design | Acme\\n\\nEXPERIENCE\\n- Built thin\"",
+  "input": "Interaction Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Interaction Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "438 \"Visual Design | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Visual Design | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Visual Design | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "439 \"Typography | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Typography | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Typography | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "440 \"Color Theory | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Color Theory | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Color Theory | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "441 \"Usability Testing | Acme\\n\\nEXPERIENCE\\n- Built thing\"",
+  "input": "Usability Testing | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Usability Testing | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "442 \"Information Architecture | Acme\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Information Architecture | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Information Architecture | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "443 \"User Flow | Acme\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "User Flow | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "User Flow | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "444 \"Persona Development | Acme\\n\\nEXPERIENCE\\n- Built thi\"",
+  "input": "Persona Development | Acme\n\nEXPERIENCE\n- Built things",
+  "expect": "Persona Development | Acme\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "445 \"Court Reporter | Boston\\nmaria.lopez@gmail.com\\n\\nEXP\"",
+  "input": "Court Reporter | Boston\nmaria.lopez@gmail.com\n\nEXPERIENCE\n- Built things",
+  "expect": "Court Reporter | Boston\n[email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "446 \"Mail Carrier | Boston\\nmaria.lopez@gmail.com\\n\\nEXPER\"",
+  "input": "Mail Carrier | Boston\nmaria.lopez@gmail.com\n\nEXPERIENCE\n- Built things",
+  "expect": "Mail Carrier | Boston\n[email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "447 \"Jürgen Müller | Berlin\\nj.mueller@web.de\\n\\nEXPERIENC\"",
+  "input": "Jürgen Müller | Berlin\nj.mueller@web.de\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] | Berlin\n[email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "448 \"Jane Doe | Berlin\\nLinkedIn.com/in/janedoe\\n\\nEXPERIE\"",
+  "input": "Jane Doe | Berlin\nLinkedIn.com/in/janedoe\n\nEXPERIENCE\n- Built things",
+  "expect": "[name] | Berlin\n[linkedin]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "449 \"Jane Doe, LCSW\\njdoe@gmail.com\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Jane Doe, LCSW\njdoe@gmail.com\n\nEXPERIENCE\n- Built things",
+  "expect": "[name], LCSW\n[email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "450 \"Jane Doe, PhD\\nsunny99@gmail.com\\n\\nEXPERIENCE\\n- Buil\"",
+  "input": "Jane Doe, PhD\nsunny99@gmail.com\n\nEXPERIENCE\n- Built things",
+  "expect": "[name], PhD\n[email]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "451 \"Software Engineer\\nJosé García\\n\\nEXPERIENCE\\n- Built \"",
+  "input": "Software Engineer\nJosé García\n\nEXPERIENCE\n- Built things",
+  "expect": "Software Engineer\n[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "452 \"Software Engineer\\nAcme Rockets | Toronto\\n\\nEXPERIEN\"",
+  "input": "Software Engineer\nAcme Rockets | Toronto\n\nEXPERIENCE\n- Built things",
+  "expect": "Software Engineer\nAcme Rockets | Toronto\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "453 \"José García, PhD\\n\\nEXPERIENCE\\n- Built things\\nJosé G\"",
+  "input": "José García, PhD\n\nEXPERIENCE\n- Built things\nJosé García - page 2",
+  "expect": "[name], PhD\n\nEXPERIENCE\n- Built things\n[name] - page 2"
+ },
+ {
+  "name": "454 \"é×jane@x.com÷and ×bob@y.org×\"",
+  "input": "é×jane@x.com÷and ×bob@y.org×",
+  "expect": "é×[email]÷and ×[email]×"
+ },
+ {
+  "name": "455 \"C++17 +44 20 7946 0958, +1.416.555.0142, +123, 201\"",
+  "input": "C++17 +44 20 7946 0958, +1.416.555.0142, +123, 2019-2021, 2019 - 2021, 01/2020 - 03/2022, id 123456789012345",
+  "expect": "C++17 [phone], [phone], +123, 2019-2021, 2019 - 2021, 01/2020 - 03/2022, id 123456789012345"
+ },
+ {
+  "name": "456 \"Ada Lovelace\\r\\nada@analytical.org\\r\\nEXPERIENCE\\r\\n- Ad\"",
+  "input": "Ada Lovelace\r\nada@analytical.org\r\nEXPERIENCE\r\n- Ada Lovelace wrote notes\r\n",
+  "expect": "[name]\r\n[email]\r\nEXPERIENCE\r\n- [name] wrote notes\r\n"
+ },
+ {
+  "name": "457 \"\\n\\n   ﻿ Grace Brewster Hopper  \\ngrace@navy.mil\"",
+  "input": "\n\n   ﻿ Grace Brewster Hopper  \ngrace@navy.mil",
+  "expect": "\n\n   ﻿ [name]  \n[email]"
+ },
+ {
+  "name": "458 \"İlker Yılmaz | İstanbul\\nilker@x.com\"",
+  "input": "İlker Yılmaz | İstanbul\nilker@x.com",
+  "expect": "[name] | İstanbul\n[email]"
+ },
+ {
+  "name": "459 \"Jane Doe\\tToronto\\n\\nEXPERIENCE\\n- Built things\"",
+  "input": "Jane Doe\tToronto\n\nEXPERIENCE\n- Built things",
+  "expect": "[name]\n\nEXPERIENCE\n- Built things"
+ },
+ {
+  "name": "460 \"see (https://example.com/a) and WWW.EXAMPLE.COM>ne\"",
+  "input": "see (https://example.com/a) and WWW.EXAMPLE.COM>next and awww.no",
+  "expect": "see ([website]) and [website]>next and awww.no"
+ },
+ {
+  "name": "461 \"\"",
+  "input": "",
+  "expect": ""
+ },
+ {
+  "name": "462 \"   \\n  \"",
+  "input": "   \n  ",
+  "expect": "   \n  "
+ }
+]

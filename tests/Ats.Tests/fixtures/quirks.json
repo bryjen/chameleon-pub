@@ -1,0 +1,1228 @@
+[
+ {
+  "name": "workday-header-format, three unknown headers",
+  "input": {
+   "profile": "Workday",
+   "id": "workday-header-format",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "unknown",
+     "unknown",
+     "unknown"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 5,
+   "message": "multiple unrecognized section headers. Workday expects standard names like \"Experience\", \"Education\", \"Skills\"."
+  }
+ },
+ {
+  "name": "workday-header-format, two unknown headers",
+  "input": {
+   "profile": "Workday",
+   "id": "workday-header-format",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "unknown",
+     "unknown",
+     "Unknown"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "workday-page-limit, three pages",
+  "input": {
+   "profile": "Workday",
+   "id": "workday-page-limit",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 3,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 8,
+   "message": "resume is 3 pages. Workday may truncate content beyond page 2."
+  }
+ },
+ {
+  "name": "workday-page-limit, two pages",
+  "input": {
+   "profile": "Workday",
+   "id": "workday-page-limit",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 2,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "taleo-keyword-density, four skills with a job",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-keyword-density",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "skill0",
+     "skill1",
+     "skill2",
+     "skill3"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 10,
+   "message": "very few skills detected. Taleo relies heavily on keyword matching. ensure your resume lists relevant skills explicitly."
+  }
+ },
+ {
+  "name": "taleo-keyword-density, five skills with a job",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-keyword-density",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "skill0",
+     "skill1",
+     "skill2",
+     "skill3",
+     "skill4"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "taleo-keyword-density, no job",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-keyword-density",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "taleo-keyword-density, empty job",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-keyword-density",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": ""
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "taleo-keyword-density, whitespace job",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-keyword-density",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "   "
+   }
+  },
+  "expect": {
+   "penalty": 10,
+   "message": "very few skills detected. Taleo relies heavily on keyword matching. ensure your resume lists relevant skills explicitly."
+  }
+ },
+ {
+  "name": "taleo-section-headers, two missing",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-section-headers",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 8,
+   "message": "missing standard sections: education, skills. Taleo requires clearly labeled sections."
+  }
+ },
+ {
+  "name": "taleo-section-headers, one missing",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-section-headers",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "taleo-section-headers, capitalised",
+  "input": {
+   "profile": "Taleo",
+   "id": "taleo-section-headers",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "Contact",
+     "Experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 8,
+   "message": "missing standard sections: contact, experience. Taleo requires clearly labeled sections."
+  }
+ },
+ {
+  "name": "icims-skills-taxonomy, ten skills",
+  "input": {
+   "profile": "iCIMS",
+   "id": "icims-skills-taxonomy",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "skill0",
+     "skill1",
+     "skill2",
+     "skill3",
+     "skill4",
+     "skill5",
+     "skill6",
+     "skill7",
+     "skill8",
+     "skill9"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -5,
+   "message": "comprehensive skills list detected. iCIMS skill taxonomy matching benefits from detailed skill listings."
+  }
+ },
+ {
+  "name": "icims-skills-taxonomy, nine skills",
+  "input": {
+   "profile": "iCIMS",
+   "id": "icims-skills-taxonomy",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "skill0",
+     "skill1",
+     "skill2",
+     "skill3",
+     "skill4",
+     "skill5",
+     "skill6",
+     "skill7",
+     "skill8"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "greenhouse-quantification, two of five",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-quantification",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "up 5%",
+     "saved $5",
+     "a",
+     "b",
+     "c"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -8,
+   "message": "strong quantification in experience bullets. Greenhouse scorecards reward measurable impact."
+  }
+ },
+ {
+  "name": "greenhouse-quantification, one of five",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-quantification",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "a 3 X gain",
+     "b",
+     "c",
+     "d",
+     "e"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "greenhouse-quantification, times",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-quantification",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "ran 4times"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -8,
+   "message": "strong quantification in experience bullets. Greenhouse scorecards reward measurable impact."
+  }
+ },
+ {
+  "name": "greenhouse-quantification, users do not count",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-quantification",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "for 10 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "greenhouse-quantification, no bullets",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-quantification",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "greenhouse-projects, projects",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-projects",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "projects"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -3,
+   "message": "projects section detected. Greenhouse hiring managers value seeing project work."
+  }
+ },
+ {
+  "name": "greenhouse-projects, no projects",
+  "input": {
+   "profile": "Greenhouse",
+   "id": "greenhouse-projects",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "Projects"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "lever-narrative, lengths 59",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "lever-narrative, lengths 60",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -5,
+   "message": "well-detailed experience descriptions. Lever contextual matching works best with descriptive bullets."
+  }
+ },
+ {
+  "name": "lever-narrative, lengths 150",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -5,
+   "message": "well-detailed experience descriptions. Lever contextual matching works best with descriptive bullets."
+  }
+ },
+ {
+  "name": "lever-narrative, lengths 151",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "lever-narrative, lengths 59 and 60",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "lever-narrative, lengths 59 and 61",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+     "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -5,
+   "message": "well-detailed experience descriptions. Lever contextual matching works best with descriptive bullets."
+  }
+ },
+ {
+  "name": "lever-narrative, lengths none",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-narrative",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "lever-summary, summary",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-summary",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "summary"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": -3,
+   "message": "professional summary detected. Lever CRM uses this for candidate context."
+  }
+ },
+ {
+  "name": "lever-summary, no summary",
+  "input": {
+   "profile": "Lever",
+   "id": "lever-summary",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "sf-structured-data, no dates",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-structured-data",
+   "input": {
+    "resumeText": "no years 1899 2100 x2024",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 10,
+   "message": "no dates detected. SuccessFactors requires structured date fields for each position."
+  }
+ },
+ {
+  "name": "sf-structured-data, dates, no bullets",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-structured-data",
+   "input": {
+    "resumeText": "since 2024",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 8,
+   "message": "no clear experience entries detected. SuccessFactors needs structured employer/title/date fields."
+  }
+ },
+ {
+  "name": "sf-structured-data, dates and bullets",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-structured-data",
+   "input": {
+    "resumeText": "since 1999",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "sf-structured-data, accented boundary",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-structured-data",
+   "input": {
+    "resumeText": "é2024é",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 8,
+   "message": "no clear experience entries detected. SuccessFactors needs structured employer/title/date fields."
+  }
+ },
+ {
+  "name": "sf-section-structure, all present",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-section-structure",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education",
+     "skills"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": null
+ },
+ {
+  "name": "sf-section-structure, one missing",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-section-structure",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [
+     "contact",
+     "experience",
+     "education"
+    ],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 5,
+   "message": "missing sections: skills. SuccessFactors requires structured sections for field mapping."
+  }
+ },
+ {
+  "name": "sf-section-structure, all missing",
+  "input": {
+   "profile": "SuccessFactors",
+   "id": "sf-section-structure",
+   "input": {
+    "resumeText": "Jane Doe\njane@example.com\nExperience\nSoftware Engineer\n- Built 3 services in C# used by 10,000 users\nEducation\nBS Computer Science, Example University, 2024\nSkills\nC#, AWS, K8s",
+    "resumeSkills": [
+     "C#",
+     "AWS",
+     "K8s"
+    ],
+    "resumeSections": [],
+    "experienceBullets": [
+     "Built 3 services in C# used by 10,000 users"
+    ],
+    "educationText": "BS Computer Science, Example University, 2024",
+    "hasMultipleColumns": false,
+    "hasTables": false,
+    "hasImages": false,
+    "pageCount": 1,
+    "wordCount": 30,
+    "jobDescription": "We are looking for a software engineer. Required: C#, Amazon Web Services, Kubernetes."
+   }
+  },
+  "expect": {
+   "penalty": 20,
+   "message": "missing sections: contact, experience, education, skills. SuccessFactors requires structured sections for field mapping."
+  }
+ }
+]

@@ -1,0 +1,2822 @@
+[
+ {
+  "name": "complete",
+  "input": [
+   {
+    "system": "Workday",
+    "vendor": "Workday Inc.",
+    "overallScore": 75,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 80,
+      "issues": [
+       "a"
+      ],
+      "details": [
+       "b"
+      ]
+     },
+     "keywordMatch": {
+      "score": 70,
+      "matched": [
+       "C#"
+      ],
+      "missing": [
+       "Go"
+      ],
+      "synonymMatched": [
+       "k8s"
+      ]
+     },
+     "sections": {
+      "score": 85,
+      "present": [
+       "experience"
+      ],
+      "missing": [
+       "summary"
+      ]
+     },
+     "experience": {
+      "score": 75,
+      "quantifiedBullets": 5,
+      "totalBullets": 10,
+      "actionVerbCount": 7,
+      "highlights": [
+       "x"
+      ]
+     },
+     "education": {
+      "score": 90,
+      "notes": [
+       "y"
+      ]
+     }
+    },
+    "suggestions": [
+     {
+      "summary": "s",
+      "details": [
+       "d1",
+       "d2"
+      ],
+      "impact": "critical",
+      "platforms": [
+       "Workday"
+      ]
+     }
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Workday",
+    "vendor": "Workday Inc.",
+    "overallScore": 75,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 80,
+      "issues": [
+       "a"
+      ],
+      "details": [
+       "b"
+      ]
+     },
+     "keywordMatch": {
+      "score": 70,
+      "matched": [
+       "C#"
+      ],
+      "missing": [
+       "Go"
+      ],
+      "synonymMatched": [
+       "k8s"
+      ]
+     },
+     "sections": {
+      "score": 85,
+      "present": [
+       "experience"
+      ],
+      "missing": [
+       "summary"
+      ]
+     },
+     "experience": {
+      "score": 75,
+      "quantifiedBullets": 5,
+      "totalBullets": 10,
+      "actionVerbCount": 7,
+      "highlights": [
+       "x"
+      ]
+     },
+     "education": {
+      "score": 90,
+      "notes": [
+       "y"
+      ]
+     }
+    },
+    "suggestions": [
+     {
+      "summary": "s",
+      "details": [
+       "d1",
+       "d2"
+      ],
+      "impact": "critical",
+      "platforms": [
+       "Workday"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "empty object",
+  "input": [
+   {}
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "two systems",
+  "input": [
+   {
+    "system": "Workday",
+    "vendor": "Workday Inc.",
+    "overallScore": 75,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 80,
+      "issues": [
+       "a"
+      ],
+      "details": [
+       "b"
+      ]
+     },
+     "keywordMatch": {
+      "score": 70,
+      "matched": [
+       "C#"
+      ],
+      "missing": [
+       "Go"
+      ],
+      "synonymMatched": [
+       "k8s"
+      ]
+     },
+     "sections": {
+      "score": 85,
+      "present": [
+       "experience"
+      ],
+      "missing": [
+       "summary"
+      ]
+     },
+     "experience": {
+      "score": 75,
+      "quantifiedBullets": 5,
+      "totalBullets": 10,
+      "actionVerbCount": 7,
+      "highlights": [
+       "x"
+      ]
+     },
+     "education": {
+      "score": 90,
+      "notes": [
+       "y"
+      ]
+     }
+    },
+    "suggestions": [
+     {
+      "summary": "s",
+      "details": [
+       "d1",
+       "d2"
+      ],
+      "impact": "critical",
+      "platforms": [
+       "Workday"
+      ]
+     }
+    ]
+   },
+   {
+    "system": "Oracle Taleo"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Workday",
+    "vendor": "Workday Inc.",
+    "overallScore": 75,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 80,
+      "issues": [
+       "a"
+      ],
+      "details": [
+       "b"
+      ]
+     },
+     "keywordMatch": {
+      "score": 70,
+      "matched": [
+       "C#"
+      ],
+      "missing": [
+       "Go"
+      ],
+      "synonymMatched": [
+       "k8s"
+      ]
+     },
+     "sections": {
+      "score": 85,
+      "present": [
+       "experience"
+      ],
+      "missing": [
+       "summary"
+      ]
+     },
+     "experience": {
+      "score": 75,
+      "quantifiedBullets": 5,
+      "totalBullets": 10,
+      "actionVerbCount": 7,
+      "highlights": [
+       "x"
+      ]
+     },
+     "education": {
+      "score": 90,
+      "notes": [
+       "y"
+      ]
+     }
+    },
+    "suggestions": [
+     {
+      "summary": "s",
+      "details": [
+       "d1",
+       "d2"
+      ],
+      "impact": "critical",
+      "platforms": [
+       "Workday"
+      ]
+     }
+    ]
+   },
+   {
+    "system": "Taleo",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "nulls",
+  "input": [
+   {
+    "system": null,
+    "vendor": null,
+    "overallScore": null,
+    "passesFilter": null,
+    "breakdown": null,
+    "suggestions": null
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "breakdown of the wrong kind",
+  "input": [
+   {
+    "breakdown": "none"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "dimensions of the wrong kind",
+  "input": [
+   {
+    "breakdown": {
+     "formatting": 5,
+     "keywordMatch": [],
+     "sections": "x",
+     "experience": true,
+     "education": null
+    }
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "not an object",
+  "input": [
+   7
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"75.5\"",
+  "input": [
+   {
+    "overallScore": "75.5",
+    "passesFilter": "75.5"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 76,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"  42  \"",
+  "input": [
+   {
+    "overallScore": "  42  ",
+    "passesFilter": "  42  "
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 42,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"\"",
+  "input": [
+   {
+    "overallScore": "",
+    "passesFilter": ""
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"0x1A\"",
+  "input": [
+   {
+    "overallScore": "0x1A",
+    "passesFilter": "0x1A"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 26,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"0b11\"",
+  "input": [
+   {
+    "overallScore": "0b11",
+    "passesFilter": "0b11"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 3,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"0o17\"",
+  "input": [
+   {
+    "overallScore": "0o17",
+    "passesFilter": "0o17"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 15,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"1e2\"",
+  "input": [
+   {
+    "overallScore": "1e2",
+    "passesFilter": "1e2"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 100,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"12abc\"",
+  "input": [
+   {
+    "overallScore": "12abc",
+    "passesFilter": "12abc"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"1_000\"",
+  "input": [
+   {
+    "overallScore": "1_000",
+    "passesFilter": "1_000"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \".5\"",
+  "input": [
+   {
+    "overallScore": ".5",
+    "passesFilter": ".5"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 1,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"5.\"",
+  "input": [
+   {
+    "overallScore": "5.",
+    "passesFilter": "5."
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 5,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"+7\"",
+  "input": [
+   {
+    "overallScore": "+7",
+    "passesFilter": "+7"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 7,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"-3\"",
+  "input": [
+   {
+    "overallScore": "-3",
+    "passesFilter": "-3"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"Infinity\"",
+  "input": [
+   {
+    "overallScore": "Infinity",
+    "passesFilter": "Infinity"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 100,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"-Infinity\"",
+  "input": [
+   {
+    "overallScore": "-Infinity",
+    "passesFilter": "-Infinity"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"NaN\"",
+  "input": [
+   {
+    "overallScore": "NaN",
+    "passesFilter": "NaN"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"false\"",
+  "input": [
+   {
+    "overallScore": "false",
+    "passesFilter": "false"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score as the string \"0\"",
+  "input": [
+   {
+    "overallScore": "0",
+    "passesFilter": "0"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score -5",
+  "input": [
+   {
+    "overallScore": -5,
+    "passesFilter": -5
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 150",
+  "input": [
+   {
+    "overallScore": 150,
+    "passesFilter": 150
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 100,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 74.5",
+  "input": [
+   {
+    "overallScore": 74.5,
+    "passesFilter": 74.5
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 75,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 74.4999",
+  "input": [
+   {
+    "overallScore": 74.4999,
+    "passesFilter": 74.4999
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 74,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 0",
+  "input": [
+   {
+    "overallScore": 0,
+    "passesFilter": 0
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 100",
+  "input": [
+   {
+    "overallScore": 100,
+    "passesFilter": 100
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 100,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score 1e+300",
+  "input": [
+   {
+    "overallScore": 1e+300,
+    "passesFilter": 1e+300
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 100,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score true",
+  "input": [
+   {
+    "overallScore": true,
+    "passesFilter": true
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 1,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score false",
+  "input": [
+   {
+    "overallScore": false,
+    "passesFilter": false
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score []",
+  "input": [
+   {
+    "overallScore": [],
+    "passesFilter": []
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score [5]",
+  "input": [
+   {
+    "overallScore": [
+     5
+    ],
+    "passesFilter": [
+     5
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 5,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score [\"6\"]",
+  "input": [
+   {
+    "overallScore": [
+     "6"
+    ],
+    "passesFilter": [
+     "6"
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 6,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score [1,2]",
+  "input": [
+   {
+    "overallScore": [
+     1,
+     2
+    ],
+    "passesFilter": [
+     1,
+     2
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score [null]",
+  "input": [
+   {
+    "overallScore": [
+     null
+    ],
+    "passesFilter": [
+     null
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "score {}",
+  "input": [
+   {
+    "overallScore": {},
+    "passesFilter": {}
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": true,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system 5",
+  "input": [
+   {
+    "system": 5,
+    "vendor": 5
+   }
+  ],
+  "expect": [
+   {
+    "system": "5",
+    "vendor": "5",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system true",
+  "input": [
+   {
+    "system": true,
+    "vendor": true
+   }
+  ],
+  "expect": [
+   {
+    "system": "true",
+    "vendor": "true",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system {}",
+  "input": [
+   {
+    "system": {},
+    "vendor": {}
+   }
+  ],
+  "expect": [
+   {
+    "system": "[object Object]",
+    "vendor": "[object Object]",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system [\"a\",null,2,[\"b\",\"c\"]]",
+  "input": [
+   {
+    "system": [
+     "a",
+     null,
+     2,
+     [
+      "b",
+      "c"
+     ]
+    ],
+    "vendor": [
+     "a",
+     null,
+     2,
+     [
+      "b",
+      "c"
+     ]
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "a,,2,b,c",
+    "vendor": "a,,2,b,c",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system \"\"",
+  "input": [
+   {
+    "system": "",
+    "vendor": ""
+   }
+  ],
+  "expect": [
+   {
+    "system": "",
+    "vendor": "",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system \"SAP SuccessFactors\"",
+  "input": [
+   {
+    "system": "SAP SuccessFactors",
+    "vendor": "SAP SuccessFactors"
+   }
+  ],
+  "expect": [
+   {
+    "system": "SuccessFactors",
+    "vendor": "SAP SuccessFactors",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system \"Lever (Employ)\"",
+  "input": [
+   {
+    "system": "Lever (Employ)",
+    "vendor": "Lever (Employ)"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Lever",
+    "vendor": "Lever (Employ)",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "system \"Unheard Of\"",
+  "input": [
+   {
+    "system": "Unheard Of",
+    "vendor": "Unheard Of"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unheard Of",
+    "vendor": "Unheard Of",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "number formats as names",
+  "input": [
+   {
+    "system": 1.5,
+    "vendor": 1e+21
+   }
+  ],
+  "expect": [
+   {
+    "system": "1.5",
+    "vendor": "1e+21",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "lists with other things in them",
+  "input": [
+   {
+    "breakdown": {
+     "formatting": {
+      "issues": [
+       "a",
+       1,
+       null,
+       true,
+       {
+        "b": 2
+       },
+       "c"
+      ],
+      "details": "not a list"
+     },
+     "keywordMatch": {
+      "matched": {},
+      "missing": null,
+      "synonymMatched": [
+       [
+        "a"
+       ]
+      ]
+     },
+     "experience": {
+      "quantifiedBullets": "3",
+      "totalBullets": null,
+      "actionVerbCount": "many",
+      "highlights": [
+       1
+      ]
+     }
+    }
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [
+       "a",
+       "c"
+      ],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 3,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ },
+ {
+  "name": "suggestions of every kind",
+  "input": [
+   {
+    "suggestions": [
+     "plain",
+     "",
+     3,
+     null,
+     true,
+     [
+      "x"
+     ],
+     {},
+     {
+      "details": [
+       "no summary"
+      ]
+     },
+     {
+      "summary": null
+     },
+     {
+      "summary": 4,
+      "impact": "urgent"
+     },
+     {
+      "summary": {
+       "a": 1
+      },
+      "impact": "LOW"
+     },
+     {
+      "summary": "ok",
+      "impact": "low",
+      "details": "x",
+      "platforms": [
+       1,
+       "Lever"
+      ]
+     },
+     {
+      "summary": "h",
+      "impact": "high"
+     },
+     {
+      "summary": "m",
+      "impact": "medium"
+     }
+    ]
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": [
+     "plain",
+     "",
+     {
+      "summary": "",
+      "details": [],
+      "impact": "medium",
+      "platforms": []
+     },
+     {
+      "summary": "4",
+      "details": [],
+      "impact": "medium",
+      "platforms": []
+     },
+     {
+      "summary": "[object Object]",
+      "details": [],
+      "impact": "medium",
+      "platforms": []
+     },
+     {
+      "summary": "ok",
+      "details": [],
+      "impact": "low",
+      "platforms": [
+       "Lever"
+      ]
+     },
+     {
+      "summary": "h",
+      "details": [],
+      "impact": "high",
+      "platforms": []
+     },
+     {
+      "summary": "m",
+      "details": [],
+      "impact": "medium",
+      "platforms": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "suggestions not a list",
+  "input": [
+   {
+    "suggestions": "do better"
+   }
+  ],
+  "expect": [
+   {
+    "system": "Unknown",
+    "vendor": "Unknown",
+    "overallScore": 0,
+    "passesFilter": false,
+    "breakdown": {
+     "formatting": {
+      "score": 0,
+      "issues": [],
+      "details": []
+     },
+     "keywordMatch": {
+      "score": 0,
+      "matched": [],
+      "missing": [],
+      "synonymMatched": []
+     },
+     "sections": {
+      "score": 0,
+      "present": [],
+      "missing": []
+     },
+     "experience": {
+      "score": 0,
+      "quantifiedBullets": 0,
+      "totalBullets": 0,
+      "actionVerbCount": 0,
+      "highlights": []
+     },
+     "education": {
+      "score": 0,
+      "notes": []
+     }
+    },
+    "suggestions": []
+   }
+  ]
+ }
+]

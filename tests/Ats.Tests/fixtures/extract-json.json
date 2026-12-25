@@ -1,0 +1,147 @@
+[
+ {
+  "name": "plain",
+  "input": "{\"results\":[1]}",
+  "expect": {
+   "results": [
+    1
+   ]
+  }
+ },
+ {
+  "name": "padded",
+  "input": "  \n {\"a\":1} \n\n",
+  "expect": {
+   "a": 1
+  }
+ },
+ {
+  "name": "byte order mark",
+  "input": "﻿{\"a\":1}",
+  "expect": {
+   "a": 1
+  }
+ },
+ {
+  "name": "fenced",
+  "input": "```json\n{\"a\":1}\n```",
+  "expect": {
+   "a": 1
+  }
+ },
+ {
+  "name": "fenced without a language",
+  "input": "```\n{\"a\":1}\n```",
+  "expect": {
+   "a": 1
+  }
+ },
+ {
+  "name": "fence on one line",
+  "input": "```json{\"a\":1}```",
+  "expect": {
+   "a": 1
+  }
+ },
+ {
+  "name": "prose around",
+  "input": "Here you go:\n{\"a\":{\"b\":\"}\"}}\nHope that helps.",
+  "expect": {
+   "a": {
+    "b": "}"
+   }
+  }
+ },
+ {
+  "name": "two objects",
+  "input": "a {\"b\":1} c {\"d\":2}",
+  "expect": null
+ },
+ {
+  "name": "fence inside a string",
+  "input": "{\"a\":\"```json x```\"}",
+  "expect": {
+   "a": "```json x```"
+  }
+ },
+ {
+  "name": "broken",
+  "input": "{\"a\":",
+  "expect": null
+ },
+ {
+  "name": "only a brace",
+  "input": "{",
+  "expect": null
+ },
+ {
+  "name": "braces reversed",
+  "input": "} {",
+  "expect": null
+ },
+ {
+  "name": "trailing comma",
+  "input": "{\"a\":1,}",
+  "expect": null
+ },
+ {
+  "name": "comment",
+  "input": "{\"a\":1 /* no */}",
+  "expect": null
+ },
+ {
+  "name": "repeated key",
+  "input": "{\"a\":1,\"a\":2,\"b\":{\"c\":1,\"c\":[3]}}",
+  "expect": {
+   "a": 2,
+   "b": {
+    "c": [
+     3
+    ]
+   }
+  }
+ },
+ {
+  "name": "unicode",
+  "input": "{\"a\":\"é 漢 \\u00e9 \\ud83d\\ude00\"}",
+  "expect": {
+   "a": "é 漢 é 😀"
+  }
+ },
+ {
+  "name": "null",
+  "input": "null",
+  "expect": null
+ },
+ {
+  "name": "number",
+  "input": "5",
+  "expect": 5
+ },
+ {
+  "name": "array",
+  "input": "[1,\"two\",true,null,{}]",
+  "expect": [
+   1,
+   "two",
+   true,
+   null,
+   {}
+  ]
+ },
+ {
+  "name": "string",
+  "input": "\"text\"",
+  "expect": "text"
+ },
+ {
+  "name": "empty",
+  "input": "",
+  "expect": null
+ },
+ {
+  "name": "nothing like JSON",
+  "input": "I cannot help with that.",
+  "expect": null
+ }
+]

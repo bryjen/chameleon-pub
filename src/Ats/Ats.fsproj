@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <RootNamespace>Ats</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Types.fs" />
+        <Compile Include="Text.fs" />
+        <Compile Include="Synonyms.fs" />
+        <Compile Include="Keywords.fs" />
+        <Compile Include="Dimensions.fs" />
+        <Compile Include="Profiles.fs" />
+        <Compile Include="Scorer.fs" />
+        <Compile Include="Taxonomy.fs" />
+        <Compile Include="Redact.fs" />
+        <Compile Include="Prompts.fs" />
+        <Compile Include="Llm.fs" />
+        <Compile Include="LlmScore.fs" />
+        <Compile Include="Pipeline.fs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="LICENSE-ats-screener" />
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <RootNamespace>Humanizer</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Types.fs" />
+        <Compile Include="Http.fs" />
+        <Compile Include="Llm.fs" />
+        <Compile Include="Rewrite.fs" />
+        <Compile Include="Translators.fs" />
+        <Compile Include="Pipeline.fs" />
+    </ItemGroup>
+
+</Project>

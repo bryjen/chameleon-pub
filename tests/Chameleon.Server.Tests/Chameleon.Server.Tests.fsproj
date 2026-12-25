@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="AuthTests.fs" />
+        <Compile Include="ReviewTests.fs" />
+        <Compile Include="OverlayTests.fs" />
+        <Compile Include="AtsAdapterTests.fs" />
+        <Compile Include="AtsStepTests.fs" />
+        <Compile Include="HumanizeStepTests.fs" />
+        <Compile Include="TailorStepTests.fs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\Chameleon.Server\Chameleon.Server.fsproj" />
+        <ProjectReference Include="..\..\src\Chameleon.Common\Chameleon.Common.fsproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="FsCheck.NUnit" Version="3.6.0" />
+      <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+      <PackageReference Include="NUnit" Version="5.0.0" />
+      <PackageReference Include="NUnit3TestAdapter" Version="6.3.1" />
+      <PackageReference Include="Unquote" Version="7.0.1" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,130 @@
+[
+ {
+  "name": "edge punctuation",
+  "input": "Senior C# / .NET, C++ dev.",
+  "expect": [
+   "senior",
+   "c#",
+   "net",
+   "c++",
+   "dev"
+  ]
+ },
+ {
+  "name": "slashes and hyphens",
+  "input": "CI/CD pipelines re-engineered front-end",
+  "expect": [
+   "ci/cd",
+   "pipelines",
+   "re-engineered",
+   "front-end"
+  ]
+ },
+ {
+  "name": "separators",
+  "input": "a|b;c,d||ee;;ff",
+  "expect": [
+   "ee",
+   "ff"
+  ]
+ },
+ {
+  "name": "brackets and quotes",
+  "input": "(Node.js) [React] {Go} 'R' \"C\" #hashtag ++ -- ...",
+  "expect": [
+   "node.js",
+   "react",
+   "go",
+   "#hashtag",
+   "++"
+  ]
+ },
+ {
+  "name": "stop words",
+  "input": "The and OF a I we you etc via",
+  "expect": []
+ },
+ {
+  "name": "numbers",
+  "input": "3.5 10,000 $120K 40% 5+",
+  "expect": [
+   "3.5",
+   "10",
+   "000",
+   "120k",
+   "40",
+   "5+"
+  ]
+ },
+ {
+  "name": "accented",
+  "input": "Développé à Montréal — des éléments",
+  "expect": [
+   "développ",
+   "montréal",
+   "des",
+   "léments"
+  ]
+ },
+ {
+  "name": "chinese",
+  "input": "负责分布式系统 with AWS 的开发",
+  "expect": [
+   "aws"
+  ]
+ },
+ {
+  "name": "dotted capital i",
+  "input": "İstanbul TEAM İİ",
+  "expect": [
+   "stanbul",
+   "team"
+  ]
+ },
+ {
+  "name": "tabs and crlf",
+  "input": "tab\tand\r\nnewline\u000bvertical\fform",
+  "expect": [
+   "tab",
+   "newline",
+   "vertical",
+   "form"
+  ]
+ },
+ {
+  "name": "no-break space",
+  "input": "non breaking space",
+  "expect": [
+   "non",
+   "breaking",
+   "space"
+  ]
+ },
+ {
+  "name": "bom and nel",
+  "input": "zero﻿widthnel",
+  "expect": [
+   "zero",
+   "widthnel"
+  ]
+ },
+ {
+  "name": "ideographic space",
+  "input": "full　width thin",
+  "expect": [
+   "full",
+   "width",
+   "thin"
+  ]
+ },
+ {
+  "name": "empty",
+  "input": "",
+  "expect": []
+ },
+ {
+  "name": "blank",
+  "input": "   \n  ",
+  "expect": []
+ }
+]

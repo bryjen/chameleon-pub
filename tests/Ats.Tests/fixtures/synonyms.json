@@ -1,0 +1,2037 @@
+[
+ {
+  "name": "\"javascript\"",
+  "input": "javascript",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"js\"",
+  "input": "js",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"ecmascript\"",
+  "input": "ecmascript",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"es6\"",
+  "input": "es6",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"es2015\"",
+  "input": "es2015",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"typescript\"",
+  "input": "typescript",
+  "expect": "typescript"
+ },
+ {
+  "name": "\"ts\"",
+  "input": "ts",
+  "expect": "typescript"
+ },
+ {
+  "name": "\"python\"",
+  "input": "python",
+  "expect": "python"
+ },
+ {
+  "name": "\"py\"",
+  "input": "py",
+  "expect": "python"
+ },
+ {
+  "name": "\"python3\"",
+  "input": "python3",
+  "expect": "python"
+ },
+ {
+  "name": "\"c++\"",
+  "input": "c++",
+  "expect": "c++"
+ },
+ {
+  "name": "\"cpp\"",
+  "input": "cpp",
+  "expect": "c++"
+ },
+ {
+  "name": "\"c plus plus\"",
+  "input": "c plus plus",
+  "expect": "c++"
+ },
+ {
+  "name": "\"c#\"",
+  "input": "c#",
+  "expect": "c#"
+ },
+ {
+  "name": "\"csharp\"",
+  "input": "csharp",
+  "expect": "c#"
+ },
+ {
+  "name": "\"c sharp\"",
+  "input": "c sharp",
+  "expect": "c#"
+ },
+ {
+  "name": "\"golang\"",
+  "input": "golang",
+  "expect": "golang"
+ },
+ {
+  "name": "\"go\"",
+  "input": "go",
+  "expect": "golang"
+ },
+ {
+  "name": "\"rust\"",
+  "input": "rust",
+  "expect": "rust"
+ },
+ {
+  "name": "\"rustlang\"",
+  "input": "rustlang",
+  "expect": "rust"
+ },
+ {
+  "name": "\"ruby\"",
+  "input": "ruby",
+  "expect": "ruby"
+ },
+ {
+  "name": "\"rb\"",
+  "input": "rb",
+  "expect": "ruby"
+ },
+ {
+  "name": "\"kotlin\"",
+  "input": "kotlin",
+  "expect": "kotlin"
+ },
+ {
+  "name": "\"kt\"",
+  "input": "kt",
+  "expect": "kotlin"
+ },
+ {
+  "name": "\"swift\"",
+  "input": "swift",
+  "expect": "swift"
+ },
+ {
+  "name": "\"swiftlang\"",
+  "input": "swiftlang",
+  "expect": "swift"
+ },
+ {
+  "name": "\"objective-c\"",
+  "input": "objective-c",
+  "expect": "objective-c"
+ },
+ {
+  "name": "\"objc\"",
+  "input": "objc",
+  "expect": "objective-c"
+ },
+ {
+  "name": "\"obj-c\"",
+  "input": "obj-c",
+  "expect": "objective-c"
+ },
+ {
+  "name": "\"react\"",
+  "input": "react",
+  "expect": "react"
+ },
+ {
+  "name": "\"reactjs\"",
+  "input": "reactjs",
+  "expect": "react"
+ },
+ {
+  "name": "\"react.js\"",
+  "input": "react.js",
+  "expect": "react"
+ },
+ {
+  "name": "\"angular\"",
+  "input": "angular",
+  "expect": "angular"
+ },
+ {
+  "name": "\"angularjs\"",
+  "input": "angularjs",
+  "expect": "angular"
+ },
+ {
+  "name": "\"angular.js\"",
+  "input": "angular.js",
+  "expect": "angular"
+ },
+ {
+  "name": "\"vue\"",
+  "input": "vue",
+  "expect": "vue"
+ },
+ {
+  "name": "\"vuejs\"",
+  "input": "vuejs",
+  "expect": "vue"
+ },
+ {
+  "name": "\"vue.js\"",
+  "input": "vue.js",
+  "expect": "vue"
+ },
+ {
+  "name": "\"svelte\"",
+  "input": "svelte",
+  "expect": "svelte"
+ },
+ {
+  "name": "\"sveltejs\"",
+  "input": "sveltejs",
+  "expect": "svelte"
+ },
+ {
+  "name": "\"sveltekit\"",
+  "input": "sveltekit",
+  "expect": "svelte"
+ },
+ {
+  "name": "\"next.js\"",
+  "input": "next.js",
+  "expect": "next.js"
+ },
+ {
+  "name": "\"nextjs\"",
+  "input": "nextjs",
+  "expect": "next.js"
+ },
+ {
+  "name": "\"next\"",
+  "input": "next",
+  "expect": "next.js"
+ },
+ {
+  "name": "\"node.js\"",
+  "input": "node.js",
+  "expect": "node.js"
+ },
+ {
+  "name": "\"nodejs\"",
+  "input": "nodejs",
+  "expect": "node.js"
+ },
+ {
+  "name": "\"node\"",
+  "input": "node",
+  "expect": "node.js"
+ },
+ {
+  "name": "\"express\"",
+  "input": "express",
+  "expect": "express"
+ },
+ {
+  "name": "\"expressjs\"",
+  "input": "expressjs",
+  "expect": "express"
+ },
+ {
+  "name": "\"express.js\"",
+  "input": "express.js",
+  "expect": "express"
+ },
+ {
+  "name": "\"django\"",
+  "input": "django",
+  "expect": "django"
+ },
+ {
+  "name": "\"django rest framework\"",
+  "input": "django rest framework",
+  "expect": "django"
+ },
+ {
+  "name": "\"drf\"",
+  "input": "drf",
+  "expect": "django"
+ },
+ {
+  "name": "\"flask\"",
+  "input": "flask",
+  "expect": "flask"
+ },
+ {
+  "name": "\"flask api\"",
+  "input": "flask api",
+  "expect": "flask"
+ },
+ {
+  "name": "\"spring\"",
+  "input": "spring",
+  "expect": "spring"
+ },
+ {
+  "name": "\"spring boot\"",
+  "input": "spring boot",
+  "expect": "spring"
+ },
+ {
+  "name": "\"spring framework\"",
+  "input": "spring framework",
+  "expect": "spring"
+ },
+ {
+  "name": "\".net\"",
+  "input": ".net",
+  "expect": ".net"
+ },
+ {
+  "name": "\"dotnet\"",
+  "input": "dotnet",
+  "expect": ".net"
+ },
+ {
+  "name": "\".net core\"",
+  "input": ".net core",
+  "expect": ".net"
+ },
+ {
+  "name": "\"asp.net\"",
+  "input": "asp.net",
+  "expect": ".net"
+ },
+ {
+  "name": "\"ruby on rails\"",
+  "input": "ruby on rails",
+  "expect": "ruby on rails"
+ },
+ {
+  "name": "\"rails\"",
+  "input": "rails",
+  "expect": "ruby on rails"
+ },
+ {
+  "name": "\"ror\"",
+  "input": "ror",
+  "expect": "ruby on rails"
+ },
+ {
+  "name": "\"laravel\"",
+  "input": "laravel",
+  "expect": "laravel"
+ },
+ {
+  "name": "\"laravel php\"",
+  "input": "laravel php",
+  "expect": "laravel"
+ },
+ {
+  "name": "\"fastapi\"",
+  "input": "fastapi",
+  "expect": "fastapi"
+ },
+ {
+  "name": "\"fast api\"",
+  "input": "fast api",
+  "expect": "fastapi"
+ },
+ {
+  "name": "\"postgresql\"",
+  "input": "postgresql",
+  "expect": "postgresql"
+ },
+ {
+  "name": "\"postgres\"",
+  "input": "postgres",
+  "expect": "postgresql"
+ },
+ {
+  "name": "\"psql\"",
+  "input": "psql",
+  "expect": "postgresql"
+ },
+ {
+  "name": "\"mysql\"",
+  "input": "mysql",
+  "expect": "mysql"
+ },
+ {
+  "name": "\"my sql\"",
+  "input": "my sql",
+  "expect": "mysql"
+ },
+ {
+  "name": "\"mongodb\"",
+  "input": "mongodb",
+  "expect": "mongodb"
+ },
+ {
+  "name": "\"mongo\"",
+  "input": "mongo",
+  "expect": "mongodb"
+ },
+ {
+  "name": "\"microsoft sql server\"",
+  "input": "microsoft sql server",
+  "expect": "microsoft sql server"
+ },
+ {
+  "name": "\"mssql\"",
+  "input": "mssql",
+  "expect": "microsoft sql server"
+ },
+ {
+  "name": "\"sql server\"",
+  "input": "sql server",
+  "expect": "microsoft sql server"
+ },
+ {
+  "name": "\"tsql\"",
+  "input": "tsql",
+  "expect": "microsoft sql server"
+ },
+ {
+  "name": "\"t-sql\"",
+  "input": "t-sql",
+  "expect": "microsoft sql server"
+ },
+ {
+  "name": "\"dynamodb\"",
+  "input": "dynamodb",
+  "expect": "dynamodb"
+ },
+ {
+  "name": "\"dynamo db\"",
+  "input": "dynamo db",
+  "expect": "dynamodb"
+ },
+ {
+  "name": "\"aws dynamodb\"",
+  "input": "aws dynamodb",
+  "expect": "dynamodb"
+ },
+ {
+  "name": "\"elasticsearch\"",
+  "input": "elasticsearch",
+  "expect": "elasticsearch"
+ },
+ {
+  "name": "\"elastic search\"",
+  "input": "elastic search",
+  "expect": "elasticsearch"
+ },
+ {
+  "name": "\"es\"",
+  "input": "es",
+  "expect": "elasticsearch"
+ },
+ {
+  "name": "\"redis\"",
+  "input": "redis",
+  "expect": "redis"
+ },
+ {
+  "name": "\"redis cache\"",
+  "input": "redis cache",
+  "expect": "redis"
+ },
+ {
+  "name": "\"cassandra\"",
+  "input": "cassandra",
+  "expect": "cassandra"
+ },
+ {
+  "name": "\"apache cassandra\"",
+  "input": "apache cassandra",
+  "expect": "cassandra"
+ },
+ {
+  "name": "\"sqlite\"",
+  "input": "sqlite",
+  "expect": "sqlite"
+ },
+ {
+  "name": "\"sqlite3\"",
+  "input": "sqlite3",
+  "expect": "sqlite"
+ },
+ {
+  "name": "\"amazon web services\"",
+  "input": "amazon web services",
+  "expect": "amazon web services"
+ },
+ {
+  "name": "\"aws\"",
+  "input": "aws",
+  "expect": "amazon web services"
+ },
+ {
+  "name": "\"google cloud platform\"",
+  "input": "google cloud platform",
+  "expect": "google cloud platform"
+ },
+ {
+  "name": "\"gcp\"",
+  "input": "gcp",
+  "expect": "google cloud platform"
+ },
+ {
+  "name": "\"google cloud\"",
+  "input": "google cloud",
+  "expect": "google cloud platform"
+ },
+ {
+  "name": "\"microsoft azure\"",
+  "input": "microsoft azure",
+  "expect": "microsoft azure"
+ },
+ {
+  "name": "\"azure\"",
+  "input": "azure",
+  "expect": "microsoft azure"
+ },
+ {
+  "name": "\"docker\"",
+  "input": "docker",
+  "expect": "docker"
+ },
+ {
+  "name": "\"containerization\"",
+  "input": "containerization",
+  "expect": "docker"
+ },
+ {
+  "name": "\"containers\"",
+  "input": "containers",
+  "expect": "docker"
+ },
+ {
+  "name": "\"kubernetes\"",
+  "input": "kubernetes",
+  "expect": "kubernetes"
+ },
+ {
+  "name": "\"k8s\"",
+  "input": "k8s",
+  "expect": "kubernetes"
+ },
+ {
+  "name": "\"terraform\"",
+  "input": "terraform",
+  "expect": "terraform"
+ },
+ {
+  "name": "\"infrastructure as code\"",
+  "input": "infrastructure as code",
+  "expect": "terraform"
+ },
+ {
+  "name": "\"iac\"",
+  "input": "iac",
+  "expect": "terraform"
+ },
+ {
+  "name": "\"ci/cd\"",
+  "input": "ci/cd",
+  "expect": "ci/cd"
+ },
+ {
+  "name": "\"cicd\"",
+  "input": "cicd",
+  "expect": "ci/cd"
+ },
+ {
+  "name": "\"continuous integration\"",
+  "input": "continuous integration",
+  "expect": "ci/cd"
+ },
+ {
+  "name": "\"continuous deployment\"",
+  "input": "continuous deployment",
+  "expect": "ci/cd"
+ },
+ {
+  "name": "\"github actions\"",
+  "input": "github actions",
+  "expect": "github actions"
+ },
+ {
+  "name": "\"gh actions\"",
+  "input": "gh actions",
+  "expect": "github actions"
+ },
+ {
+  "name": "\"jenkins\"",
+  "input": "jenkins",
+  "expect": "jenkins"
+ },
+ {
+  "name": "\"jenkins ci\"",
+  "input": "jenkins ci",
+  "expect": "jenkins"
+ },
+ {
+  "name": "\"gitlab ci\"",
+  "input": "gitlab ci",
+  "expect": "gitlab ci"
+ },
+ {
+  "name": "\"gitlab ci/cd\"",
+  "input": "gitlab ci/cd",
+  "expect": "gitlab ci"
+ },
+ {
+  "name": "\"cloudflare\"",
+  "input": "cloudflare",
+  "expect": "cloudflare"
+ },
+ {
+  "name": "\"cf\"",
+  "input": "cf",
+  "expect": "cloudflare"
+ },
+ {
+  "name": "\"machine learning\"",
+  "input": "machine learning",
+  "expect": "machine learning"
+ },
+ {
+  "name": "\"ml\"",
+  "input": "ml",
+  "expect": "machine learning"
+ },
+ {
+  "name": "\"artificial intelligence\"",
+  "input": "artificial intelligence",
+  "expect": "artificial intelligence"
+ },
+ {
+  "name": "\"ai\"",
+  "input": "ai",
+  "expect": "artificial intelligence"
+ },
+ {
+  "name": "\"deep learning\"",
+  "input": "deep learning",
+  "expect": "deep learning"
+ },
+ {
+  "name": "\"dl\"",
+  "input": "dl",
+  "expect": "deep learning"
+ },
+ {
+  "name": "\"natural language processing\"",
+  "input": "natural language processing",
+  "expect": "natural language processing"
+ },
+ {
+  "name": "\"nlp\"",
+  "input": "nlp",
+  "expect": "natural language processing"
+ },
+ {
+  "name": "\"computer vision\"",
+  "input": "computer vision",
+  "expect": "computer vision"
+ },
+ {
+  "name": "\"cv\"",
+  "input": "cv",
+  "expect": "computer vision"
+ },
+ {
+  "name": "\"tensorflow\"",
+  "input": "tensorflow",
+  "expect": "tensorflow"
+ },
+ {
+  "name": "\"tf\"",
+  "input": "tf",
+  "expect": "tensorflow"
+ },
+ {
+  "name": "\"pytorch\"",
+  "input": "pytorch",
+  "expect": "pytorch"
+ },
+ {
+  "name": "\"torch\"",
+  "input": "torch",
+  "expect": "pytorch"
+ },
+ {
+  "name": "\"pandas\"",
+  "input": "pandas",
+  "expect": "pandas"
+ },
+ {
+  "name": "\"python pandas\"",
+  "input": "python pandas",
+  "expect": "pandas"
+ },
+ {
+  "name": "\"numpy\"",
+  "input": "numpy",
+  "expect": "numpy"
+ },
+ {
+  "name": "\"np\"",
+  "input": "np",
+  "expect": "nurse practitioner"
+ },
+ {
+  "name": "\"scikit-learn\"",
+  "input": "scikit-learn",
+  "expect": "scikit-learn"
+ },
+ {
+  "name": "\"sklearn\"",
+  "input": "sklearn",
+  "expect": "scikit-learn"
+ },
+ {
+  "name": "\"data science\"",
+  "input": "data science",
+  "expect": "data science"
+ },
+ {
+  "name": "\"data analytics\"",
+  "input": "data analytics",
+  "expect": "data science"
+ },
+ {
+  "name": "\"business intelligence\"",
+  "input": "business intelligence",
+  "expect": "business intelligence"
+ },
+ {
+  "name": "\"bi\"",
+  "input": "bi",
+  "expect": "business intelligence"
+ },
+ {
+  "name": "\"extract transform load\"",
+  "input": "extract transform load",
+  "expect": "extract transform load"
+ },
+ {
+  "name": "\"etl\"",
+  "input": "etl",
+  "expect": "extract transform load"
+ },
+ {
+  "name": "\"data warehouse\"",
+  "input": "data warehouse",
+  "expect": "data warehouse"
+ },
+ {
+  "name": "\"dwh\"",
+  "input": "dwh",
+  "expect": "data warehouse"
+ },
+ {
+  "name": "\"data warehousing\"",
+  "input": "data warehousing",
+  "expect": "data warehouse"
+ },
+ {
+  "name": "\"financial modeling\"",
+  "input": "financial modeling",
+  "expect": "financial modeling"
+ },
+ {
+  "name": "\"financial analysis\"",
+  "input": "financial analysis",
+  "expect": "financial modeling"
+ },
+ {
+  "name": "\"generally accepted accounting principles\"",
+  "input": "generally accepted accounting principles",
+  "expect": "generally accepted accounting principles"
+ },
+ {
+  "name": "\"gaap\"",
+  "input": "gaap",
+  "expect": "generally accepted accounting principles"
+ },
+ {
+  "name": "\"international financial reporting standards\"",
+  "input": "international financial reporting standards",
+  "expect": "international financial reporting standards"
+ },
+ {
+  "name": "\"ifrs\"",
+  "input": "ifrs",
+  "expect": "international financial reporting standards"
+ },
+ {
+  "name": "\"certified public accountant\"",
+  "input": "certified public accountant",
+  "expect": "certified public accountant"
+ },
+ {
+  "name": "\"cpa\"",
+  "input": "cpa",
+  "expect": "cost per acquisition"
+ },
+ {
+  "name": "\"chartered financial analyst\"",
+  "input": "chartered financial analyst",
+  "expect": "chartered financial analyst"
+ },
+ {
+  "name": "\"cfa\"",
+  "input": "cfa",
+  "expect": "chartered financial analyst"
+ },
+ {
+  "name": "\"financial risk management\"",
+  "input": "financial risk management",
+  "expect": "financial risk management"
+ },
+ {
+  "name": "\"frm\"",
+  "input": "frm",
+  "expect": "financial risk management"
+ },
+ {
+  "name": "\"accounts payable\"",
+  "input": "accounts payable",
+  "expect": "accounts payable"
+ },
+ {
+  "name": "\"ap\"",
+  "input": "ap",
+  "expect": "accounts payable"
+ },
+ {
+  "name": "\"accounts receivable\"",
+  "input": "accounts receivable",
+  "expect": "accounts receivable"
+ },
+ {
+  "name": "\"ar\"",
+  "input": "ar",
+  "expect": "accounts receivable"
+ },
+ {
+  "name": "\"profit and loss\"",
+  "input": "profit and loss",
+  "expect": "profit and loss"
+ },
+ {
+  "name": "\"p&l\"",
+  "input": "p&l",
+  "expect": "profit and loss"
+ },
+ {
+  "name": "\"pnl\"",
+  "input": "pnl",
+  "expect": "profit and loss"
+ },
+ {
+  "name": "\"return on investment\"",
+  "input": "return on investment",
+  "expect": "return on investment"
+ },
+ {
+  "name": "\"roi\"",
+  "input": "roi",
+  "expect": "return on investment"
+ },
+ {
+  "name": "\"key performance indicator\"",
+  "input": "key performance indicator",
+  "expect": "key performance indicator"
+ },
+ {
+  "name": "\"kpi\"",
+  "input": "kpi",
+  "expect": "key performance indicator"
+ },
+ {
+  "name": "\"kpis\"",
+  "input": "kpis",
+  "expect": "key performance indicator"
+ },
+ {
+  "name": "\"enterprise resource planning\"",
+  "input": "enterprise resource planning",
+  "expect": "enterprise resource planning"
+ },
+ {
+  "name": "\"erp\"",
+  "input": "erp",
+  "expect": "enterprise resource planning"
+ },
+ {
+  "name": "\"sap\"",
+  "input": "sap",
+  "expect": "sap"
+ },
+ {
+  "name": "\"sap erp\"",
+  "input": "sap erp",
+  "expect": "sap"
+ },
+ {
+  "name": "\"sap s/4hana\"",
+  "input": "sap s/4hana",
+  "expect": "sap"
+ },
+ {
+  "name": "\"bloomberg terminal\"",
+  "input": "bloomberg terminal",
+  "expect": "bloomberg terminal"
+ },
+ {
+  "name": "\"bloomberg\"",
+  "input": "bloomberg",
+  "expect": "bloomberg terminal"
+ },
+ {
+  "name": "\"discounted cash flow\"",
+  "input": "discounted cash flow",
+  "expect": "discounted cash flow"
+ },
+ {
+  "name": "\"dcf\"",
+  "input": "dcf",
+  "expect": "discounted cash flow"
+ },
+ {
+  "name": "\"mergers and acquisitions\"",
+  "input": "mergers and acquisitions",
+  "expect": "mergers and acquisitions"
+ },
+ {
+  "name": "\"m&a\"",
+  "input": "m&a",
+  "expect": "mergers and acquisitions"
+ },
+ {
+  "name": "\"initial public offering\"",
+  "input": "initial public offering",
+  "expect": "initial public offering"
+ },
+ {
+  "name": "\"ipo\"",
+  "input": "ipo",
+  "expect": "initial public offering"
+ },
+ {
+  "name": "\"private equity\"",
+  "input": "private equity",
+  "expect": "private equity"
+ },
+ {
+  "name": "\"pe\"",
+  "input": "pe",
+  "expect": "private equity"
+ },
+ {
+  "name": "\"venture capital\"",
+  "input": "venture capital",
+  "expect": "venture capital"
+ },
+ {
+  "name": "\"vc\"",
+  "input": "vc",
+  "expect": "venture capital"
+ },
+ {
+  "name": "\"anti-money laundering\"",
+  "input": "anti-money laundering",
+  "expect": "anti-money laundering"
+ },
+ {
+  "name": "\"aml\"",
+  "input": "aml",
+  "expect": "anti-money laundering"
+ },
+ {
+  "name": "\"know your customer\"",
+  "input": "know your customer",
+  "expect": "know your customer"
+ },
+ {
+  "name": "\"kyc\"",
+  "input": "kyc",
+  "expect": "know your customer"
+ },
+ {
+  "name": "\"electronic health record\"",
+  "input": "electronic health record",
+  "expect": "electronic health record"
+ },
+ {
+  "name": "\"ehr\"",
+  "input": "ehr",
+  "expect": "electronic health record"
+ },
+ {
+  "name": "\"electronic medical record\"",
+  "input": "electronic medical record",
+  "expect": "electronic health record"
+ },
+ {
+  "name": "\"emr\"",
+  "input": "emr",
+  "expect": "electronic health record"
+ },
+ {
+  "name": "\"health insurance portability and accountability act\"",
+  "input": "health insurance portability and accountability act",
+  "expect": "health insurance portability and accountability act"
+ },
+ {
+  "name": "\"hipaa\"",
+  "input": "hipaa",
+  "expect": "health insurance portability and accountability act"
+ },
+ {
+  "name": "\"international classification of diseases\"",
+  "input": "international classification of diseases",
+  "expect": "international classification of diseases"
+ },
+ {
+  "name": "\"icd\"",
+  "input": "icd",
+  "expect": "international classification of diseases"
+ },
+ {
+  "name": "\"icd-10\"",
+  "input": "icd-10",
+  "expect": "international classification of diseases"
+ },
+ {
+  "name": "\"current procedural terminology\"",
+  "input": "current procedural terminology",
+  "expect": "current procedural terminology"
+ },
+ {
+  "name": "\"cpt\"",
+  "input": "cpt",
+  "expect": "current procedural terminology"
+ },
+ {
+  "name": "\"registered nurse\"",
+  "input": "registered nurse",
+  "expect": "registered nurse"
+ },
+ {
+  "name": "\"rn\"",
+  "input": "rn",
+  "expect": "registered nurse"
+ },
+ {
+  "name": "\"licensed practical nurse\"",
+  "input": "licensed practical nurse",
+  "expect": "licensed practical nurse"
+ },
+ {
+  "name": "\"lpn\"",
+  "input": "lpn",
+  "expect": "licensed practical nurse"
+ },
+ {
+  "name": "\"nurse practitioner\"",
+  "input": "nurse practitioner",
+  "expect": "nurse practitioner"
+ },
+ {
+  "name": "\"physician assistant\"",
+  "input": "physician assistant",
+  "expect": "physician assistant"
+ },
+ {
+  "name": "\"pa\"",
+  "input": "pa",
+  "expect": "physician assistant"
+ },
+ {
+  "name": "\"basic life support\"",
+  "input": "basic life support",
+  "expect": "basic life support"
+ },
+ {
+  "name": "\"bls\"",
+  "input": "bls",
+  "expect": "basic life support"
+ },
+ {
+  "name": "\"advanced cardiovascular life support\"",
+  "input": "advanced cardiovascular life support",
+  "expect": "advanced cardiovascular life support"
+ },
+ {
+  "name": "\"acls\"",
+  "input": "acls",
+  "expect": "advanced cardiovascular life support"
+ },
+ {
+  "name": "\"food and drug administration\"",
+  "input": "food and drug administration",
+  "expect": "food and drug administration"
+ },
+ {
+  "name": "\"fda\"",
+  "input": "fda",
+  "expect": "food and drug administration"
+ },
+ {
+  "name": "\"good manufacturing practice\"",
+  "input": "good manufacturing practice",
+  "expect": "good manufacturing practice"
+ },
+ {
+  "name": "\"gmp\"",
+  "input": "gmp",
+  "expect": "good manufacturing practice"
+ },
+ {
+  "name": "\"clinical research organization\"",
+  "input": "clinical research organization",
+  "expect": "clinical research organization"
+ },
+ {
+  "name": "\"cro\"",
+  "input": "cro",
+  "expect": "conversion rate optimization"
+ },
+ {
+  "name": "\"search engine optimization\"",
+  "input": "search engine optimization",
+  "expect": "search engine optimization"
+ },
+ {
+  "name": "\"seo\"",
+  "input": "seo",
+  "expect": "search engine optimization"
+ },
+ {
+  "name": "\"search engine marketing\"",
+  "input": "search engine marketing",
+  "expect": "search engine marketing"
+ },
+ {
+  "name": "\"sem\"",
+  "input": "sem",
+  "expect": "search engine marketing"
+ },
+ {
+  "name": "\"pay per click\"",
+  "input": "pay per click",
+  "expect": "pay per click"
+ },
+ {
+  "name": "\"ppc\"",
+  "input": "ppc",
+  "expect": "pay per click"
+ },
+ {
+  "name": "\"cost per acquisition\"",
+  "input": "cost per acquisition",
+  "expect": "cost per acquisition"
+ },
+ {
+  "name": "\"customer relationship management\"",
+  "input": "customer relationship management",
+  "expect": "customer relationship management"
+ },
+ {
+  "name": "\"crm\"",
+  "input": "crm",
+  "expect": "customer relationship management"
+ },
+ {
+  "name": "\"salesforce\"",
+  "input": "salesforce",
+  "expect": "salesforce"
+ },
+ {
+  "name": "\"sfdc\"",
+  "input": "sfdc",
+  "expect": "salesforce"
+ },
+ {
+  "name": "\"salesforce crm\"",
+  "input": "salesforce crm",
+  "expect": "salesforce"
+ },
+ {
+  "name": "\"hubspot\"",
+  "input": "hubspot",
+  "expect": "hubspot"
+ },
+ {
+  "name": "\"hubspot crm\"",
+  "input": "hubspot crm",
+  "expect": "hubspot"
+ },
+ {
+  "name": "\"google analytics\"",
+  "input": "google analytics",
+  "expect": "google analytics"
+ },
+ {
+  "name": "\"ga\"",
+  "input": "ga",
+  "expect": "google analytics"
+ },
+ {
+  "name": "\"ga4\"",
+  "input": "ga4",
+  "expect": "google analytics"
+ },
+ {
+  "name": "\"social media marketing\"",
+  "input": "social media marketing",
+  "expect": "social media marketing"
+ },
+ {
+  "name": "\"smm\"",
+  "input": "smm",
+  "expect": "social media marketing"
+ },
+ {
+  "name": "\"content management system\"",
+  "input": "content management system",
+  "expect": "content management system"
+ },
+ {
+  "name": "\"cms\"",
+  "input": "cms",
+  "expect": "content management system"
+ },
+ {
+  "name": "\"email marketing\"",
+  "input": "email marketing",
+  "expect": "email marketing"
+ },
+ {
+  "name": "\"email campaigns\"",
+  "input": "email campaigns",
+  "expect": "email marketing"
+ },
+ {
+  "name": "\"a/b testing\"",
+  "input": "a/b testing",
+  "expect": "a/b testing"
+ },
+ {
+  "name": "\"ab testing\"",
+  "input": "ab testing",
+  "expect": "a/b testing"
+ },
+ {
+  "name": "\"split testing\"",
+  "input": "split testing",
+  "expect": "a/b testing"
+ },
+ {
+  "name": "\"conversion rate optimization\"",
+  "input": "conversion rate optimization",
+  "expect": "conversion rate optimization"
+ },
+ {
+  "name": "\"customer lifetime value\"",
+  "input": "customer lifetime value",
+  "expect": "customer lifetime value"
+ },
+ {
+  "name": "\"clv\"",
+  "input": "clv",
+  "expect": "customer lifetime value"
+ },
+ {
+  "name": "\"ltv\"",
+  "input": "ltv",
+  "expect": "customer lifetime value"
+ },
+ {
+  "name": "\"net promoter score\"",
+  "input": "net promoter score",
+  "expect": "net promoter score"
+ },
+ {
+  "name": "\"nps\"",
+  "input": "nps",
+  "expect": "net promoter score"
+ },
+ {
+  "name": "\"marketing qualified lead\"",
+  "input": "marketing qualified lead",
+  "expect": "marketing qualified lead"
+ },
+ {
+  "name": "\"mql\"",
+  "input": "mql",
+  "expect": "marketing qualified lead"
+ },
+ {
+  "name": "\"sales qualified lead\"",
+  "input": "sales qualified lead",
+  "expect": "sales qualified lead"
+ },
+ {
+  "name": "\"sql\"",
+  "input": "sql",
+  "expect": "sales qualified lead"
+ },
+ {
+  "name": "\"human resources\"",
+  "input": "human resources",
+  "expect": "human resources"
+ },
+ {
+  "name": "\"hr\"",
+  "input": "hr",
+  "expect": "human resources"
+ },
+ {
+  "name": "\"human capital management\"",
+  "input": "human capital management",
+  "expect": "human capital management"
+ },
+ {
+  "name": "\"hcm\"",
+  "input": "hcm",
+  "expect": "human capital management"
+ },
+ {
+  "name": "\"applicant tracking system\"",
+  "input": "applicant tracking system",
+  "expect": "applicant tracking system"
+ },
+ {
+  "name": "\"ats\"",
+  "input": "ats",
+  "expect": "applicant tracking system"
+ },
+ {
+  "name": "\"human resource information system\"",
+  "input": "human resource information system",
+  "expect": "human resource information system"
+ },
+ {
+  "name": "\"hris\"",
+  "input": "hris",
+  "expect": "human resource information system"
+ },
+ {
+  "name": "\"employee resource planning\"",
+  "input": "employee resource planning",
+  "expect": "employee resource planning"
+ },
+ {
+  "name": "\"diversity equity and inclusion\"",
+  "input": "diversity equity and inclusion",
+  "expect": "diversity equity and inclusion"
+ },
+ {
+  "name": "\"dei\"",
+  "input": "dei",
+  "expect": "diversity equity and inclusion"
+ },
+ {
+  "name": "\"de&i\"",
+  "input": "de&i",
+  "expect": "diversity equity and inclusion"
+ },
+ {
+  "name": "\"equal employment opportunity\"",
+  "input": "equal employment opportunity",
+  "expect": "equal employment opportunity"
+ },
+ {
+  "name": "\"eeo\"",
+  "input": "eeo",
+  "expect": "equal employment opportunity"
+ },
+ {
+  "name": "\"professional in human resources\"",
+  "input": "professional in human resources",
+  "expect": "professional in human resources"
+ },
+ {
+  "name": "\"phr\"",
+  "input": "phr",
+  "expect": "professional in human resources"
+ },
+ {
+  "name": "\"senior professional in human resources\"",
+  "input": "senior professional in human resources",
+  "expect": "senior professional in human resources"
+ },
+ {
+  "name": "\"sphr\"",
+  "input": "sphr",
+  "expect": "senior professional in human resources"
+ },
+ {
+  "name": "\"society for human resource management\"",
+  "input": "society for human resource management",
+  "expect": "society for human resource management"
+ },
+ {
+  "name": "\"shrm\"",
+  "input": "shrm",
+  "expect": "society for human resource management"
+ },
+ {
+  "name": "\"project management\"",
+  "input": "project management",
+  "expect": "project management"
+ },
+ {
+  "name": "\"pm\"",
+  "input": "pm",
+  "expect": "project management"
+ },
+ {
+  "name": "\"project management professional\"",
+  "input": "project management professional",
+  "expect": "project management professional"
+ },
+ {
+  "name": "\"pmp\"",
+  "input": "pmp",
+  "expect": "project management professional"
+ },
+ {
+  "name": "\"certified scrum master\"",
+  "input": "certified scrum master",
+  "expect": "certified scrum master"
+ },
+ {
+  "name": "\"csm\"",
+  "input": "csm",
+  "expect": "certified scrum master"
+ },
+ {
+  "name": "\"agile\"",
+  "input": "agile",
+  "expect": "agile"
+ },
+ {
+  "name": "\"agile methodology\"",
+  "input": "agile methodology",
+  "expect": "agile"
+ },
+ {
+  "name": "\"scrum\"",
+  "input": "scrum",
+  "expect": "scrum"
+ },
+ {
+  "name": "\"scrum framework\"",
+  "input": "scrum framework",
+  "expect": "scrum"
+ },
+ {
+  "name": "\"kanban\"",
+  "input": "kanban",
+  "expect": "kanban"
+ },
+ {
+  "name": "\"kanban board\"",
+  "input": "kanban board",
+  "expect": "kanban"
+ },
+ {
+  "name": "\"waterfall\"",
+  "input": "waterfall",
+  "expect": "waterfall"
+ },
+ {
+  "name": "\"waterfall methodology\"",
+  "input": "waterfall methodology",
+  "expect": "waterfall"
+ },
+ {
+  "name": "\"jira\"",
+  "input": "jira",
+  "expect": "jira"
+ },
+ {
+  "name": "\"atlassian jira\"",
+  "input": "atlassian jira",
+  "expect": "jira"
+ },
+ {
+  "name": "\"asana\"",
+  "input": "asana",
+  "expect": "asana"
+ },
+ {
+  "name": "\"asana pm\"",
+  "input": "asana pm",
+  "expect": "asana"
+ },
+ {
+  "name": "\"trello\"",
+  "input": "trello",
+  "expect": "trello"
+ },
+ {
+  "name": "\"trello board\"",
+  "input": "trello board",
+  "expect": "trello"
+ },
+ {
+  "name": "\"gantt chart\"",
+  "input": "gantt chart",
+  "expect": "gantt chart"
+ },
+ {
+  "name": "\"gantt\"",
+  "input": "gantt",
+  "expect": "gantt chart"
+ },
+ {
+  "name": "\"work breakdown structure\"",
+  "input": "work breakdown structure",
+  "expect": "work breakdown structure"
+ },
+ {
+  "name": "\"wbs\"",
+  "input": "wbs",
+  "expect": "work breakdown structure"
+ },
+ {
+  "name": "\"program management\"",
+  "input": "program management",
+  "expect": "program management"
+ },
+ {
+  "name": "\"pgm\"",
+  "input": "pgm",
+  "expect": "program management"
+ },
+ {
+  "name": "\"juris doctor\"",
+  "input": "juris doctor",
+  "expect": "juris doctor"
+ },
+ {
+  "name": "\"jd\"",
+  "input": "jd",
+  "expect": "juris doctor"
+ },
+ {
+  "name": "\"j.d.\"",
+  "input": "j.d.",
+  "expect": "juris doctor"
+ },
+ {
+  "name": "\"intellectual property\"",
+  "input": "intellectual property",
+  "expect": "intellectual property"
+ },
+ {
+  "name": "\"ip\"",
+  "input": "ip",
+  "expect": "intellectual property"
+ },
+ {
+  "name": "\"non-disclosure agreement\"",
+  "input": "non-disclosure agreement",
+  "expect": "non-disclosure agreement"
+ },
+ {
+  "name": "\"nda\"",
+  "input": "nda",
+  "expect": "non-disclosure agreement"
+ },
+ {
+  "name": "\"service level agreement\"",
+  "input": "service level agreement",
+  "expect": "service level agreement"
+ },
+ {
+  "name": "\"sla\"",
+  "input": "sla",
+  "expect": "service level agreement"
+ },
+ {
+  "name": "\"general data protection regulation\"",
+  "input": "general data protection regulation",
+  "expect": "general data protection regulation"
+ },
+ {
+  "name": "\"gdpr\"",
+  "input": "gdpr",
+  "expect": "general data protection regulation"
+ },
+ {
+  "name": "\"california consumer privacy act\"",
+  "input": "california consumer privacy act",
+  "expect": "california consumer privacy act"
+ },
+ {
+  "name": "\"ccpa\"",
+  "input": "ccpa",
+  "expect": "california consumer privacy act"
+ },
+ {
+  "name": "\"digital millennium copyright act\"",
+  "input": "digital millennium copyright act",
+  "expect": "digital millennium copyright act"
+ },
+ {
+  "name": "\"dmca\"",
+  "input": "dmca",
+  "expect": "digital millennium copyright act"
+ },
+ {
+  "name": "\"terms of service\"",
+  "input": "terms of service",
+  "expect": "terms of service"
+ },
+ {
+  "name": "\"tos\"",
+  "input": "tos",
+  "expect": "terms of service"
+ },
+ {
+  "name": "\"supply chain management\"",
+  "input": "supply chain management",
+  "expect": "supply chain management"
+ },
+ {
+  "name": "\"scm\"",
+  "input": "scm",
+  "expect": "supply chain management"
+ },
+ {
+  "name": "\"manufacturing resource planning\"",
+  "input": "manufacturing resource planning",
+  "expect": "manufacturing resource planning"
+ },
+ {
+  "name": "\"mrp\"",
+  "input": "mrp",
+  "expect": "manufacturing resource planning"
+ },
+ {
+  "name": "\"total quality management\"",
+  "input": "total quality management",
+  "expect": "total quality management"
+ },
+ {
+  "name": "\"tqm\"",
+  "input": "tqm",
+  "expect": "total quality management"
+ },
+ {
+  "name": "\"six sigma\"",
+  "input": "six sigma",
+  "expect": "six sigma"
+ },
+ {
+  "name": "\"6 sigma\"",
+  "input": "6 sigma",
+  "expect": "six sigma"
+ },
+ {
+  "name": "\"6sigma\"",
+  "input": "6sigma",
+  "expect": "six sigma"
+ },
+ {
+  "name": "\"lean manufacturing\"",
+  "input": "lean manufacturing",
+  "expect": "lean manufacturing"
+ },
+ {
+  "name": "\"lean\"",
+  "input": "lean",
+  "expect": "lean manufacturing"
+ },
+ {
+  "name": "\"just in time\"",
+  "input": "just in time",
+  "expect": "just in time"
+ },
+ {
+  "name": "\"jit\"",
+  "input": "jit",
+  "expect": "just in time"
+ },
+ {
+  "name": "\"inventory management\"",
+  "input": "inventory management",
+  "expect": "inventory management"
+ },
+ {
+  "name": "\"inventory control\"",
+  "input": "inventory control",
+  "expect": "inventory management"
+ },
+ {
+  "name": "\"vendor management\"",
+  "input": "vendor management",
+  "expect": "vendor management"
+ },
+ {
+  "name": "\"supplier management\"",
+  "input": "supplier management",
+  "expect": "vendor management"
+ },
+ {
+  "name": "\"request for proposal\"",
+  "input": "request for proposal",
+  "expect": "request for proposal"
+ },
+ {
+  "name": "\"rfp\"",
+  "input": "rfp",
+  "expect": "request for proposal"
+ },
+ {
+  "name": "\"request for quotation\"",
+  "input": "request for quotation",
+  "expect": "request for quotation"
+ },
+ {
+  "name": "\"rfq\"",
+  "input": "rfq",
+  "expect": "request for quotation"
+ },
+ {
+  "name": "\"bachelor of science\"",
+  "input": "bachelor of science",
+  "expect": "bachelor of science"
+ },
+ {
+  "name": "\"bs\"",
+  "input": "bs",
+  "expect": "bachelor of science"
+ },
+ {
+  "name": "\"b.s.\"",
+  "input": "b.s.",
+  "expect": "bachelor of science"
+ },
+ {
+  "name": "\"bachelor of arts\"",
+  "input": "bachelor of arts",
+  "expect": "bachelor of arts"
+ },
+ {
+  "name": "\"ba\"",
+  "input": "ba",
+  "expect": "bachelor of arts"
+ },
+ {
+  "name": "\"b.a.\"",
+  "input": "b.a.",
+  "expect": "bachelor of arts"
+ },
+ {
+  "name": "\"master of science\"",
+  "input": "master of science",
+  "expect": "master of science"
+ },
+ {
+  "name": "\"ms\"",
+  "input": "ms",
+  "expect": "master of science"
+ },
+ {
+  "name": "\"m.s.\"",
+  "input": "m.s.",
+  "expect": "master of science"
+ },
+ {
+  "name": "\"master of arts\"",
+  "input": "master of arts",
+  "expect": "master of arts"
+ },
+ {
+  "name": "\"ma\"",
+  "input": "ma",
+  "expect": "master of arts"
+ },
+ {
+  "name": "\"m.a.\"",
+  "input": "m.a.",
+  "expect": "master of arts"
+ },
+ {
+  "name": "\"master of business administration\"",
+  "input": "master of business administration",
+  "expect": "master of business administration"
+ },
+ {
+  "name": "\"mba\"",
+  "input": "mba",
+  "expect": "master of business administration"
+ },
+ {
+  "name": "\"m.b.a.\"",
+  "input": "m.b.a.",
+  "expect": "master of business administration"
+ },
+ {
+  "name": "\"doctor of philosophy\"",
+  "input": "doctor of philosophy",
+  "expect": "doctor of philosophy"
+ },
+ {
+  "name": "\"phd\"",
+  "input": "phd",
+  "expect": "doctor of philosophy"
+ },
+ {
+  "name": "\"ph.d.\"",
+  "input": "ph.d.",
+  "expect": "doctor of philosophy"
+ },
+ {
+  "name": "\"years of experience\"",
+  "input": "years of experience",
+  "expect": "years of experience"
+ },
+ {
+  "name": "\"yoe\"",
+  "input": "yoe",
+  "expect": "years of experience"
+ },
+ {
+  "name": "\"years experience\"",
+  "input": "years experience",
+  "expect": "years of experience"
+ },
+ {
+  "name": "\"full time\"",
+  "input": "full time",
+  "expect": "full time"
+ },
+ {
+  "name": "\"full-time\"",
+  "input": "full-time",
+  "expect": "full time"
+ },
+ {
+  "name": "\"ft\"",
+  "input": "ft",
+  "expect": "full time"
+ },
+ {
+  "name": "\"part time\"",
+  "input": "part time",
+  "expect": "part time"
+ },
+ {
+  "name": "\"part-time\"",
+  "input": "part-time",
+  "expect": "part time"
+ },
+ {
+  "name": "\"pt\"",
+  "input": "pt",
+  "expect": "part time"
+ },
+ {
+  "name": "\"cross functional\"",
+  "input": "cross functional",
+  "expect": "cross functional"
+ },
+ {
+  "name": "\"cross-functional\"",
+  "input": "cross-functional",
+  "expect": "cross functional"
+ },
+ {
+  "name": "\"stakeholder management\"",
+  "input": "stakeholder management",
+  "expect": "stakeholder management"
+ },
+ {
+  "name": "\"stakeholder engagement\"",
+  "input": "stakeholder engagement",
+  "expect": "stakeholder management"
+ },
+ {
+  "name": "\"problem solving\"",
+  "input": "problem solving",
+  "expect": "problem solving"
+ },
+ {
+  "name": "\"problem-solving\"",
+  "input": "problem-solving",
+  "expect": "problem solving"
+ },
+ {
+  "name": "\"communication skills\"",
+  "input": "communication skills",
+  "expect": "communication skills"
+ },
+ {
+  "name": "\"communication\"",
+  "input": "communication",
+  "expect": "communication skills"
+ },
+ {
+  "name": "\"team leadership\"",
+  "input": "team leadership",
+  "expect": "team leadership"
+ },
+ {
+  "name": "\"team lead\"",
+  "input": "team lead",
+  "expect": "team leadership"
+ },
+ {
+  "name": "\"team management\"",
+  "input": "team management",
+  "expect": "team leadership"
+ },
+ {
+  "name": "\"microsoft office\"",
+  "input": "microsoft office",
+  "expect": "microsoft office"
+ },
+ {
+  "name": "\"ms office\"",
+  "input": "ms office",
+  "expect": "microsoft office"
+ },
+ {
+  "name": "\"office 365\"",
+  "input": "office 365",
+  "expect": "microsoft office"
+ },
+ {
+  "name": "\"microsoft 365\"",
+  "input": "microsoft 365",
+  "expect": "microsoft office"
+ },
+ {
+  "name": "\"microsoft excel\"",
+  "input": "microsoft excel",
+  "expect": "microsoft excel"
+ },
+ {
+  "name": "\"excel\"",
+  "input": "excel",
+  "expect": "microsoft excel"
+ },
+ {
+  "name": "\"ms excel\"",
+  "input": "ms excel",
+  "expect": "microsoft excel"
+ },
+ {
+  "name": "\"microsoft word\"",
+  "input": "microsoft word",
+  "expect": "microsoft word"
+ },
+ {
+  "name": "\"word\"",
+  "input": "word",
+  "expect": "microsoft word"
+ },
+ {
+  "name": "\"ms word\"",
+  "input": "ms word",
+  "expect": "microsoft word"
+ },
+ {
+  "name": "\"microsoft powerpoint\"",
+  "input": "microsoft powerpoint",
+  "expect": "microsoft powerpoint"
+ },
+ {
+  "name": "\"powerpoint\"",
+  "input": "powerpoint",
+  "expect": "microsoft powerpoint"
+ },
+ {
+  "name": "\"ms powerpoint\"",
+  "input": "ms powerpoint",
+  "expect": "microsoft powerpoint"
+ },
+ {
+  "name": "\"ppt\"",
+  "input": "ppt",
+  "expect": "microsoft powerpoint"
+ },
+ {
+  "name": "\"tableau\"",
+  "input": "tableau",
+  "expect": "tableau"
+ },
+ {
+  "name": "\"tableau desktop\"",
+  "input": "tableau desktop",
+  "expect": "tableau"
+ },
+ {
+  "name": "\"tableau server\"",
+  "input": "tableau server",
+  "expect": "tableau"
+ },
+ {
+  "name": "\"power bi\"",
+  "input": "power bi",
+  "expect": "power bi"
+ },
+ {
+  "name": "\"powerbi\"",
+  "input": "powerbi",
+  "expect": "power bi"
+ },
+ {
+  "name": "\"microsoft power bi\"",
+  "input": "microsoft power bi",
+  "expect": "power bi"
+ },
+ {
+  "name": "\"K8s\"",
+  "input": "K8s",
+  "expect": "kubernetes"
+ },
+ {
+  "name": "\"JavaScript\"",
+  "input": "JavaScript",
+  "expect": "javascript"
+ },
+ {
+  "name": "\"CPA\"",
+  "input": "CPA",
+  "expect": "cost per acquisition"
+ },
+ {
+  "name": "\"Node.JS\"",
+  "input": "Node.JS",
+  "expect": "node.js"
+ },
+ {
+  "name": "\"unknown-term\"",
+  "input": "unknown-term",
+  "expect": "unknown-term"
+ },
+ {
+  "name": "\"Ünïcode\"",
+  "input": "Ünïcode",
+  "expect": "ünïcode"
+ },
+ {
+  "name": "\"\"",
+  "input": "",
+  "expect": ""
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "name": "first line",
+  "input": [
+   "Jane Doe",
+   "x"
+  ],
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "after blanks",
+  "input": [
+   "",
+   "  ",
+   "Mary-Jane O'Neil Jr."
+  ],
+  "expect": "Mary-Jane O'Neil Jr."
+ },
+ {
+  "name": "sixth line is too far",
+  "input": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "Jane Doe"
+  ],
+  "expect": null
+ },
+ {
+  "name": "one word",
+  "input": [
+   "Jane"
+  ],
+  "expect": null
+ },
+ {
+  "name": "six words",
+  "input": [
+   "a b c d e f"
+  ],
+  "expect": null
+ },
+ {
+  "name": "too long",
+  "input": [
+   "Aaaaaaaaaaaaaaaaaaaaaaaaaaaaa Bbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ],
+  "expect": null
+ },
+ {
+  "name": "email line skipped",
+  "input": [
+   "jane doe@x.com",
+   "Real Name"
+  ],
+  "expect": "Real Name"
+ },
+ {
+  "name": "phone line skipped",
+  "input": [
+   "Jane 555-0142",
+   "Real Name"
+  ],
+  "expect": "Real Name"
+ },
+ {
+  "name": "url skipped",
+  "input": [
+   "see http://x",
+   "Real Name"
+  ],
+  "expect": "Real Name"
+ },
+ {
+  "name": "github skipped",
+  "input": [
+   "My GitHub",
+   "Real Name"
+  ],
+  "expect": "Real Name"
+ },
+ {
+  "name": "accented is not ascii",
+  "input": [
+   "José García",
+   "Real Name"
+  ],
+  "expect": "Real Name"
+ },
+ {
+  "name": "crlf",
+  "input": [
+   "Jane Doe\r"
+  ],
+  "expect": "Jane Doe"
+ },
+ {
+  "name": "nothing",
+  "input": [],
+  "expect": null
+ }
+]

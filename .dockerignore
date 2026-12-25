@@ -1,0 +1,31 @@
+# Build output and IDE state
+**/bin
+**/obj
+**/node_modules
+**/.fable-out
+src/Chameleon.Server/WebRoot/js
+**/.vs
+**/.idea
+**/*.user
+**/*.DotSettings.user
+
+# Not needed in the image
+.git
+.gitignore
+.cursor
+.superpowers
+.idea
+context
+docs
+tests
+_build_out
+NUL
+
+# Local config: may hold real keys. Ship appsettings.json.example only; set the rest as environment variables.
+**/appsettings.json
+**/appsettings.Development.json
+**/user-secrets
+
+# Docker files
+Dockerfile
+.dockerignore

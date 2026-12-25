@@ -1,0 +1,40 @@
+{
+  "InstanceInfo": {
+    "Version": "v0.0.1"
+  },
+  "Authentication": {
+    "Google": {
+      "ClientId": "",
+      "ClientSecret": ""
+    },
+    "Github": {
+      "ClientId": "",
+      "ClientSecret": ""
+    }
+  },
+  "AI": {
+    "AzureFoundry": {
+      "ApiKey": "",
+      "ChatEndpoint": "",
+      "ChatModelDeploymentName": "claude-sonnet-5"
+    }
+  },
+  "Humanizer": {
+    "Model": "DeepSeek-V3.2",
+    "Translator": "azure",
+    "DeepLApiKey": "",
+    "GoogleApiKey": "",
+    "MaxParallel": 3,
+    "MaxAttempts": 3
+  },
+  "Ats": {
+    "Model": "DeepSeek-V3.2",
+    "BaseUrl": "",
+    "ApiKey": "",
+    "Temperature": 0.3
+  },
+  "Latex": {
+    "TexBin": "C:/texlive/2026/bin/windows",
+    "OutRoot": ""
+  }
+}
